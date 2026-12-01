@@ -6,7 +6,7 @@
   <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
 
-**[aloth.github.io/trackless-links](https://aloth.github.io/trackless-links/)** · **[Privacy Policy](https://aloth.github.io/trackless-links/privacy.html)**
+**[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
 <p align="center">
   <a href="https://github.com/aloth/cred-1"><img src="https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat" alt="Powered by CRED-1"></a>

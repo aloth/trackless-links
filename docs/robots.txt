@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aloth.github.io/trackless-links/sitemap.xml
+Sitemap: https://trackless.alexloth.com/sitemap.xml

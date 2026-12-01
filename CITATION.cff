@@ -9,7 +9,7 @@ authors:
 version: "4.6.1"
 date-released: "2026-11-12"
 repository-code: "https://github.com/aloth/trackless-links"
-url: "https://aloth.github.io/trackless-links/"
+url: "https://trackless.alexloth.com/"
 abstract: >
   A Safari extension for iOS, iPadOS and macOS that strips tracking parameters from
   links, blocks cookie banners and warns about low-credibility domains using the CRED-1

@@ -16,7 +16,7 @@ Vous possédez déjà Trackless Links ? Le [pack de mise à niveau](https://apps
   <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
 
-**[aloth.github.io/trackless-links](https://aloth.github.io/trackless-links/)** · **[Privacy Policy](https://aloth.github.io/trackless-links/privacy.html)**
+**[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
 **L'extension Safari qui supprime les codes de suivi, redirige les sites pénibles et restaure les fonctionnalités web qui vous manquaient.**
 

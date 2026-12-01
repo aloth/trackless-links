@@ -16,7 +16,7 @@ Already own Trackless Links? The [Upgrade Bundle](https://apps.apple.com/app-bun
   <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
 
-**[aloth.github.io/trackless-links](https://aloth.github.io/trackless-links/)** · **[Privacy Policy](https://aloth.github.io/trackless-links/privacy.html)**
+**[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
 **The Safari extension that removes tracking codes, redirects annoying sites, and restores website functionality you've been missing.**
 
