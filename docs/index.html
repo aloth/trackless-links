@@ -3,252 +3,296 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trackless Links — Safari Extension for Privacy & URL Cleaning</title>
-<meta name="description" content="Remove tracking codes, block cookie banners, use Siri Shortcuts to clean URLs hands-free, watch YouTube in Picture-in-Picture, and get Source Credibility warnings. Safari extension for iPhone, iPad & Mac. Links cleaned on-device, zero data collection.">
-<meta property="og:title" content="Trackless Links — Break the Tracking Chain">
-<meta property="og:description" content="Safari extension that removes trackers, blocks cookie banners, cleans URLs via Siri Shortcuts, and restores browser control. Links cleaned on-device.">
-<meta property="og:image" content="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/images/trackless-links-url-tracker-removal-privacy-hero.png">
-<meta property="og:url" content="https://aloth.github.io/trackless-links/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--blue:#1a73e8;--dark:#0f1729;--accent:#64B5F6;--gold:#FFD54F;--text:#1a1a2e;--muted:#6b7280}
-body{font-family:'Inter',system-ui,-apple-system,sans-serif;color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-
-/* Hero */
-.hero{background:linear-gradient(135deg,#0f1729 0%,#1a2744 40%,#1e3a5f 100%);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:60px 24px 40px;position:relative;overflow:hidden;color:#fff}
-.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 50% 0%,rgba(100,181,246,0.15) 0%,transparent 60%);pointer-events:none}
-.hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.1);backdrop-filter:blur(10px);border-radius:20px;padding:6px 16px;font-size:13px;font-weight:600;color:rgba(255,255,255,0.7);margin-bottom:24px;border:1px solid rgba(255,255,255,0.15)}
-.hero h1{font-size:clamp(2rem,6vw,3.5rem);font-weight:800;line-height:1.1;margin-bottom:16px;letter-spacing:-0.02em}
-.hero h1 span{background:linear-gradient(135deg,var(--accent),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{font-size:clamp(1rem,2.5vw,1.25rem);color:rgba(255,255,255,0.6);max-width:560px;line-height:1.6;margin-bottom:32px}
-.hero-image{max-width:min(700px,90vw);width:100%;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,0.4);margin-top:20px}
-.app-store-btn{display:inline-block;transition:transform 0.2s}
-.app-store-btn:hover{transform:scale(1.05)}
-.app-store-btn img{height:54px}
-
-/* Before/After */
-.before-after{padding:80px 24px;background:#fff}
-.before-after h2{text-align:center;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;margin-bottom:48px}
-.ba-container{display:flex;gap:24px;max-width:700px;margin:0 auto;flex-wrap:wrap;justify-content:center}
-.ba-card{flex:1;min-width:280px;border-radius:16px;padding:28px 24px;font-family:'SF Mono',ui-monospace,monospace;font-size:0.85rem;line-height:1.7;word-break:break-all}
-.ba-before{background:#fef2f2;border:2px solid #fecaca;color:#991b1b}
-.ba-before .label{color:#dc2626;font-family:'Inter',sans-serif;font-weight:700;font-size:0.9rem;margin-bottom:12px;display:block}
-.ba-after{background:#f0fdf4;border:2px solid #bbf7d0;color:#166534}
-.ba-after .label{color:#16a34a;font-family:'Inter',sans-serif;font-weight:700;font-size:0.9rem;margin-bottom:12px;display:block}
-.ba-before .tracker{background:#fecaca;padding:1px 4px;border-radius:3px}
-
-/* Features */
-.features{padding:80px 24px;background:#f9fafb}
-.features h2{text-align:center;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;margin-bottom:12px}
-.features .subtitle{text-align:center;color:var(--muted);font-size:1.05rem;margin-bottom:56px;max-width:500px;margin-left:auto;margin-right:auto}
-.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;max-width:960px;margin:0 auto}
-.feature-card{background:#fff;border-radius:16px;padding:32px 24px;text-align:center;transition:transform 0.2s,box-shadow 0.2s;border:1px solid #e5e7eb}
-.feature-card:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,0.08)}
-.feature-icon{font-size:40px;margin-bottom:16px}
-.feature-card h3{font-size:1.1rem;font-weight:700;margin-bottom:8px}
-.feature-card p{color:var(--muted);font-size:0.95rem;line-height:1.5}
-.new-badge{display:inline-block;background:linear-gradient(135deg,#10b981,#059669);color:#fff;font-size:0.65rem;font-weight:700;letter-spacing:0.5px;padding:2px 8px;border-radius:10px;vertical-align:middle;margin-left:6px;box-shadow:0 2px 8px rgba(16,185,129,0.3)}
-.hero-tagline{font-size:0.95rem!important;color:rgba(255,255,255,0.85)!important;font-weight:600!important;margin-top:-12px!important;margin-bottom:32px!important}
-
-/* Screenshots */
-.screenshots{padding:80px 24px;background:#fff}
-.screenshots h2{text-align:center;font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;margin-bottom:48px}
-.screenshot-scroll{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:0 24px 24px;max-width:1100px;margin:0 auto}
-.screenshot-scroll::-webkit-scrollbar{display:none}
-.screenshot-scroll img{flex:0 0 auto;width:260px;border-radius:20px;box-shadow:0 8px 30px rgba(0,0,0,0.12);scroll-snap-align:center}
-
-/* Credibility */
-.credibility{padding:60px 24px;background:#f0fdf4;text-align:center}
-.credibility h2{font-size:clamp(1.3rem,3vw,1.8rem);font-weight:800;margin-bottom:12px}
-.credibility p{color:var(--muted);max-width:560px;margin:0 auto 20px;line-height:1.6}
-.cred-badges{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.cred-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid #bbf7d0;border-radius:12px;padding:12px 24px;font-weight:600;color:#166534;text-decoration:none;transition:transform 0.2s,box-shadow 0.2s}
-.cred-badge:hover{transform:translateY(-2px);box-shadow:0 4px 20px rgba(22,101,52,0.15)}
-.hero-press{display:inline-flex;align-items:center;gap:8px;max-width:min(560px,90vw);margin:20px auto 0;background:rgba(255,255,255,0.1);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.15);border-radius:14px;padding:10px 18px;font-size:0.85rem;line-height:1.5;color:rgba(255,255,255,0.75);text-align:left}
-.hero-press a{color:inherit;text-decoration:none}
-.hero-press a:hover{text-decoration:underline}
-.hero-press cite{font-style:normal;font-weight:700;color:rgba(255,255,255,0.95)}
-
-/* CTA */
-.cta{padding:80px 24px;background:var(--dark);text-align:center;color:#fff}
-.cta h2{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;margin-bottom:12px}
-.cta p{color:rgba(255,255,255,0.6);font-size:1.05rem;margin-bottom:12px}
-.cta .platforms{color:rgba(255,255,255,0.4);font-size:0.9rem;margin-bottom:32px}
-.cta .upgrade-note{color:rgba(255,255,255,0.45);font-size:0.85rem;margin-top:20px;margin-bottom:0}
-.cta .upgrade-note a{color:rgba(255,255,255,0.75);text-decoration:underline}
-.cta .upgrade-note a:hover{color:#fff}
-.cta .github-link{display:inline-flex;align-items:center;gap:8px;color:rgba(255,255,255,0.5);font-size:0.9rem;margin-top:24px;text-decoration:none;transition:color 0.2s}
-.cta .github-link:hover{color:rgba(255,255,255,0.8)}
-.cta .github-link svg{width:20px;height:20px;fill:currentColor}
-
-footer{background:var(--dark);border-top:1px solid rgba(255,255,255,0.08);padding:24px;text-align:center;color:rgba(255,255,255,0.3);font-size:0.85rem}
-footer a{color:rgba(255,255,255,0.5);text-decoration:none}
-</style>
+<title>Trackless Links - Safari Extension for Privacy &amp; URL Cleaning</title>
+<meta name="description" content="Strip tracking parameters, block cookie banners, watch YouTube in PiP, and get CRED-1 Source Credibility warnings on iPhone, iPad, and Mac. Links cleaned on-device.">
+<meta name="author" content="Alexander Loth">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://aloth.github.io/trackless-links/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trackless Links">
+<meta property="og:url" content="https://aloth.github.io/trackless-links/">
+<meta property="og:title" content="Trackless Links - Break the Tracking Chain in Safari">
+<meta property="og:description" content="Safari extension for iPhone, iPad, and Mac: strip URL trackers, block cookie banners, YouTube PiP, Siri Shortcuts, and CRED-1 Source Credibility.">
+<meta property="og:image" content="https://aloth.github.io/trackless-links/assets/social-preview.jpg">
+<meta property="og:image:alt" content="Trackless Links Pro on Mac and iPhone: URL cleaning, CRED-1 source credibility, and Safari privacy tweaks">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Trackless Links - Break the Tracking Chain in Safari">
+<meta name="twitter:description" content="Remove URL trackers, block cookie banners, watch YouTube in PiP, and check source credibility in Safari on iPhone, iPad, and Mac.">
+<meta name="twitter:image" content="https://aloth.github.io/trackless-links/assets/social-preview.jpg">
+<meta name="twitter:creator" content="@xlth">
+<meta name="theme-color" content="#0f1729">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "Trackless Links — Safari Extension for Privacy & URL Cleaning",
-  "operatingSystem": "iOS, macOS",
+  "@type": "SoftwareApplication",
+  "name": "Trackless Links",
+  "alternateName": "Trackless Links Pro",
+  "description": "Safari extension for iPhone, iPad, and Mac that strips tracking parameters from links, blocks cookie banners, cleans URLs via Siri Shortcuts and Share Sheet, adds YouTube Picture-in-Picture, and checks Source Credibility with CRED-1. Links cleaned on-device, zero data collection.",
   "applicationCategory": "https://schema.org/UtilitiesApplication",
-  "author": { "@type": "Person", "name": "Alexander Loth", "url": "https://alexloth.com/" },
-  "image": "https://raw.githubusercontent.com/aloth/trackless-links/main/assets/images/trackless-links-url-tracker-removal-privacy-hero.png",
-  "description": "Remove tracking codes, block cookie banners, use Siri Shortcuts to clean URLs hands-free, watch YouTube in Picture-in-Picture, and get Source Credibility warnings. Safari extension for iPhone, iPad & Mac. Links cleaned on-device, zero data collection.",
+  "operatingSystem": "iOS 17+, iPadOS 17+, macOS 14+",
   "url": "https://aloth.github.io/trackless-links/",
-  "installUrl": "https://apps.apple.com/app/id6754613166",
-  "offers": { "@type": "Offer", "category": "paid" },
-  "review": {
-    "@type": "Review",
-    "author": { "@type": "Organization", "name": "Mac & i" },
-    "datePublished": "2026-07",
-    "reviewBody": "useful for covering your digital tracks and getting around annoying website restrictions",
-    "url": "https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131"
-  }
+  "installUrl": "https://apps.apple.com/us/app/trackless-links-pro/id6754613166",
+  "image": "https://aloth.github.io/trackless-links/assets/social-preview.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Alexander Loth",
+    "url": "https://alexloth.com/"
+  },
+  "sameAs": "https://github.com/aloth/trackless-links"
 }
 </script>
+<style>
+:root{
+  --bg:#0c1424;
+  --surface:#132038;
+  --surface-2:#192a49;
+  --border:#23375a;
+  --text:#f0f5fc;
+  --muted:#b8cae3;
+  --accent:#64b5f6;
+  --gold:#ffd54f;
+  --teal:#2dd4bf;
+  --light-bg:#f8fafc;
+  --light-ink:#111827;
+  --light-muted:#4b5563;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#0c1424 0%,#152340 48%,#1b3559 100%);text-align:center;padding:38px 24px 40px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-120px;left:50%;transform:translateX(-50%);width:min(960px,100%);height:480px;background:radial-gradient(ellipse,rgba(100,181,246,0.18) 0%,rgba(45,212,191,0.08) 48%,transparent 72%);pointer-events:none}
+.hero-inner{position:relative;max-width:900px;margin:0 auto}
+.brand-lockup{display:inline-flex;align-items:center;gap:12px;margin-bottom:12px}
+.hero-icon{width:54px;height:54px;border-radius:13px;box-shadow:0 12px 28px rgba(0,0,0,0.42)}
+.brand-name{font-size:20px;font-weight:700;letter-spacing:-0.015em;color:#fff}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.18);border-radius:999px;padding:5px 14px;font-size:12.5px;font-weight:600;color:#dce8f9;margin-bottom:14px}
+.hero h1{font-size:clamp(30px,5.2vw,48px);font-weight:800;line-height:1.09;letter-spacing:-0.025em;margin:0 auto 12px;max-width:740px}
+.hero h1 span{background:linear-gradient(135deg,var(--accent),var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero .lead{font-size:clamp(15.5px,2.1vw,18.5px);color:var(--muted);max-width:600px;margin:0 auto 20px;line-height:1.55;text-wrap:balance}
+.hero-cta{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.app-store-btn{display:inline-flex;align-items:center}
+.app-store-btn img{height:48px;display:block}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 20px;border-radius:10px;background:rgba(255,255,255,0.09);color:#fff;border:1px solid rgba(255,255,255,0.24);font-weight:600;font-size:14.5px;text-decoration:none;transition:border-color .15s,transform .15s}
+.btn-ghost:hover{border-color:var(--accent);transform:translateY(-1px)}
+.hero-press{display:inline-flex;align-items:center;gap:8px;max-width:min(580px,100%);margin:0 auto 24px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);border-radius:12px;padding:9px 16px;font-size:13.5px;line-height:1.45;color:#d6e3f5;text-align:left}
+.hero-press a{color:inherit;text-decoration:none}
+.hero-press a:hover{text-decoration:underline}
+.hero-press cite{font-style:normal;font-weight:700;color:#fff;white-space:nowrap}
+.hero-devices{display:block;max-width:min(820px,100%);width:100%;height:auto;margin:0 auto}
+
+/* Before/After */
+.before-after{padding:64px 24px;background:#fff;color:var(--light-ink)}
+.before-after h2{text-align:center;font-size:clamp(24px,4vw,34px);font-weight:800;margin-bottom:34px;letter-spacing:-0.02em}
+.ba-container{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:780px;margin:0 auto}
+.ba-card{border-radius:16px;padding:24px;font-family:'SF Mono',ui-monospace,Menlo,monospace;font-size:13.5px;line-height:1.68;word-break:break-all}
+.ba-before{background:#fef2f2;border:2px solid #fecaca;color:#991b1b}
+.ba-before .label{color:#dc2626;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-weight:700;font-size:14px;margin-bottom:10px;display:block}
+.ba-after{background:#f0fdf4;border:2px solid #bbf7d0;color:#166534}
+.ba-after .label{color:#16a34a;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-weight:700;font-size:14px;margin-bottom:10px;display:block}
+.ba-before .tracker{background:#fecaca;padding:1px 4px;border-radius:3px}
+
+/* Features */
+.features{padding:64px 24px;background:var(--light-bg);color:var(--light-ink)}
+.features h2{text-align:center;font-size:clamp(24px,4vw,34px);font-weight:800;margin-bottom:10px;letter-spacing:-0.02em}
+.features .subtitle{text-align:center;color:var(--light-muted);font-size:16px;margin-bottom:40px;max-width:540px;margin-left:auto;margin-right:auto}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:0 auto}
+.feature-card{background:#fff;border-radius:16px;padding:24px;border:1px solid #e5e7eb}
+.feature-tag{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#1d4ed8;margin-bottom:8px}
+.feature-card h3{font-size:17px;font-weight:700;margin-bottom:8px;color:var(--light-ink)}
+.feature-card p{color:var(--light-muted);font-size:14.5px;line-height:1.55}
+
+/* Gallery */
+.gallery{padding:64px 24px;background:#0c1424;color:var(--text)}
+.gallery h2{text-align:center;font-size:clamp(24px,4vw,34px);font-weight:800;margin-bottom:10px;letter-spacing:-0.02em}
+.gallery .subtitle{text-align:center;color:var(--muted);font-size:16px;margin-bottom:40px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+.shot-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px 16px 16px;text-align:center}
+.shot-card img{width:100%;max-width:230px;height:auto;display:block;margin:0 auto 14px}
+.shot-card h3{font-size:15.5px;font-weight:700;color:#fff;margin-bottom:4px}
+.shot-card p{font-size:13.5px;color:var(--muted)}
+
+/* CRED-1 section */
+.credibility{padding:56px 24px;background:#f0fdf4;text-align:center;color:var(--light-ink)}
+.credibility h2{font-size:clamp(22px,3.5vw,30px);font-weight:800;margin-bottom:12px}
+.credibility p{color:var(--light-muted);max-width:600px;margin:0 auto 16px;line-height:1.6;font-size:15.5px}
+.cred-badges{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+.cred-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid #bbf7d0;border-radius:10px;padding:11px 20px;font-weight:600;font-size:14.5px;color:#166534;text-decoration:none}
+.cred-badge:hover{border-color:#16a34a}
+
+/* CTA */
+.cta{padding:64px 24px;background:var(--bg);text-align:center;color:#fff}
+.cta h2{font-size:clamp(24px,4vw,34px);font-weight:800;margin-bottom:10px;letter-spacing:-0.02em}
+.cta p{color:var(--muted);font-size:16px;margin-bottom:8px}
+.cta .platforms{color:#8fa5c5;font-size:14px;margin-bottom:24px}
+.cta .upgrade-note{color:#9eb3d1;font-size:14px;margin-top:18px}
+.cta .upgrade-note a{color:var(--accent)}
+
+footer{background:var(--bg);border-top:1px solid var(--border);padding:26px 24px;text-align:center;color:var(--muted);font-size:14px}
+footer a{color:var(--accent);text-decoration:none}
+footer a:hover{text-decoration:underline}
+
+@media(max-width:860px){
+  .feature-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .hero{padding:26px 16px 28px}
+  .hero-icon{width:46px;height:46px;border-radius:11px}
+  .brand-name{font-size:18px}
+  .hero-badge{font-size:12px;margin-bottom:12px}
+  .hero .lead{margin-bottom:16px}
+  .hero-cta{gap:10px;margin-bottom:14px}
+  .app-store-btn img{height:44px}
+  .btn-ghost{height:44px;padding:0 16px;font-size:14px}
+  .hero-press{font-size:12.5px;margin-bottom:18px}
+  .ba-container,.feature-grid,.gallery-grid{grid-template-columns:1fr}
+}
+</style>
 </head>
 <body>
 
-<section class="hero">
-  <div class="hero-badge">🛡️ Safari Extension for iPhone, iPad & Mac</div>
-  <h1>Break the<br><span>tracking chain.</span></h1>
-  <p>Strip tracking from every link you tap. Block cookie banners before they load. Clean URLs hands-free with Siri. Watch YouTube in Picture-in-Picture. Quietly powerful, and every link is cleaned on your device.</p>
-  <p class="hero-tagline">✨ Resolve short links &middot; Clean &amp; Copy Text &middot; Pause on this site &middot; Siri Shortcuts</p>
-  <a href="https://apps.apple.com/us/app/trackless-links-pro/id6754613166" class="app-store-btn">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
-  </a>
-  <p class="hero-press">📰&nbsp;<span><a href="https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131">&ldquo;useful for covering your digital tracks and getting around annoying website restrictions&rdquo; &mdash; <cite>Mac &amp; i 4/2026</cite></a></span></p>
-  <img src="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/images/trackless-links-url-tracker-removal-privacy-hero.png" alt="Trackless Links Safari extension removing URL trackers" class="hero-image" loading="eager">
-</section>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand-lockup">
+      <img src="assets/app-icon.png" alt="Trackless Links app icon" class="hero-icon" width="54" height="54">
+      <span class="brand-name">Trackless Links</span>
+    </div>
+    <div>
+      <span class="hero-badge">Safari Extension &middot; iPhone, iPad &amp; Mac</span>
+    </div>
+    <h1>Break the <span>tracking chain.</span></h1>
+    <p class="lead">Strip tracking parameters, block cookie banners, clean links with Siri&nbsp;Shortcuts, watch YouTube in PiP, and spot unreliable domains with CRED-1. Links cleaned on&#8209;device.</p>
+    <div class="hero-cta">
+      <a href="https://apps.apple.com/us/app/trackless-links-pro/id6754613166" class="app-store-btn">
+        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Trackless Links Pro on the App Store">
+      </a>
+      <a href="#features" class="btn-ghost">Explore Features</a>
+    </div>
+    <div>
+      <div class="hero-press">
+        <a href="https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131" target="_blank" rel="noopener">
+          <cite>Mac&nbsp;&amp;&nbsp;i&nbsp;4/2026:</cite> &ldquo;Significantly cheaper and easier to use&rdquo; than StopTheMadness&nbsp;Pro
+        </a>
+      </div>
+    </div>
+    <img src="assets/hero-devices.png" alt="Trackless Links Pro on macOS and iPhone showing URL cleaning (132 to 20 characters) and CRED-1 source credibility" class="hero-devices" width="1160" height="712" loading="eager">
+  </div>
+</header>
 
 <section class="before-after">
-  <h2>See the difference</h2>
+  <h2>What you share vs. what you mean to share</h2>
   <div class="ba-container">
     <div class="ba-card ba-before">
-      <span class="label">❌ Before</span>
-      https://example.com/article<span class="tracker">?utm_source=twitter&utm_medium=social&utm_campaign=spring2026&ref=t.co&fbclid=IwAR3x...</span>
+      <span class="label">Before</span>
+      https://example.com/article<span class="tracker">?utm_source=twitter&amp;utm_medium=social&amp;fbclid=IwAR3x9k2mN8pQ&amp;si=aB3dE5fG</span>
     </div>
     <div class="ba-card ba-after">
-      <span class="label">✅ After</span>
+      <span class="label">After Trackless Links</span>
       https://example.com/article
     </div>
   </div>
 </section>
 
-<section class="features">
-  <h2>More than a URL cleaner</h2>
-  <p class="subtitle">Eleven tools that make browsing better, built into one lightweight extension.</p>
+<section class="features" id="features">
+  <h2>Clean links, calmer browsing</h2>
+  <p class="subtitle">Native Safari extension plus iOS Share Sheet and Siri Shortcuts - one purchase across iPhone, iPad, and Mac.</p>
   <div class="feature-grid">
     <div class="feature-card">
-      <div class="feature-icon">🧹</div>
-      <h3>Tracker Removal</h3>
-      <p>Strips utm_*, fbclid, gclid, and dozens more tracking parameters automatically from every URL. Optionally removes the share IDs that YouTube, Instagram, TikTok, Spotify, and X add to shared links.</p>
+      <span class="feature-tag">URL Cleaning</span>
+      <h3>Tracker &amp; Share ID Removal</h3>
+      <p>Strips utm_*, fbclid, gclid, and dozens of tracking parameters automatically. Optionally removes share IDs from YouTube, Instagram, TikTok, Spotify, and X.</p>
     </div>
     <div class="feature-card">
-      <div class="feature-icon">📤</div>
-      <h3>Share Sheet</h3>
-      <p>Clean a link from any app on iPhone and iPad. Tap Resolve to see where a t.co, bit.ly, TikTok, or Reddit short link leads, or clean every link in a message with Clean &amp; Copy Text.</p>
+      <span class="feature-tag">iOS &amp; iPadOS</span>
+      <h3>Share Sheet &amp; Short Links</h3>
+      <p>Clean links from any app, resolve t.co, bit.ly, TikTok, or Reddit short links on tap, or clean every URL inside a message with Clean &amp; Copy Text.</p>
     </div>
     <div class="feature-card">
-      <div class="feature-icon">🌐</div>
-      <h3>Open in Safari</h3>
-      <p>Keep links inside Safari instead of jumping into installed apps. Per-domain toggles for Instagram, X, YouTube, TikTok, Reddit, LinkedIn, Pinterest, Spotify, plus custom domains.</p>
+      <span class="feature-tag">Safari Control</span>
+      <h3>Cookie Banners &amp; Browser Tweaks</h3>
+      <p>Hide cookie banners before they render (or auto-reject tracking), restore text selection, stop autoplay, block "Open App" nags, and stay in Safari.</p>
     </div>
     <div class="feature-card">
-      <div class="feature-icon">📺</div>
+      <span class="feature-tag">Video</span>
       <h3>YouTube Picture-in-Picture</h3>
-      <p>Watch any YouTube video in PiP without leaving the page. Swipe up or lock your device to start automatically, or long-press the video.</p>
+      <p>Watch YouTube videos in PiP without leaving Safari. Swipe up or lock your device to keep playing, or long-press the video.</p>
     </div>
     <div class="feature-card">
-      <div class="feature-icon">🎙️</div>
-      <h3>Siri Shortcuts & Action Button</h3>
-      <p>Five ready-to-use actions: Clean URL, Check Credibility, Batch Clean, and more. Trigger from the Lock Screen, Action Button, or just ask Siri.</p>
+      <span class="feature-tag">Automation</span>
+      <h3>Siri Shortcuts &amp; Redirects</h3>
+      <p>Five built-in Shortcut actions (Clean URL, Check Credibility, Batch Clean) plus custom redirect rules and quick Wayback Machine / Web Archive access.</p>
     </div>
     <div class="feature-card">
-      <div class="feature-icon">🍪</div>
-      <h3>Cookie Banner Blocking</h3>
-      <p>Banners disappear before they render. Native Content Blocker for instant hiding, with auto-reject mode to decline tracking for you.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🔀</div>
-      <h3>Smart Redirects</h3>
-      <p>Custom redirect rules to skip amp pages, paywalls, or route through preferred mirrors.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">⚠️</div>
-      <h3>Source Credibility</h3>
-      <p>Powered by the CRED-1 dataset. Get warnings for low-credibility domains, with optional auto-updates to keep the bundled dataset current.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🔧</div>
-      <h3>Browser Tweaks</h3>
-      <p>Re-enable text selection, disable autoplay videos, remove overlay popups and "Open App" nags, and fix broken right-click. If a site misbehaves, pause Trackless Links on just that site.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">📦</div>
-      <h3>Web Archive</h3>
-      <p>Quick access to archived versions of pages via the Wayback Machine, archive.today, ghostarchive.org, and more.</p>
-    </div>
-    <div class="feature-card">
-      <div class="feature-icon">🔒</div>
-      <h3>Zero Data Collection</h3>
-      <p>Links are cleaned on-device. No analytics, no telemetry, no accounts. The app goes online only when needed, and the privacy policy lists every connection.</p>
+      <span class="feature-tag">Research</span>
+      <h3>CRED-1 Source Credibility</h3>
+      <p>Optional warnings for low-credibility domains powered by the open CRED-1 dataset, checked locally on device with optional weekly updates.</p>
     </div>
   </div>
 </section>
 
-<section class="screenshots">
-  <h2>See it in action</h2>
-  <div class="screenshot-scroll">
-    <img src="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/social-media/trackless-links_trackless-links-share-sheet-resolve-short-link_on_trackless-links-ios-screenshot-backdrop-clean-minimalist.jpg" alt="Share Sheet resolving a t.co short link" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/social-media/trackless-links_trackless-links-share-sheet-clean-copy-text_on_trackless-links-pro-marketing-background-dark-gold-accent.jpg" alt="Share Sheet cleaning every link in shared text" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/social-media/trackless-links_trackless-links-ios-safari-extension-dashboard_on_trackless-links-app-store-background-blue-teal-gradient.jpg" alt="Safari extension dashboard" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/social-media/trackless-links_trackless-links-url-tracking-filter-list_on_trackless-links-ios-screenshot-backdrop-clean-minimalist.jpg" alt="URL tracking filter list" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/social-media/trackless-links_trackless-links-pro-safari-extension-popup_on_trackless-links-pro-marketing-background-dark-gold-accent.jpg" alt="Safari extension popup" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/social-media/trackless-links_trackless-links-custom-url-redirect-rules_on_trackless-links-ios-screenshot-backdrop-clean-minimalist.jpg" alt="Custom redirect rules" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/social-media/trackless-links_trackless-links-browser-privacy-tweaks_on_trackless-links-app-store-background-blue-teal-gradient.jpg" alt="Browser privacy tweaks" loading="lazy">
-    <img src="https://raw.githubusercontent.com/aloth/trackless-links/main/assets/social-media/trackless-links_trackless-links-pro-web-archive-settings_on_trackless-links-app-store-background-blue-teal-gradient.jpg" alt="Web archive settings" loading="lazy">
+<section class="gallery" id="screenshots">
+  <h2>See it on iPhone &amp; Mac</h2>
+  <p class="subtitle">Native SwiftUI interface with optional private iCloud sync across all your Apple devices.</p>
+  <div class="gallery-grid">
+    <div class="shot-card">
+      <img src="assets/gallery/01-test-link.png" alt="Test Your Setup showing URL stripped from 132 to 20 characters" width="402" height="848" loading="lazy">
+      <h3>Instant URL Test</h3>
+      <p>See tracking parameters stripped live before opening in Safari.</p>
+    </div>
+    <div class="shot-card">
+      <img src="assets/gallery/02-credibility.png" alt="CRED-1 Source Credibility intelligence settings and statistics" width="402" height="848" loading="lazy">
+      <h3>CRED-1 Credibility</h3>
+      <p>On-device warnings backed by 2,600+ rated domains.</p>
+    </div>
+    <div class="shot-card">
+      <img src="assets/gallery/03-dashboard.png" alt="Trackless Links overview dashboard showing active protections" width="402" height="848" loading="lazy">
+      <h3>Overview Dashboard</h3>
+      <p>Active filters, redirects, tweaks, and credibility at a glance.</p>
+    </div>
+    <div class="shot-card">
+      <img src="assets/gallery/04-tweaks.png" alt="Browser privacy tweaks including Archive Search and text selection" width="402" height="848" loading="lazy">
+      <h3>Browser Tweaks</h3>
+      <p>Web Archive buttons, YouTube PiP, and site annoyance fixes.</p>
+    </div>
+    <div class="shot-card">
+      <img src="assets/gallery/05-filters.png" alt="Tracking filter list with per-parameter toggles" width="402" height="848" loading="lazy">
+      <h3>Tracking Filter List</h3>
+      <p>Built-in and custom tracking parameter rules, synced via iCloud.</p>
+    </div>
+    <div class="shot-card">
+      <img src="assets/gallery/06-redirects.png" alt="Custom URL redirect rules in Trackless Links" width="402" height="848" loading="lazy">
+      <h3>Custom Redirects</h3>
+      <p>Rewrite domains automatically with your own redirect rules.</p>
+    </div>
   </div>
 </section>
 
 <section class="credibility">
-  <h2>🛡️ Powered by CRED-1</h2>
-  <p>Trackless Links uses the open-source CRED-1 domain credibility dataset to warn you about unreliable sources before you engage with their content. Source Credibility stays off by default, and optional CRED-1 auto-updates let you keep the bundled on-device dataset aligned with the latest published release.</p>
-  <p>CRED-1 is an open research dataset (CC BY 4.0) presented at ACM WebSci 2026. It is rebuilt weekly from openly licensed sources, so anyone can inspect, verify, or reuse the data behind the warnings.</p>
+  <h2>Powered by CRED-1</h2>
+  <p>Trackless Links uses the open-source CRED-1 domain credibility dataset (CC BY 4.0, presented at ACM WebSci 2026) to warn about unreliable sources locally on your device. Source Credibility stays opt-in and off by default.</p>
   <div class="cred-badges">
-    <a href="https://aloth.github.io/cred-1/#lookup" class="cred-badge">
-      🔎 Check a Domain in CRED-1 →
-    </a>
-    <a href="https://github.com/aloth/cred-1" class="cred-badge">
-      📊 Explore the CRED-1 Dataset →
-    </a>
-    <a href="https://doi.org/10.2139/ssrn.6448466" class="cred-badge">
-      📄 Read the Paper →
-    </a>
+    <a href="https://aloth.github.io/cred-1/#lookup" class="cred-badge">Check a Domain in CRED-1 &rarr;</a>
+    <a href="https://github.com/aloth/cred-1" class="cred-badge">Explore the CRED-1 Dataset &rarr;</a>
+    <a href="https://doi.org/10.2139/ssrn.6448466" class="cred-badge">Read the Paper &rarr;</a>
   </div>
 </section>
 
 <section class="cta">
   <h2>Browse without being tracked</h2>
-  <p>One purchase. Universal for iPhone, iPad &amp; Mac.</p>
-  <p class="platforms">Requires iOS 17+ / macOS 14+ · iCloud Sync included</p>
+  <p>One-time purchase. Universal for iPhone, iPad &amp; Mac.</p>
+  <p class="platforms">Requires iOS 17+ / macOS 14+ &middot; iCloud Sync included &middot; Zero data collection</p>
   <a href="https://apps.apple.com/us/app/trackless-links-pro/id6754613166" class="app-store-btn">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Trackless Links Pro on the App Store">
   </a>
-  <p class="upgrade-note">Already have Trackless Links? The <a href="https://apps.apple.com/app-bundle/id1850924833">Upgrade Bundle</a> charges only the price difference.</p>
-  <br>
-  <a href="https://github.com/aloth/trackless-links" class="github-link">
-    <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-    View on GitHub ⭐
-  </a>
+  <p class="upgrade-note">Already own Trackless Links? The <a href="https://apps.apple.com/app-bundle/id1850924833">Upgrade Bundle</a> charges only the price difference.</p>
 </section>
 
 <footer>
-  <p>Made by <a href="https://alexloth.com">Alexander Loth</a> · Part of the <strong>Mindful Apps</strong> family</p>
-  <p><a href="https://github.com/aloth/mindful-coffee">Mindful Coffee</a> · <a href="https://github.com/aloth/mindful-body">Mindful Body</a></p>
+  <p>Trackless Links by <a href="https://alexloth.com/">Alexander Loth</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="mailto:support@alexloth.com">Support</a> &middot; <a href="https://github.com/aloth/trackless-links">GitHub</a> &middot; <a href="https://aloth.github.io/mindful-coffee/">Mindful Coffee</a> &middot; <a href="https://aloth.github.io/mindful-body/">Mindful Body</a></p>
 </footer>
 
 </body>

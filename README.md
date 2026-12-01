@@ -1,6 +1,6 @@
 🇺🇸 **English** | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇯🇵 [日本語](README_ja.md) | 🇨🇳 [中文](README_zh-Hans.md)
 
-# Trackless Links – Safari Extension for Privacy, URL Cleaning & Tracker Blocking
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – Safari Extension for Privacy, URL Cleaning & Tracker Blocking
 
 [![App Store](https://img.shields.io/badge/App_Store-Download-blue?logo=apple&logoColor=white)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
@@ -13,8 +13,10 @@ Already own Trackless Links? The [Upgrade Bundle](https://apps.apple.com/app-bun
 [![Reviewed in Mac & i 4/2026](https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat)](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)
 
 <p align="center">
-  <img src="assets/images/trackless-links-url-tracker-removal-privacy-hero.png" alt="Trackless Links — break the tracking chain and browse with clean, private URLs" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
+
+**[aloth.github.io/trackless-links](https://aloth.github.io/trackless-links/)** · **[Privacy Policy](https://aloth.github.io/trackless-links/privacy.html)**
 
 **The Safari extension that removes tracking codes, redirects annoying sites, and restores website functionality you've been missing.**
 
@@ -28,13 +30,13 @@ Built with a clean, modern design, Trackless Links feels light and powerful on i
 
 ## 🚀 Download Now
 
-### Trackless Links Pro — Best for Mac Users
+### Trackless Links Pro - Best for Mac Users
 **One purchase. iPhone + iPad + Mac.** Full feature set with seamless iCloud sync across all your Apple devices.
 
 [![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
-### Trackless Links — Best for iPhone & iPad
-Complete privacy protection and browsing control for iOS. **iOS only — Mac users need Pro.**
+### Trackless Links - Best for iPhone & iPad
+Complete privacy protection and browsing control for iOS. **iOS only - Mac users need Pro.**
 
 [![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-extension/id6749830894?platform=iphone)
 
@@ -58,36 +60,36 @@ Stop sharing links that expose your browsing habits.
 
 Keep links **inside Safari** instead of jumping into the installed app every time you tap one.
 
-- **Per-domain control** — toggle Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest, and Spotify individually
-- **Custom domains** — add any site you want to keep in Safari
-- **Off by default** — opt in only for the apps that bug you
+- **Per-domain control** - toggle Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest, and Spotify individually
+- **Custom domains** - add any site you want to keep in Safari
+- **Off by default** - opt in only for the apps that bug you
 - Stops the constant context-switch when sharing or browsing links
 
 ### 📺 YouTube Picture-in-Picture
 
 Finally on the free tier. Watch any YouTube video in PiP without leaving the page.
 
-- **Auto-PiP**: swipe up to the home screen or lock your device while a YouTube video plays — PiP starts automatically
+- **Auto-PiP**: swipe up to the home screen or lock your device while a YouTube video plays - PiP starts automatically
 - **Long-press**: hold a video for about half a second to start PiP on demand
-- **Off by default** — enable in **Settings → Tweaks → Enable Picture-in-Picture**
+- **Off by default** - enable in **Settings → Tweaks → Enable Picture-in-Picture**
 
 ### 🎙️ Siri Shortcuts & Action Button
 
-Clean links hands-free — from the Lock Screen, Action Button, or just by asking Siri.
+Clean links hands-free - from the Lock Screen, Action Button, or just by asking Siri.
 
-- **Five ready-to-use actions** — Clean URL, Check Credibility, Clean & Check, Batch Clean, Open in Archive
-- **Action Button support** — assign any action to your iPhone's Action Button
-- **Shortcuts integration** — combine with other apps in automation workflows
-- **Share Sheet** — clean links directly from any app's share menu
+- **Five ready-to-use actions** - Clean URL, Check Credibility, Clean & Check, Batch Clean, Open in Archive
+- **Action Button support** - assign any action to your iPhone's Action Button
+- **Shortcuts integration** - combine with other apps in automation workflows
+- **Share Sheet** - clean links directly from any app's share menu
 
 ### 🍪 Cookie & Consent Banner Blocking
 
 Banners hidden before they even render. No more "Accept All" fatigue.
 
-- **Native Content Blocker** — works at Safari's rendering layer for instant blocking
-- **Hundreds of cookie banners covered** — consent popups disappear automatically
-- **Auto-reject mode** — clicks "Reject All" where possible
-- **Zero page load impact** — faster than JavaScript-based blockers
+- **Native Content Blocker** - works at Safari's rendering layer for instant blocking
+- **Hundreds of cookie banners covered** - consent popups disappear automatically
+- **Auto-reject mode** - clicks "Reject All" where possible
+- **Zero page load impact** - faster than JavaScript-based blockers
 
 ### 🔀 Smart URL Redirects
 
@@ -116,7 +118,7 @@ Restore the web functionality that sites try to break.
 - **Hide "Open App" nags** on Reddit, YouTube, and Instagram, plus "Get Chrome" and "Switch to Edge" banners
 - **Pause on this site** when a site misbehaves: no cleaning, tweaks, or banner hiding there until you resume it (paused sites are listed in Settings)
 
-### 🔍 Source Credibility — Know Before You Click
+### 🔍 Source Credibility - Know Before You Click
 
 Get warned when visiting sites known for misinformation, fake news, or conspiracy theories.
 
@@ -267,8 +269,8 @@ Safari extension, tracker blocker, URL cleaner, privacy extension, remove utm pa
 
 ## 🔗 Related Projects
 
-- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) — Smart caffeine tracking with sleep prediction & cortisol rhythm modeling
-- [**Mindful Body**](https://github.com/aloth/mindful-body) — Body composition tracker with HealthKit, iCloud sync & progress photos
+- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) - Smart caffeine tracking with sleep prediction & cortisol rhythm modeling
+- [**Mindful Body**](https://github.com/aloth/mindful-body) - Body composition tracker with HealthKit, iCloud sync & progress photos
 
 ---
 

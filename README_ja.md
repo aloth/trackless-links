@@ -1,10 +1,12 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇯🇵 **日本語** | 🇨🇳 [中文](README_zh-Hans.md)
 
-# Trackless Links – プライバシー保護・URL浄化・トラッカーブロックのSafari拡張機能
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – プライバシー保護・URL浄化・トラッカーブロックのSafari拡張機能
 
 <p align="center">
-  <img src="assets/images/trackless-links-url-tracker-removal-privacy-hero.png" alt="Trackless Links — break the tracking chain and browse with clean, private URLs" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
+
+**[aloth.github.io/trackless-links](https://aloth.github.io/trackless-links/)** · **[Privacy Policy](https://aloth.github.io/trackless-links/privacy.html)**
 
 <p align="center">
   <a href="https://github.com/aloth/cred-1"><img src="https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat" alt="Powered by CRED-1"></a>
@@ -24,15 +26,15 @@
 
 ## 🚀 今すぐダウンロード
 
-### Trackless Links Pro — Macユーザーに最適
+### Trackless Links Pro - Macユーザーに最適
 **1回の購入でiPhone + iPad + Mac。** すべてのAppleデバイスでシームレスなiCloud同期とフル機能を提供。
 
 [![App Storeでダウンロード](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
 すでにTrackless Linksをお持ちですか？[アップグレードバンドル](https://apps.apple.com/app-bundle/id1850924833)なら差額のみで、全額を再度支払う必要はありません。
 
-### Trackless Links — iPhone & iPadに最適
-iOS向けの完全なプライバシー保護とブラウジングコントロール。**iOS専用 — MacではProが必要です。**
+### Trackless Links - iPhone & iPadに最適
+iOS向けの完全なプライバシー保護とブラウジングコントロール。**iOS専用 - MacではProが必要です。**
 
 [![App Storeでダウンロード](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-extension/id6749830894?platform=iphone)
 
@@ -56,36 +58,36 @@ iOS向けの完全なプライバシー保護とブラウジングコントロ�
 
 タップしたリンクをインストール済みアプリではなく、**Safariの中で開く**ように強制します。
 
-- **ドメインごとの制御** — Instagram、X (Twitter)、YouTube、TikTok、Reddit、LinkedIn、Pinterest、Spotifyを個別に切り替え
-- **カスタムドメイン** — Safariで開きたいサイトを自由に追加
-- **初期状態はオフ** — 気になるアプリだけオンに
+- **ドメインごとの制御** - Instagram、X (Twitter)、YouTube、TikTok、Reddit、LinkedIn、Pinterest、Spotifyを個別に切り替え
+- **カスタムドメイン** - Safariで開きたいサイトを自由に追加
+- **初期状態はオフ** - 気になるアプリだけオンに
 - リンクを共有したりタップしたりするたびにアプリ間をジャンプさせられる烦わしさとさよなら
 
 ### 📺 YouTubeのピクチャーインピクチャー
 
 Free版でもついに実現。ページを離れずにYouTube動画をPiPで視聴できます。
 
-- **自動PiP**：YouTube動画再生中にホーム画面へスワイプ、またはデバイスをロック — PiPが自動で開始
+- **自動PiP**：YouTube動画再生中にホーム画面へスワイプ、またはデバイスをロック - PiPが自動で開始
 - **長押し**：動画を約半秒長押ししてPiPを手動で開始
-- **初期状態はオフ** — **設定 → 調整 → ピクチャーインピクチャーを有効化**でオンにできます
+- **初期状態はオフ** - **設定 → 調整 → ピクチャーインピクチャーを有効化**でオンにできます
 
 ### 🎙️ Siriショートカット & アクションボタン
 
-手ぶらでリンクをクリーンに — ロック画面、アクションボタン、またはSiriに話しかけるだけ。
+手ぶらでリンクをクリーンに - ロック画面、アクションボタン、またはSiriに話しかけるだけ。
 
-- **5つのアクション** — URLクリーニング、信頼性チェック、両方、バッチ処理、アーカイブで開く
-- **アクションボタン対応** — iPhoneのアクションボタンに任意のアクションを割り当て
-- **ショートカット統合** — 他のアプリと組み合わせて自動化ワークフローを作成
-- **共有メニュー** — どのアプリからでもリンクを直接クリーニング
+- **5つのアクション** - URLクリーニング、信頼性チェック、両方、バッチ処理、アーカイブで開く
+- **アクションボタン対応** - iPhoneのアクションボタンに任意のアクションを割り当て
+- **ショートカット統合** - 他のアプリと組み合わせて自動化ワークフローを作成
+- **共有メニュー** - どのアプリからでもリンクを直接クリーニング
 
 ### 🍪 Cookie・同意バナーのブロック
 
 バナーは表示される前に消えます。「すべて受け入れる」疲れとおさらば。
 
-- **ネイティブContent Blocker** — Safariのレンダリング層で動作し、瞬時にブロック
-- **数百のCookieバナーに対応** — 同意ポップアップが自動的に消えます
-- **自動拒否モード** — 可能な場合は「すべて拒否」をクリック
-- **ページ読み込みへの影響なし** — JavaScriptベースのブロッカーより高速
+- **ネイティブContent Blocker** - Safariのレンダリング層で動作し、瞬時にブロック
+- **数百のCookieバナーに対応** - 同意ポップアップが自動的に消えます
+- **自動拒否モード** - 可能な場合は「すべて拒否」をクリック
+- **ページ読み込みへの影響なし** - JavaScriptベースのブロッカーより高速
 
 ### 🔀 スマートURLリダイレクト
 
@@ -114,7 +116,7 @@ Free版でもついに実現。ページを離れずにYouTube動画をPiPで視
 - **「アプリを開く」の案内を非表示** – Reddit、YouTube、Instagramのほか、「Chromeをダウンロード」「Edgeに切り替え」バナーも
 - **このサイトで一時停止**：サイトがうまく動かないときに。再開するまで、そのサイトではクリーンアップ、調整、バナーの非表示を行いません（一時停止中のサイトは設定に一覧表示）
 
-### 🔍 ソース信頼性 — クリック前に確認
+### 🔍 ソース信頼性 - クリック前に確認
 
 誤情報やフェイクニュースで知られるサイトを訪問する際に警告します。
 
@@ -265,8 +267,8 @@ Safari拡張機能、トラッカーブロッカー、URL浄化、プライバ�
 
 ## 🔗 関連プロジェクト
 
-- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) — 睡眠予測とコルチゾールリズムモデリングを備えたスマートなカフェイントラッキング
-- [**Mindful Body**](https://github.com/aloth/mindful-body) — HealthKit、iCloud同期、進捗写真に対応した体組成トラッカー
+- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) - 睡眠予測とコルチゾールリズムモデリングを備えたスマートなカフェイントラッキング
+- [**Mindful Body**](https://github.com/aloth/mindful-body) - HealthKit、iCloud同期、進捗写真に対応した体組成トラッカー
 
 ---
 

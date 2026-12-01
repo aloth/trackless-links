@@ -1,10 +1,12 @@
 🇺🇸 [English](README.md) | 🇩🇪 **Deutsch** | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇯🇵 [日本語](README_ja.md) | 🇨🇳 [中文](README_zh-Hans.md)
 
-# Trackless Links – Safari-Erweiterung für Datenschutz, URL-Bereinigung & Tracker-Blockierung
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – Safari-Erweiterung für Datenschutz, URL-Bereinigung & Tracker-Blockierung
 
 <p align="center">
-  <img src="assets/images/trackless-links-url-tracker-removal-privacy-hero.png" alt="Trackless Links — break the tracking chain and browse with clean, private URLs" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
+
+**[aloth.github.io/trackless-links](https://aloth.github.io/trackless-links/)** · **[Privacy Policy](https://aloth.github.io/trackless-links/privacy.html)**
 
 <p align="center">
   <a href="https://github.com/aloth/cred-1"><img src="https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat" alt="Powered by CRED-1"></a>
@@ -24,15 +26,15 @@ Mit einem klaren, modernen Design fühlt sich Trackless Links leicht und leistun
 
 ## 🚀 Jetzt herunterladen
 
-### Trackless Links Pro — Ideal für Mac-Nutzer
+### Trackless Links Pro - Ideal für Mac-Nutzer
 **Ein Kauf. iPhone + iPad + Mac.** Voller Funktionsumfang mit nahtloser iCloud-Synchronisierung über alle Apple-Geräte.
 
 [![Im App Store laden](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
 Du besitzt Trackless Links bereits? Das [Upgrade-Bundle](https://apps.apple.com/app-bundle/id1850924833) berechnet nur die Preisdifferenz, nicht noch einmal den vollen Preis.
 
-### Trackless Links — Ideal für iPhone & iPad
-Vollständiger Datenschutz und Browsing-Kontrolle für iOS. **Nur für iOS — für den Mac brauchst du Pro.**
+### Trackless Links - Ideal für iPhone & iPad
+Vollständiger Datenschutz und Browsing-Kontrolle für iOS. **Nur für iOS - für den Mac brauchst du Pro.**
 
 [![Im App Store laden](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-extension/id6749830894?platform=iphone)
 
@@ -56,36 +58,36 @@ Schluss mit Links, die dein Surfverhalten verraten.
 
 Links bleiben **in Safari**, statt jedes Mal in die installierte App zu springen.
 
-- **Pro Domain steuerbar** — Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest und Spotify einzeln umschaltbar
-- **Eigene Domains** — beliebige Seiten hinzufügen, die du in Safari halten möchtest
-- **Standardmäßig aus** — nur für die Apps aktivieren, die dich nerven
+- **Pro Domain steuerbar** - Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest und Spotify einzeln umschaltbar
+- **Eigene Domains** - beliebige Seiten hinzufügen, die du in Safari halten möchtest
+- **Standardmäßig aus** - nur für die Apps aktivieren, die dich nerven
 - Schluss mit dem ständigen App-Wechsel beim Teilen oder Browsen von Links
 
 ### 📺 Bild-in-Bild auf YouTube
 
 Endlich auch in der Standardversion. Jedes YouTube-Video im PiP weiterschauen, ohne die Seite zu verlassen.
 
-- **Auto-PiP**: Während ein Video läuft, zum Home-Bildschirm wischen oder das Gerät sperren — PiP startet automatisch
+- **Auto-PiP**: Während ein Video läuft, zum Home-Bildschirm wischen oder das Gerät sperren - PiP startet automatisch
 - **Lange drücken**: Video etwa eine halbe Sekunde gedrückt halten, um PiP manuell zu starten
-- **Standardmäßig aus** — aktivieren unter **Einstellungen → Tweaks → Bild-in-Bild aktivieren**
+- **Standardmäßig aus** - aktivieren unter **Einstellungen → Tweaks → Bild-in-Bild aktivieren**
 
 ### 🎙️ Siri Kurzbefehle & Aktionstaste
 
-Links bereinigen ohne Tippen — vom Sperrbildschirm, per Aktionstaste oder einfach per Siri.
+Links bereinigen ohne Tippen - vom Sperrbildschirm, per Aktionstaste oder einfach per Siri.
 
-- **Fünf fertige Aktionen** — URL bereinigen, Glaubwürdigkeit prüfen, Beides, Stapelverarbeitung, Im Archiv öffnen
-- **Aktionstaste** — jede Aktion direkt auf die Aktionstaste legen
-- **Kurzbefehle-Integration** — mit anderen Apps in Automationen kombinieren
-- **Teilen-Menü** — Links direkt aus jeder App bereinigen
+- **Fünf fertige Aktionen** - URL bereinigen, Glaubwürdigkeit prüfen, Beides, Stapelverarbeitung, Im Archiv öffnen
+- **Aktionstaste** - jede Aktion direkt auf die Aktionstaste legen
+- **Kurzbefehle-Integration** - mit anderen Apps in Automationen kombinieren
+- **Teilen-Menü** - Links direkt aus jeder App bereinigen
 
 ### 🍪 Cookie- & Consent-Banner blockieren
 
 Banner verschwinden, bevor sie überhaupt gerendert werden. Schluss mit "Alle akzeptieren".
 
-- **Nativer Content Blocker** — arbeitet auf Safaris Rendering-Ebene für sofortiges Blockieren
-- **Hunderte Cookie-Banner abgedeckt** — Consent-Popups verschwinden automatisch
-- **Auto-Reject-Modus** — klickt "Alle ablehnen" wo möglich
-- **Kein Einfluss auf Ladezeiten** — schneller als JavaScript-basierte Blocker
+- **Nativer Content Blocker** - arbeitet auf Safaris Rendering-Ebene für sofortiges Blockieren
+- **Hunderte Cookie-Banner abgedeckt** - Consent-Popups verschwinden automatisch
+- **Auto-Reject-Modus** - klickt "Alle ablehnen" wo möglich
+- **Kein Einfluss auf Ladezeiten** - schneller als JavaScript-basierte Blocker
 
 ### 🔀 Intelligente URL-Weiterleitungen
 
@@ -114,7 +116,7 @@ Stelle die Web-Funktionen wieder her, die Seiten gerne kaputt machen.
 - **„App öffnen“-Hinweise ausblenden** auf Reddit, YouTube und Instagram, dazu Banner wie „Chrome laden“ und „Zu Edge wechseln“
 - **Auf dieser Website pausieren**, wenn eine Website nicht richtig funktioniert: Dort wird nichts bereinigt, angepasst oder ausgeblendet, bis du sie fortsetzt (pausierte Websites findest du in den Einstellungen)
 
-### 🔍 Quellen-Glaubwürdigkeit — Wissen vor dem Klick
+### 🔍 Quellen-Glaubwürdigkeit - Wissen vor dem Klick
 
 Werde gewarnt, wenn du Seiten besuchst, die für Falschinformationen, Fake News oder Verschwörungstheorien bekannt sind.
 
@@ -265,8 +267,8 @@ Safari-Erweiterung, Tracker-Blocker, URL-Bereinigung, Datenschutz-Erweiterung, u
 
 ## 🔗 Verwandte Projekte
 
-- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) — Intelligentes Koffein-Tracking mit Schlafvorhersage und Cortisol-Rhythmus-Modellierung
-- [**Mindful Body**](https://github.com/aloth/mindful-body) — Körperzusammensetzungs-Tracker mit HealthKit, iCloud-Synchronisation und Fortschrittsfotos
+- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) - Intelligentes Koffein-Tracking mit Schlafvorhersage und Cortisol-Rhythmus-Modellierung
+- [**Mindful Body**](https://github.com/aloth/mindful-body) - Körperzusammensetzungs-Tracker mit HealthKit, iCloud-Synchronisation und Fortschrittsfotos
 
 ---
 

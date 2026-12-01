@@ -1,6 +1,6 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 **Español** | 🇫🇷 [Français](README_fr.md) | 🇯🇵 [日本語](README_ja.md) | 🇨🇳 [中文](README_zh-Hans.md)
 
-# Trackless Links – Extensión de Safari para privacidad, limpieza de URLs y bloqueo de rastreadores
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – Extensión de Safari para privacidad, limpieza de URLs y bloqueo de rastreadores
 
 [![App Store](https://img.shields.io/badge/App_Store-Download-blue?logo=apple&logoColor=white)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
@@ -13,14 +13,16 @@
 [![Reviewed in Mac & i 4/2026](https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat)](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)
 
 <p align="center">
-  <img src="assets/images/trackless-links-url-tracker-removal-privacy-hero.png" alt="Trackless Links — break the tracking chain and browse with clean, private URLs" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
+
+**[aloth.github.io/trackless-links](https://aloth.github.io/trackless-links/)** · **[Privacy Policy](https://aloth.github.io/trackless-links/privacy.html)**
 
 **La extensión de Safari que elimina códigos de seguimiento, redirige sitios molestos y devuelve a las webs la funcionalidad que echabas de menos.**
 
 > 📰 **Analizada en Mac & i 4/2026 (heise).** "Trackless Links es práctica para borrar tus huellas digitales y sortear las molestas restricciones de las webs" y, frente a su competidor StopTheMadness Pro, resulta "notablemente más barata y más fácil de usar". (Traducido del alemán. Original: "praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen".) [Leer el análisis](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131) (de pago, en alemán).
 
-¿Cansado de compartir URLs llenas de basura tipo `?utm_source=...`? ¿Harto de webs que bloquean la selección de texto o reproducen vídeos sin pedir permiso? Trackless Links lo arregla todo automáticamente — los enlaces se limpian en tu dispositivo, sin recopilar datos.
+¿Cansado de compartir URLs llenas de basura tipo `?utm_source=...`? ¿Harto de webs que bloquean la selección de texto o reproducen vídeos sin pedir permiso? Trackless Links lo arregla todo automáticamente - los enlaces se limpian en tu dispositivo, sin recopilar datos.
 
 Con un diseño limpio y moderno, Trackless Links se siente ligero y potente en iPhone, iPad y Mac.
 
@@ -28,12 +30,12 @@ Con un diseño limpio y moderno, Trackless Links se siente ligero y potente en i
 
 ## 🚀 Descárgala ya
 
-### Trackless Links Pro — La mejor opción para usuarios de Mac
+### Trackless Links Pro - La mejor opción para usuarios de Mac
 **Una sola compra. iPhone + iPad + Mac.** Todas las funciones, con sincronización por iCloud entre todos tus dispositivos Apple.
 
 [![Descargar en el App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
-### Trackless Links — La mejor opción para iPhone y iPad
+### Trackless Links - La mejor opción para iPhone y iPad
 Privacidad completa y control total de la navegación en iOS. **Solo para iOS: en Mac necesitas Pro.**
 
 [![Descargar en el App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-extension/id6749830894?platform=iphone)
@@ -58,36 +60,36 @@ Deja de compartir enlaces que delatan tu actividad.
 
 Mantén los enlaces **dentro de Safari** en vez de saltar a la app instalada cada vez que tocas uno.
 
-- **Control por dominio** — activa o desactiva Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest y Spotify de forma individual
-- **Dominios personalizados** — añade cualquier sitio que prefieras mantener en Safari
-- **Desactivado por defecto** — actívalo solo para las apps que te molestan
+- **Control por dominio** - activa o desactiva Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest y Spotify de forma individual
+- **Dominios personalizados** - añade cualquier sitio que prefieras mantener en Safari
+- **Desactivado por defecto** - actívalo solo para las apps que te molestan
 - Se acabaron los saltos constantes entre apps al compartir o seguir enlaces
 
 ### 📺 Picture-in-Picture en YouTube
 
 Por fin disponible en la versión gratuita. Mira cualquier vídeo de YouTube en PiP sin salir de la página.
 
-- **Auto-PiP**: desliza al inicio o bloquea el dispositivo mientras se reproduce un vídeo de YouTube — el PiP se activa solo
+- **Auto-PiP**: desliza al inicio o bloquea el dispositivo mientras se reproduce un vídeo de YouTube - el PiP se activa solo
 - **Pulsación larga**: mantén pulsado el vídeo durante medio segundo para iniciar PiP cuando quieras
-- **Desactivado por defecto** — actívalo en **Ajustes → Tweaks → Activar Picture-in-Picture**
+- **Desactivado por defecto** - actívalo en **Ajustes → Tweaks → Activar Picture-in-Picture**
 
 ### 🎙️ Atajos de Siri y Botón de Acción
 
-Limpia enlaces sin tocar la pantalla — desde la pantalla de bloqueo, el Botón de Acción o simplemente preguntando a Siri.
+Limpia enlaces sin tocar la pantalla - desde la pantalla de bloqueo, el Botón de Acción o simplemente preguntando a Siri.
 
-- **Cinco acciones listas para usar** — Limpiar URL, Verificar credibilidad, Ambas, Limpieza por lotes, Abrir en archivo
-- **Botón de Acción** — asigna cualquier acción al Botón de Acción de tu iPhone
-- **Integración con Atajos** — combina con otras apps en flujos de automatización
-- **Menú Compartir** — limpia enlaces directamente desde cualquier app
+- **Cinco acciones listas para usar** - Limpiar URL, Verificar credibilidad, Ambas, Limpieza por lotes, Abrir en archivo
+- **Botón de Acción** - asigna cualquier acción al Botón de Acción de tu iPhone
+- **Integración con Atajos** - combina con otras apps en flujos de automatización
+- **Menú Compartir** - limpia enlaces directamente desde cualquier app
 
 ### 🍪 Bloqueo de banners de cookies y consentimiento
 
 Los banners desaparecen antes de renderizarse. Se acabó el cansancio de "Aceptar todo".
 
-- **Content Blocker nativo** — funciona en la capa de renderizado de Safari para bloqueo instantáneo
-- **Cientos de banners de cookies cubiertos** — los popups de consentimiento desaparecen automáticamente
-- **Modo auto-rechazo** — hace clic en "Rechazar todo" donde sea posible
-- **Sin impacto en la carga** — más rápido que los bloqueadores basados en JavaScript
+- **Content Blocker nativo** - funciona en la capa de renderizado de Safari para bloqueo instantáneo
+- **Cientos de banners de cookies cubiertos** - los popups de consentimiento desaparecen automáticamente
+- **Modo auto-rechazo** - hace clic en "Rechazar todo" donde sea posible
+- **Sin impacto en la carga** - más rápido que los bloqueadores basados en JavaScript
 
 ### 🔀 Redirecciones inteligentes de URL
 
@@ -116,7 +118,7 @@ Recupera funciones de la web que los sitios intentan romper.
 - **Ocultar avisos de "Abrir app"** en Reddit, YouTube e Instagram, además de banners como "Descargar Chrome" y "Cambiar a Edge"
 - **Pausar en este sitio** cuando un sitio no funciona bien: allí no se limpian enlaces, no se aplican ajustes ni se ocultan avisos hasta que lo reanudes (los sitios en pausa aparecen en la configuración de la app)
 
-### 🔍 Credibilidad de la fuente — Sabe antes de hacer clic
+### 🔍 Credibilidad de la fuente - Sabe antes de hacer clic
 
 Recibe avisos al visitar sitios conocidos por desinformación, fake news o teorías conspirativas.
 
@@ -267,8 +269,8 @@ Extensión de Safari, bloqueador de rastreadores, limpiador de URLs, extensión 
 
 ## 🔗 Proyectos relacionados
 
-- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) — Seguimiento inteligente de cafeína con predicción del sueño y modelado del ritmo del cortisol
-- [**Mindful Body**](https://github.com/aloth/mindful-body) — Control de composición corporal con HealthKit, sincronización iCloud y fotos de progreso
+- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) - Seguimiento inteligente de cafeína con predicción del sueño y modelado del ritmo del cortisol
+- [**Mindful Body**](https://github.com/aloth/mindful-body) - Control de composición corporal con HealthKit, sincronización iCloud y fotos de progreso
 
 ---
 

@@ -1,10 +1,12 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇯🇵 [日本語](README_ja.md) | 🇨🇳 **中文**
 
-# Trackless Links – 隐私保护、URL清理与追踪器拦截的Safari扩展
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – 隐私保护、URL清理与追踪器拦截的Safari扩展
 
 <p align="center">
-  <img src="assets/images/trackless-links-url-tracker-removal-privacy-hero.png" alt="Trackless Links — break the tracking chain and browse with clean, private URLs" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
+
+**[aloth.github.io/trackless-links](https://aloth.github.io/trackless-links/)** · **[Privacy Policy](https://aloth.github.io/trackless-links/privacy.html)**
 
 <p align="center">
   <a href="https://github.com/aloth/cred-1"><img src="https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat" alt="Powered by CRED-1"></a>
@@ -16,7 +18,7 @@
 
 > 📰 **《Mac & i》2026年第4期（heise）评测。** "Trackless Links 非常实用，可以抹去数字足迹并绕开网站恼人的限制"，与竞品 StopTheMadness Pro 相比"明显更便宜、更易用"。（译自德语。原文："praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen"。）[阅读评测](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)（付费，德语）
 
-受够了分享满是`?utm_source=...`追踪垃圾的网址？被那些阻止文字选择或强制自动播放视频的网站搞得很烦？Trackless Links自动解决这一切——链接在你的设备上清理，零数据收集。
+受够了分享满是`?utm_source=...`追踪垃圾的网址？被那些阻止文字选择或强制自动播放视频的网站搞得很烦？Trackless Links自动解决这一切--链接在你的设备上清理，零数据收集。
 
 采用简洁现代的设计，Trackless Links在iPhone、iPad和Mac上都轻盈而强大。
 
@@ -24,15 +26,15 @@
 
 ## 🚀 立即下载
 
-### Trackless Links Pro — Mac用户首选
+### Trackless Links Pro - Mac用户首选
 **一次购买，iPhone + iPad + Mac全覆盖。** 在所有Apple设备上享受完整功能，无缝iCloud同步。
 
 [![在App Store下载](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
 已经购买了 Trackless Links？[升级捆绑包](https://apps.apple.com/app-bundle/id1850924833)只收取差价，而不是再次收取全价。
 
-### Trackless Links — iPhone & iPad首选
-iOS完整的隐私保护和浏览控制。**仅支持 iOS — Mac 用户需要 Pro。**
+### Trackless Links - iPhone & iPad首选
+iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro。**
 
 [![在App Store下载](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-extension/id6749830894?platform=iphone)
 
@@ -40,13 +42,13 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS — Mac 用户需要 P
 
 ## ✨ Trackless Links有何不同？
 
-大多数"隐私"扩展只是拦截广告。Trackless Links做得更多——它清理你的URL，让你远离追踪密集的网站，并修复被破坏的网站功能。链接完全在你的设备上清理，只有在你需要时 App 才会联网。
+大多数"隐私"扩展只是拦截广告。Trackless Links做得更多--它清理你的URL，让你远离追踪密集的网站，并修复被破坏的网站功能。链接完全在你的设备上清理，只有在你需要时 App 才会联网。
 
 ### 🛡️ 自动追踪器删除
 
 不再分享暴露你浏览习惯的链接。
 
-- **剥离追踪参数**——从每个URL中删除`utm_source`、`fbclid`、`gclid`、`mc_eid`
+- **剥离追踪参数**--从每个URL中删除`utm_source`、`fbclid`、`gclid`、`mc_eid`
 - **移除分享 ID**：移除 YouTube、Spotify、Instagram、TikTok 和 X 添加到分享链接中的 `si`、`igsh` 等 ID（可选，默认关闭）
 - **预装50多种常见追踪代码**
 - **添加自定义规则**实现完全自定义
@@ -56,36 +58,36 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS — Mac 用户需要 P
 
 让点击的链接留在 **Safari 中**，而不是每次跳转到已安装的 App。
 
-- **按域名控制** — 可单独开关 Instagram、X (Twitter)、YouTube、TikTok、Reddit、LinkedIn、Pinterest 与 Spotify
-- **自定义域名** — 添加任意你希望留在 Safari 的网站
-- **默认关闭** — 只为你介意的那几个 App 启用
+- **按域名控制** - 可单独开关 Instagram、X (Twitter)、YouTube、TikTok、Reddit、LinkedIn、Pinterest 与 Spotify
+- **自定义域名** - 添加任意你希望留在 Safari 的网站
+- **默认关闭** - 只为你介意的那几个 App 启用
 - 告别分享或浏览链接时不断切换应用的麻烦
 
 ### 📺 YouTube 画中画
 
 免费版终于支持。不需离开页面即可在画中画中观看 YouTube 视频。
 
-- **自动画中画**：YouTube 视频播放中上滑返回主屏或锁屏 — 画中画自动启动
+- **自动画中画**：YouTube 视频播放中上滑返回主屏或锁屏 - 画中画自动启动
 - **长按**：长按视频约半秒手动启动画中画
-- **默认关闭** — 在【设置 → 调整 → 启用画中画】中启用
+- **默认关闭** - 在【设置 → 调整 → 启用画中画】中启用
 
 ### 🎙️ Siri 快捷指令和操作按钮
 
-无需动手即可清理链接 — 从锁屏界面、操作按钮或直接询问 Siri。
+无需动手即可清理链接 - 从锁屏界面、操作按钮或直接询问 Siri。
 
-- **五个即用操作** — 清理 URL、检查可信度、两者兼具、批量处理、在存档中打开
-- **操作按钮支持** — 将任意操作分配到 iPhone 的操作按钮
-- **快捷指令集成** — 与其他 App 组合创建自动化工作流
-- **共享菜单** — 从任何 App 直接清理链接
+- **五个即用操作** - 清理 URL、检查可信度、两者兼具、批量处理、在存档中打开
+- **操作按钮支持** - 将任意操作分配到 iPhone 的操作按钮
+- **快捷指令集成** - 与其他 App 组合创建自动化工作流
+- **共享菜单** - 从任何 App 直接清理链接
 
 ### 🍪 Cookie 和同意横幅拦截
 
 横幅在显示之前就已消失。告别“全部接受”的疲劳。
 
-- **原生 Content Blocker** — 在 Safari 渲染层工作，瞬间拦截
-- **覆盖数百个 Cookie 横幅** — 同意弹窗自动消失
-- **自动拒绝模式** — 尽可能点击“全部拒绝”
-- **零加载影响** — 比基于 JavaScript 的拦截器更快
+- **原生 Content Blocker** - 在 Safari 渲染层工作，瞬间拦截
+- **覆盖数百个 Cookie 横幅** - 同意弹窗自动消失
+- **自动拒绝模式** - 尽可能点击“全部拒绝”
+- **零加载影响** - 比基于 JavaScript 的拦截器更快
 
 ### 🔀 智能URL重定向
 
@@ -97,7 +99,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS — Mac 用户需要 P
 - **Instagram → Imginn** – 无需登录即可查看
 - **Google Maps → Apple Maps** – 原生地图体验
 - **20多个内置重定向**专注于隐私和速度
-- **创建自定义规则**——文本或正则表达式
+- **创建自定义规则**--文本或正则表达式
 - **拖放设置优先级** – 你的规则，你的顺序
 
 ### ⚡ 真正有效的浏览器调整
@@ -114,11 +116,11 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS — Mac 用户需要 P
 - **隐藏“打开 App”提示** – 适用于 Reddit、YouTube 和 Instagram，还包括“下载 Chrome”和“切换到 Edge”横幅
 - **在此网站上暂停**：网站运行不正常时使用。在你恢复之前，该网站上不再进行清理、调整或横幅隐藏（已暂停的网站会列在设置中）
 
-### 🔍 来源可信度 — 点击前了解
+### 🔍 来源可信度 - 点击前了解
 
 访问已知传播虚假信息或假新闻的网站时获得警告。
 
-与商业黑名单不同，这些警告背后的数据是公开的。[CRED-1](https://github.com/aloth/cred-1) 是一个开放研究数据集（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)），基于开放许可的信息源构建、每周重新生成，并记录于一篇[研究论文](https://doi.org/10.2139/ssrn.6448466)中——任何人都可以查验评分方式、核实某个域名或复用该数据集。查询完全在你的设备上完成，不会发送任何浏览数据。
+与商业黑名单不同，这些警告背后的数据是公开的。[CRED-1](https://github.com/aloth/cred-1) 是一个开放研究数据集（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)），基于开放许可的信息源构建、每周重新生成，并记录于一篇[研究论文](https://doi.org/10.2139/ssrn.6448466)中--任何人都可以查验评分方式、核实某个域名或复用该数据集。查询完全在你的设备上完成，不会发送任何浏览数据。
 
 - **基于 [CRED-1](https://github.com/aloth/cred-1)** – 涵盖 2,600 多个域名的开放研究数据集，已在 ACM WebSci 2026 发表（[论文](https://doi.org/10.2139/ssrn.6448466)）
 - **分级警告横幅** – 高风险（红色）、较高（橙色）、中等（黄色）
@@ -265,8 +267,8 @@ Safari扩展、追踪器拦截、URL清理、隐私扩展、删除utm参数、�
 
 ## 🔗 相关项目
 
-- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) — 智能咖啡因追踪，支持睡眠预测和皮质醇节律建模
-- [**Mindful Body**](https://github.com/aloth/mindful-body) — 身体成分追踪器，支持HealthKit、iCloud同步和进度照片
+- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) - 智能咖啡因追踪，支持睡眠预测和皮质醇节律建模
+- [**Mindful Body**](https://github.com/aloth/mindful-body) - 身体成分追踪器，支持HealthKit、iCloud同步和进度照片
 
 ---
 

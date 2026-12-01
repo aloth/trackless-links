@@ -1,6 +1,6 @@
 🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 **Français** | 🇯🇵 [日本語](README_ja.md) | 🇨🇳 [中文](README_zh-Hans.md)
 
-# Trackless Links – Extension Safari pour la confidentialité, le nettoyage d'URL et le blocage des traqueurs
+# <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – Extension Safari pour la confidentialité, le nettoyage d'URL et le blocage des traqueurs
 
 [![App Store](https://img.shields.io/badge/App_Store-Download-blue?logo=apple&logoColor=white)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
@@ -13,14 +13,16 @@ Vous possédez déjà Trackless Links ? Le [pack de mise à niveau](https://apps
 [![Reviewed in Mac & i 4/2026](https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat)](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)
 
 <p align="center">
-  <img src="assets/images/trackless-links-url-tracker-removal-privacy-hero.png" alt="Trackless Links — break the tracking chain and browse with clean, private URLs" width="700">
+  <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
+
+**[aloth.github.io/trackless-links](https://aloth.github.io/trackless-links/)** · **[Privacy Policy](https://aloth.github.io/trackless-links/privacy.html)**
 
 **L'extension Safari qui supprime les codes de suivi, redirige les sites pénibles et restaure les fonctionnalités web qui vous manquaient.**
 
 > 📰 **Testée dans Mac & i 4/2026 (heise).** "Trackless Links est pratique pour effacer ses traces numériques et contourner les restrictions pénibles des sites web" et, face à son concurrent StopTheMadness Pro, elle est "nettement moins chère et plus simple à utiliser". (Traduit de l'allemand. Original : "praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen".) [Lire le test](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131) (payant, en allemand).
 
-Marre de partager des URL truffées de `?utm_source=...` et autres paramètres parasites ? Agacé par les sites qui bloquent la sélection de texte ou imposent la lecture automatique des vidéos ? Trackless Links règle tout cela automatiquement — les liens sont nettoyés sur votre appareil, sans la moindre collecte de données.
+Marre de partager des URL truffées de `?utm_source=...` et autres paramètres parasites ? Agacé par les sites qui bloquent la sélection de texte ou imposent la lecture automatique des vidéos ? Trackless Links règle tout cela automatiquement - les liens sont nettoyés sur votre appareil, sans la moindre collecte de données.
 
 Avec un design épuré et moderne, Trackless Links se révèle léger et puissant sur iPhone, iPad et Mac.
 
@@ -28,12 +30,12 @@ Avec un design épuré et moderne, Trackless Links se révèle léger et puissan
 
 ## 🚀 Téléchargez maintenant
 
-### Trackless Links Pro — Idéal pour les utilisateurs Mac
+### Trackless Links Pro - Idéal pour les utilisateurs Mac
 **Un seul achat. iPhone + iPad + Mac.** Toutes les fonctionnalités, avec une synchronisation iCloud fluide entre tous vos appareils Apple.
 
 [![Télécharger sur l'App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
-### Trackless Links — Idéal pour iPhone et iPad
+### Trackless Links - Idéal pour iPhone et iPad
 Protection complète de la vie privée et contrôle total de la navigation sur iOS. **Réservée à iOS : sur Mac, il vous faut Pro.**
 
 [![Télécharger sur l'App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-extension/id6749830894?platform=iphone)
@@ -58,36 +60,36 @@ Arrêtez de partager des liens qui révèlent vos habitudes de navigation.
 
 Gardez les liens **dans Safari** au lieu de basculer dans l'application installée à chaque fois.
 
-- **Contrôle par domaine** — activez ou désactivez Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest et Spotify individuellement
-- **Domaines personnalisés** — ajoutez n'importe quel site que vous souhaitez conserver dans Safari
-- **Désactivé par défaut** — n'activez que pour les applications qui vous dérangent
+- **Contrôle par domaine** - activez ou désactivez Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest et Spotify individuellement
+- **Domaines personnalisés** - ajoutez n'importe quel site que vous souhaitez conserver dans Safari
+- **Désactivé par défaut** - n'activez que pour les applications qui vous dérangent
 - Fini les changements d'application incessants lorsque vous partagez ou suivez des liens
 
 ### 📺 Picture-in-Picture sur YouTube
 
 Enfin disponible dans la version gratuite. Regardez n'importe quelle vidéo YouTube en PiP sans quitter la page.
 
-- **Auto-PiP** : balayez vers l'écran d'accueil ou verrouillez votre appareil pendant la lecture — le PiP se lance automatiquement
+- **Auto-PiP** : balayez vers l'écran d'accueil ou verrouillez votre appareil pendant la lecture - le PiP se lance automatiquement
 - **Appui long** : maintenez la vidéo enfoncée environ une demi-seconde pour démarrer le PiP à la demande
-- **Désactivé par défaut** — à activer dans **Réglages → Tweaks → Activer Picture-in-Picture**
+- **Désactivé par défaut** - à activer dans **Réglages → Tweaks → Activer Picture-in-Picture**
 
 ### 🎙️ Raccourcis Siri et bouton Action
 
-Nettoyez vos liens sans les mains — depuis l'écran verrouillé, le bouton Action ou simplement en demandant à Siri.
+Nettoyez vos liens sans les mains - depuis l'écran verrouillé, le bouton Action ou simplement en demandant à Siri.
 
-- **Cinq actions prêtes à l'emploi** — Nettoyer l'URL, Vérifier la crédibilité, Les deux, Nettoyage par lot, Ouvrir dans l'archive
-- **Bouton Action** — assignez n'importe quelle action au bouton Action de votre iPhone
-- **Intégration Raccourcis** — combinez avec d'autres apps dans des automatisations
-- **Menu Partager** — nettoyez les liens directement depuis n'importe quelle app
+- **Cinq actions prêtes à l'emploi** - Nettoyer l'URL, Vérifier la crédibilité, Les deux, Nettoyage par lot, Ouvrir dans l'archive
+- **Bouton Action** - assignez n'importe quelle action au bouton Action de votre iPhone
+- **Intégration Raccourcis** - combinez avec d'autres apps dans des automatisations
+- **Menu Partager** - nettoyez les liens directement depuis n'importe quelle app
 
 ### 🍪 Blocage des bannières cookies et de consentement
 
 Les bannières disparaissent avant même d'être affichées. Fini la fatigue du "Tout accepter".
 
-- **Content Blocker natif** — agit au niveau du rendu de Safari pour un blocage instantané
-- **Des centaines de bannières cookies couvertes** — les popups de consentement disparaissent automatiquement
-- **Mode auto-rejet** — clique sur "Tout refuser" là où c'est possible
-- **Aucun impact sur le chargement** — plus rapide que les bloqueurs basés sur JavaScript
+- **Content Blocker natif** - agit au niveau du rendu de Safari pour un blocage instantané
+- **Des centaines de bannières cookies couvertes** - les popups de consentement disparaissent automatiquement
+- **Mode auto-rejet** - clique sur "Tout refuser" là où c'est possible
+- **Aucun impact sur le chargement** - plus rapide que les bloqueurs basés sur JavaScript
 
 ### 🔀 Redirections d'URL intelligentes
 
@@ -116,7 +118,7 @@ Restaurez les fonctionnalités du web que les sites tentent de désactiver.
 - **Masquer les invites « Ouvrir l'app »** sur Reddit, YouTube et Instagram, ainsi que les bannières « Télécharger Chrome » et « Passer à Edge »
 - **Mettre en pause sur ce site** quand un site fonctionne mal : ni nettoyage, ni réglages, ni masquage de bannières sur ce site jusqu'à ce que vous le repreniez (les sites en pause sont listés dans les paramètres de l'app)
 
-### 🔍 Crédibilité des sources — Sachez avant de cliquer
+### 🔍 Crédibilité des sources - Sachez avant de cliquer
 
 Soyez averti lorsque vous visitez des sites connus pour leur désinformation, leurs fake news ou leurs théories du complot.
 
@@ -267,8 +269,8 @@ Extension Safari, bloqueur de traqueurs, nettoyeur d'URL, extension de confident
 
 ## 🔗 Projets liés
 
-- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) — Suivi intelligent de la caféine avec prédiction du sommeil et modélisation du rythme du cortisol
-- [**Mindful Body**](https://github.com/aloth/mindful-body) — Suivi de la composition corporelle avec HealthKit, synchronisation iCloud et photos de progression
+- [**Mindful Coffee**](https://github.com/aloth/mindful-coffee) - Suivi intelligent de la caféine avec prédiction du sommeil et modélisation du rythme du cortisol
+- [**Mindful Body**](https://github.com/aloth/mindful-body) - Suivi de la composition corporelle avec HealthKit, synchronisation iCloud et photos de progression
 
 ---
 
