@@ -1,4 +1,4 @@
-🇺🇸 [English](FAQ.md) | 🇩🇪 [Deutsch](FAQ_de.md) | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 **Français** | 🇯🇵 [日本語](FAQ_ja.md) | 🇨🇳 [中文](FAQ_zh-Hans.md)
+🇺🇸 [English](FAQ.md) | 🇩🇪 [Deutsch](FAQ_de.md) | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 **Français** | 🇮🇹 [Italiano](FAQ_it.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇰🇷 [한국어](FAQ_ko.md) | 🇨🇳 [简体中文](FAQ_zh-Hans.md) | 🇹🇼 [繁體中文](FAQ_zh-Hant.md)
 
 # FAQ Trackless Links
 
@@ -414,11 +414,11 @@ Sur iPhone 15 Pro ou ultérieur :
 
 ### Puis-je créer des workflows personnalisés avec Raccourcis ?
 
-Oui. Les cinq actions sont disponibles dans l’app Raccourcis d’Apple. Vous pouvez les combiner avec d’autres apps pour créer des automatisations — par exemple, nettoyer une URL puis l’envoyer par Messages, ou nettoyer votre presse-papiers chaque matin.
+Oui. Les cinq actions sont disponibles dans l’app Raccourcis d’Apple. Vous pouvez les combiner avec d’autres apps pour créer des automatisations - par exemple, nettoyer une URL puis l’envoyer par Messages, ou nettoyer votre presse-papiers chaque matin.
 
 ### Les raccourcis fonctionnent-ils sans ouvrir l’app ?
 
-Oui. Une fois configurés, les raccourcis s’exécutent en arrière-plan. Vous pouvez les déclencher depuis l’écran verrouillé, via Siri, depuis le bouton Action ou grâce à des déclencheurs d’automatisation — sans jamais ouvrir Trackless Links.
+Oui. Une fois configurés, les raccourcis s’exécutent en arrière-plan. Vous pouvez les déclencher depuis l’écran verrouillé, via Siri, depuis le bouton Action ou grâce à des déclencheurs d’automatisation - sans jamais ouvrir Trackless Links.
 
 ---
 
@@ -428,8 +428,8 @@ Oui. Une fois configurés, les raccourcis s’exécutent en arrière-plan. Vous 
 
 Trackless Links adopte une approche en deux couches :
 
-1. **Bloqueur de contenu natif** — Safari masque les bannières au niveau du rendu avant que la page ne finisse de se charger. Aucune surcharge JavaScript.
-2. **Alternative JavaScript** — Pour les bannières que le bloqueur de contenu ne détecte pas, un script léger les identifie et les supprime après le chargement.
+1. **Bloqueur de contenu natif** - Safari masque les bannières au niveau du rendu avant que la page ne finisse de se charger. Aucune surcharge JavaScript.
+2. **Alternative JavaScript** - Pour les bannières que le bloqueur de contenu ne détecte pas, un script léger les identifie et les supprime après le chargement.
 
 Cette combinaison couvre des centaines de bannières de cookies et de consentement sur le web.
 
@@ -443,7 +443,7 @@ Cette combinaison couvre des centaines de bannières de cookies et de consenteme
 
 ### Cela ralentit-il le chargement des pages ?
 
-Non. Le bloqueur de contenu natif agit au niveau du rendu de Safari — il est plus rapide que les solutions basées sur JavaScript car les bannières sont masquées avant d’apparaître. Aucune pénalité de performance.
+Non. Le bloqueur de contenu natif agit au niveau du rendu de Safari - il est plus rapide que les solutions basées sur JavaScript car les bannières sont masquées avant d’apparaître. Aucune pénalité de performance.
 
 ### Une bannière de cookies n’est pas bloquée. Que puis-je faire ?
 
@@ -451,11 +451,42 @@ Certaines bannières ont des implémentations inhabituelles. Vous pouvez :
 
 - Vérifier que la gestion des bannières est **activée** (consultez l’onglet Tweaks)
 - Passer en mode **Refus automatique** si vous utilisez « Masquer uniquement »
-- Signaler le site sur GitHub — nous mettons régulièrement à jour les règles de blocage
+- Signaler le site sur GitHub - nous mettons régulièrement à jour les règles de blocage
 
 ### Est-ce la même chose que le blocage « Expérimental » des versions antérieures ?
 
 Cette fonctionnalité était labellisée « Expérimental » dans les versions antérieures. Elle a depuis été considérablement améliorée avec un moteur de bloqueur de contenu natif et constitue désormais une fonctionnalité stable et entièrement prise en charge.
+
+---
+
+## Sécurité des liens et codes QR sécurisés
+
+### Comment fonctionne la vérification de sécurité des liens sur l'appareil ?
+
+Chaque fois que vous inspectez un lien dans la feuille de partage, scannez un code QR ou testez une URL dans Trackless Links (sur iPhone, iPad ou Mac), l'application analyse automatiquement la destination directement sur votre appareil pour détecter les signaux courants de phishing :
+
+- **Usurpation de marque** sur des domaines sans lien
+- **Domaines sosies Punycode / IDN** (`xn--...`)
+- **URL avec adresse IP directe** au lieu d'un nom de domaine normal
+- **Ruses de préfixe de connexion** (`https://trusted.com@evil.example`)
+- **Domaines de premier niveau suspects** fréquemment utilisés dans des campagnes de phishing
+- **Connexions HTTP non chiffrées**
+
+Si tout semble normal, Trackless Links reste discret. L'avertissement **Lien suspect détecté** n'apparaît que lorsqu'un ou plusieurs signaux sont déclenchés. Tout s'exécute localement sur votre appareil - aucun lien n'est envoyé à un serveur.
+
+### Comment scanner un code QR ou une capture d'écran en toute sécurité ?
+
+Pour éviter le phishing par QR (« quishing »), Trackless Links vous permet d'inspecter n'importe quel code QR avant que Safari ne l'ouvre :
+
+1. **Caméra (iPhone et iPad) :** Ouvrez **Aperçu** et touchez **Scanner QR sécurisé** pour scanner directement un code QR
+2. **Photos ou captures d'écran (iPhone et iPad) :** Touchez **Partager** sur n'importe quelle photo ou capture contenant un code QR et choisissez **Trackless Links**
+3. **Mac (Trackless Links Pro) :** Déposez ou ouvrez une capture d'écran de code QR directement depuis **Aperçu**
+
+Trackless Links décode le code QR sur l'appareil, affiche la vraie destination, lance la vérification de sécurité des liens, vous permet de résoudre les liens courts en un appui et supprime les paramètres de suivi avant que vous ne choisissiez **Nettoyer et copier** ou **Nettoyer et ouvrir dans Safari**.
+
+### Comment partager un lien sous forme de code QR propre ?
+
+Lorsque vous partagez un lien depuis n'importe quelle application sur iPhone ou iPad, ouvrez la feuille de partage, touchez **Trackless Links** et choisissez **Partager en QR propre**. Sur Mac, créez des codes QR propres directement depuis **Aperçu**. Trackless Links génère localement sur votre appareil un code QR statique sans traqueurs que vous pouvez afficher ou copier comme image en un appui.
 
 ---
 

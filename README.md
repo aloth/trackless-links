@@ -1,4 +1,4 @@
-🇺🇸 **English** | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇯🇵 [日本語](README_ja.md) | 🇨🇳 [中文](README_zh-Hans.md)
+🇺🇸 **English** | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 [한국어](README_ko.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
 # <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – Safari Extension for Privacy, URL Cleaning & Tracker Blocking
 
@@ -18,7 +18,7 @@ Already own Trackless Links? The [Upgrade Bundle](https://apps.apple.com/app-bun
 
 **[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
-**The Safari extension that removes tracking codes, redirects annoying sites, and restores website functionality you've been missing.**
+**The Safari extension and link safety utility that removes tracking codes, flags phishing links on-device, scans and creates Clean QR codes, redirects annoying sites, and restores website functionality you've been missing.**
 
 > 📰 **Reviewed in Mac & i 4/2026 (heise).** "Trackless Links is useful for covering your digital tracks and getting around annoying website restrictions" - and, compared to competitor StopTheMadness Pro, "significantly cheaper and easier to use." (Translated from German. Original: "praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen".) [Read the review](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131) (paywalled, German).
 
@@ -46,15 +46,31 @@ Complete privacy protection and browsing control for iOS. **iOS only - Mac users
 
 Most "privacy" extensions just block ads. Trackless Links does more – it cleans your URLs, redirects you away from tracking-heavy sites, and fixes broken website behaviors. Links are cleaned entirely on your device, and the app only goes online when you ask it to.
 
+### 🔒 On-Device Link Safety & Phishing Check
+
+Check links before Safari ever loads them.
+
+- **Local phishing detection** – Flags brand impersonation, Punycode/IDN lookalikes, IP-address URLs, login-prefix tricks (`@`), suspicious domain endings, and unencrypted HTTP
+- **Quiet by default** – Warnings appear only when a risk signal is detected
+- **100% on-device** – Checks run locally on your iPhone, iPad, or Mac without sending links to any server
+
+### 📷 Safe QR Scanner & Clean QR Sharing
+
+Stop QR phishing ("quishing") and share tracker-free QR codes.
+
+- **Camera & screenshot QR scanning** – Scan QR codes from **Overview → Safe QR Scanner**, share any photo or screenshot to Trackless Links on iPhone/iPad, or drop QR screenshots directly into Trackless Links Pro on Mac
+- **Inspect before opening** – See the real destination, resolve short links on tap, run the link safety check, and strip tracking parameters before Safari loads the page
+- **Share as Clean QR** – Turn any cleaned link in the Share Sheet (or from Home on Mac) into a static, tracker-free QR code and copy the QR image in one tap
+
 ### 🛡️ Automatic Tracker Removal
 
 Stop sharing links that expose your browsing habits.
 
 - **Strips tracking parameters** like `utm_source`, `fbclid`, `gclid`, `mc_eid` from every URL
 - **Removes share IDs** like `si` and `igsh` that YouTube, Spotify, Instagram, TikTok, and X add to shared links (optional, off by default)
-- **Pre-loaded blocklist** with 50+ common tracking codes
+- **Pre-loaded blocklist** with 50+ common tracking codes and built-in search in Filters
 - **Add your own rules** for complete customization
-- **Real-time statistics** show exactly how many trackers you've blocked
+- **Real-time Insights** with a horizontal bar chart of your most frequently removed tracking parameters
 
 ### 🌐 Open in Safari
 
@@ -87,7 +103,7 @@ Clean links hands-free - from the Lock Screen, Action Button, or just by asking 
 Banners hidden before they even render. No more "Accept All" fatigue.
 
 - **Native Content Blocker** - works at Safari's rendering layer for instant blocking
-- **Hundreds of cookie banners covered** - consent popups disappear automatically
+- **Hundreds of cookie banners covered** - consent popups disappear automatically without leaving pages scroll-locked (including Sourcepoint and major CMPs)
 - **Auto-reject mode** - clicks "Reject All" where possible
 - **Zero page load impact** - faster than JavaScript-based blockers
 
@@ -101,8 +117,8 @@ Skip annoying sites automatically.
 - **Instagram → Imginn** – View without login
 - **Google Maps → Apple Maps** – Native maps experience
 - **20+ built-in redirects** focusing on privacy and speed
-- **Create custom rules** with plain text or regex
-- **Drag-and-drop priority** – Your rules, your order
+- **Create custom rules** with plain text or regex, plus instant search across all rules
+- **Drag-and-drop priority** – Your rules, your order on iPhone, iPad, and Mac
 
 ### ⚡ Browser Tweaks That Actually Work
 
@@ -155,6 +171,42 @@ Find deleted or changed content instantly.
 <tr>
 <td width="50%">
 
+### 🏠 Redesigned Overview Dashboard
+Quick access to Safe QR Scanner, Test Link, active filters, redirects, tweaks, and CRED-1 credibility across iPhone, iPad, and Mac.
+
+<img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="Trackless Links 4.7 Overview dashboard showing Safe QR Scanner, Test Link, and active protections" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🔒 On-Device Phishing & Link Safety Check
+Inspects links locally for brand impersonation, Punycode domains, suspicious TLDs, and unencrypted HTTP before Safari opens.
+
+<img src="screenshots/trackless-links-phishing-link-safety-check.png" alt="Trackless Links 4.7 on-device phishing and link safety check warning on a suspicious URL" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📷 Safe QR Scanner
+Scan QR codes with your camera or share/drop screenshots to inspect the real destination and strip trackers before loading the page.
+
+<img src="screenshots/trackless-links-safe-qr-scanner.png" alt="Trackless Links 4.7 Safe QR Scanner inspecting a QR code destination and stripping trackers" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🔳 Share as Clean QR
+Turn any cleaned link into a static, tracker-free QR code and copy the QR image in one tap.
+
+<img src="screenshots/trackless-links-share-clean-qr-code.png" alt="Trackless Links 4.7 Share as Clean QR generating a static tracker-free QR code" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
 ### 📤 Share Sheet: Resolve Short Links
 Share a t.co, bit.ly, TikTok, or Reddit short link and tap Resolve to see where it leads, with its trackers already removed (iPhone & iPad).
 
@@ -173,36 +225,18 @@ Share a message or note with several links and tap Clean & Copy Text. Every link
 <tr>
 <td width="50%">
 
-### 🏠 Privacy Dashboard
-Real-time statistics showing blocked trackers, applied redirects, and bandwidth saved. Clean Liquid Glass design for iPhone, iPad, and Mac.
-
-<img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="Trackless Links Safari extension dashboard showing privacy statistics - blocked trackers count and applied redirects" width="400"/>
-
-</td>
-<td width="50%">
-
 ### 🔀 Custom Redirect Rules
-Powerful URL redirect management with drag-and-drop reordering. Supports exact match and regex patterns.
+Powerful URL redirect management with search and drag-and-drop reordering. Supports exact match and regex patterns.
 
-<img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="URL redirect rules editor - create custom redirects from tracking sites to privacy-focused alternatives" width="400"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🛡️ Tracking Parameter Filter
-Comprehensive blocklist for URL tracking codes. Pre-loaded with utm_source, fbclid, gclid and 50+ more.
-
-<img src="screenshots/trackless-links-url-tracking-filter-list.png" alt="URL tracking parameter filter list - block utm_source fbclid gclid and other tracking codes" width="400"/>
+<img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="URL redirect rules editor with search and drag-and-drop reordering" width="400"/>
 
 </td>
 <td width="50%">
 
 ### ⚡ Browser Enhancement Tweaks
-Restore disabled website features. Enable text selection, right-click menus, video controls, and remove browsing restrictions.
+Restore disabled website features. Block cookie banners without scroll locks, stop autoplay, enable YouTube Picture-in-Picture, and remove browsing restrictions.
 
-<img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Browser tweaks panel - enable text selection, block autoplay, force dark mode, Picture-in-Picture" width="400"/>
+<img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Browser tweaks panel with cookie banner handling, autoplay blocking, and Picture-in-Picture" width="400"/>
 
 </td>
 </tr>
@@ -243,21 +277,27 @@ New to URL tracking? Want to understand how privacy protection works? Check out 
 - [FAQ (Deutsch)](FAQ_de.md)
 - [FAQ (Español)](FAQ_es.md)
 - [FAQ (Français)](FAQ_fr.md)
+- [FAQ (Italiano)](FAQ_it.md)
 - [FAQ (日本語)](FAQ_ja.md)
+- [FAQ (한국어)](FAQ_ko.md)
 - [FAQ (简体中文)](FAQ_zh-Hans.md)
+- [FAQ (繁體中文)](FAQ_zh-Hant.md)
 
 ---
 
 ## 🌍 Available Languages
 
-Trackless Links is fully localized in:
+Trackless Links is fully localized in 9 languages:
 
 - 🇺🇸 English
 - 🇩🇪 [Deutsch (German)](README_de.md)
 - 🇪🇸 [Español (Spanish)](README_es.md)
 - 🇫🇷 [Français (French)](README_fr.md)
+- 🇮🇹 [Italiano (Italian)](README_it.md)
 - 🇯🇵 [日本語 (Japanese)](README_ja.md)
+- 🇰🇷 [한국어 (Korean)](README_ko.md)
 - 🇨🇳 [简体中文 (Chinese Simplified)](README_zh-Hans.md)
+- 🇹🇼 [繁體中文 (Chinese Traditional)](README_zh-Hant.md)
 
 ---
 

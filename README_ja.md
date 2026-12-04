@@ -1,4 +1,4 @@
-🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇯🇵 **日本語** | 🇨🇳 [中文](README_zh-Hans.md)
+🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 [Français](README_fr.md) | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 **日本語** | 🇰🇷 [한국어](README_ko.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
 # <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – プライバシー保護・URL浄化・トラッカーブロックのSafari拡張機能
 
@@ -14,7 +14,7 @@
   <a href="https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131"><img src="https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat" alt="Reviewed in Mac & i 4/2026"></a>
 </p>
 
-**トラッキングコードを削除し、煩わしいサイトをリダイレクトし、失われたウェブサイト機能を復元するSafari拡張機能。**
+**トラッキングコードを削除し、フィッシングリンクをデバイス上で検出し、クリーンなQRコードをスキャン・作成し、煩わしいサイトをリダイレクトし、失われたウェブサイト機能を復元するSafari拡張機能およびリンク安全性ユーティリティ。**
 
 > 📰 **Mac & i 4/2026 (heise) でレビュー。** 「Trackless Links はデジタルの足跡を消し、煩わしいウェブサイトの制限を回避するのに便利だ」、また競合の StopTheMadness Pro と比べて「明らかに安く、使いやすい」と評価されました。（ドイツ語からの翻訳。原文: "praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen"）[レビューを読む](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)（有料・ドイツ語）
 
@@ -44,15 +44,31 @@ iOS向けの完全なプライバシー保護とブラウジングコントロ�
 
 ほとんどの「プライバシー」拡張機能は広告をブロックするだけ。Trackless Linksはそれ以上のことができます – URLをクリーンにし、トラッキングの多いサイトから遠ざけ、壊れたウェブサイト機能を修復します。リンクのクリーニングはすべてデバイス上で行われ、アプリがインターネットに接続するのはあなたが求めたときだけです。
 
+### 🔒 デバイス上のリンク安全性＆フィッシングチェック
+
+Safariが読み込む前にリンクを確認。
+
+- **ローカルのフィッシング検出** – ブランドなりすまし、Punycode/IDNの類似ドメイン、IPアドレスURL、ログインプレフィックスの細工（`@`）、不審なトップレベルドメイン、暗号化されていないHTTPを検出
+- **デフォルトでは静かに待機** – リスクの兆候を検出したときだけ警告を表示
+- **100%デバイス上で完結** – リンクをどのサーバーにも送信せず、iPhone、iPad、Mac上でローカルにチェック
+
+### 📷 セーフ QR スキャナー＆クリーンな QR で共有
+
+QRフィッシング（「クイッシング」）を防ぎ、トラッカーのないQRコードを共有。
+
+- **カメラ＆スクリーンショットのQRスキャン** – **概要 → セーフ QR スキャナー**からQRコードをスキャン、iPhone・iPadでは任意の写真やスクリーンショットをTrackless Linksに共有、MacではQRスクリーンショットをTrackless Links Proに直接ドロップ
+- **開く前に確認** – 本当のリンク先を表示し、タップで短縮リンクを展開し、リンク安全性チェックを実行して、Safariがページを読み込む前にトラッキングパラメータを削除
+- **クリーンな QR で共有** – 共有シート（またはMacのホーム画面）から、クリーンにしたリンクを静的でトラッカーのないQRコードに変換し、ワンタップでQR画像をコピー
+
 ### 🛡️ 自動トラッカー削除
 
 閲覧履歴を晒すリンクの共有はもう終わり。
 
 - **トラッキングパラメータを除去** – `utm_source`、`fbclid`、`gclid`、`mc_eid`などをすべてのURLから削除
 - **共有IDを削除** – YouTube、Spotify、Instagram、TikTok、Xが共有リンクに付加する`si`や`igsh`などを削除（任意、デフォルトはオフ）
-- **50以上の一般的なトラッキングコードを事前登録**
+- **50以上の一般的なトラッキングコードを事前登録** – **フィルター**内の検索機能付き
 - **独自ルールを追加**して完全にカスタマイズ
-- **リアルタイム統計**でブロックしたトラッカー数を確認
+- **リアルタイムのインサイト** – 最も頻繁に削除されたトラッキングパラメータを横棒グラフで表示
 
 ### 🌐 Safariで開く
 
@@ -85,7 +101,7 @@ Free版でもついに実現。ページを離れずにYouTube動画をPiPで視
 バナーは表示される前に消えます。「すべて受け入れる」疲れとおさらば。
 
 - **ネイティブContent Blocker** - Safariのレンダリング層で動作し、瞬時にブロック
-- **数百のCookieバナーに対応** - 同意ポップアップが自動的に消えます
+- **数百のCookieバナーに対応** - 同意ポップアップが自動的に消え、ページのスクロールロックも残りません（Sourcepointや主要CMPに対応）
 - **自動拒否モード** - 可能な場合は「すべて拒否」をクリック
 - **ページ読み込みへの影響なし** - JavaScriptベースのブロッカーより高速
 
@@ -99,8 +115,8 @@ Free版でもついに実現。ページを離れずにYouTube動画をPiPで視
 - **Instagram → Imginn** – ログインなしで閲覧
 - **Google Maps → Apple Maps** – ネイティブマップ体験
 - **20以上の内蔵リダイレクト**でプライバシーとスピードを重視
-- **カスタムルールを作成** – テキストまたは正規表現で
-- **ドラッグ＆ドロップで優先順位設定** – あなたのルール、あなたの順序
+- **カスタムルールを作成** – テキストまたは正規表現で作成でき、すべてのルールを即座に検索可能
+- **ドラッグ＆ドロップで優先順位設定** – iPhone、iPad、Macであなたのルールを好きな順序に並べ替え
 
 ### ⚡ 本当に使えるブラウザ調整
 
@@ -153,6 +169,42 @@ Free版でもついに実現。ページを離れずにYouTube動画をPiPで視
 <tr>
 <td width="50%">
 
+### 🏠 刷新された概要ダッシュボード
+iPhone、iPad、Macで、セーフ QR スキャナー、リンクのテスト、有効なフィルター、リダイレクト、調整、CRED-1の信頼性にすばやくアクセス。
+
+<img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="セーフ QR スキャナー、リンクのテスト、有効な保護機能を表示するTrackless Links 4.7の概要ダッシュボード" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🔒 デバイス上のフィッシング＆リンク安全性チェック
+Safariで開く前に、ブランドなりすまし、Punycodeドメイン、不審なTLD、暗号化されていないHTTPをローカルで検査。
+
+<img src="screenshots/trackless-links-phishing-link-safety-check.png" alt="不審なURLに対して警告を表示するTrackless Links 4.7のデバイス上フィッシング＆リンク安全性チェック" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📷 セーフ QR スキャナー
+カメラでQRコードをスキャン、またはスクリーンショットを共有・ドロップして、ページを読み込む前に本当のリンク先を確認しトラッカーを削除。
+
+<img src="screenshots/trackless-links-safe-qr-scanner.png" alt="QRコードのリンク先を確認しトラッカーを削除するTrackless Links 4.7のセーフ QR スキャナー" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🔳 クリーンな QR で共有
+クリーンにしたリンクを静的でトラッカーのないQRコードに変換し、ワンタップでQR画像をコピー。
+
+<img src="screenshots/trackless-links-share-clean-qr-code.png" alt="静的でトラッカーのないQRコードを生成するTrackless Links 4.7のクリーンな QR で共有" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
 ### 📤 共有シート：短縮リンクを展開
 t.co、bit.ly、TikTok、Redditの短縮リンクを共有して展開をタップすると、トラッカーを削除したリンク先を確認できます（iPhone・iPad）。
 
@@ -171,36 +223,18 @@ t.co、bit.ly、TikTok、Redditの短縮リンクを共有して展開をタッ�
 <tr>
 <td width="50%">
 
-### 🏠 プライバシーダッシュボード
-ブロックしたトラッカー、適用したリダイレクト、節約したデータ量をリアルタイム表示。iPhone、iPad、Mac向けのクリーンなLiquid Glassデザイン。
-
-<img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="Trackless Links Safari拡張機能ダッシュボード - プライバシー統計表示、ブロックしたトラッカー数と適用したリダイレクト" width="400"/>
-
-</td>
-<td width="50%">
-
 ### 🔀 カスタムリダイレクトルール
-ドラッグ＆ドロップ対応の強力なURLリダイレクト管理。完全一致と正規表現パターンをサポート。
+検索とドラッグ＆ドロップ並べ替え対応の強力なURLリダイレクト管理。完全一致と正規表現パターンをサポート。
 
-<img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="URLリダイレクトルールエディター - トラッキングサイトからプライバシー重視の代替先へのカスタムリダイレクト作成" width="400"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🛡️ トラッキングパラメータフィルター
-URLトラッキングコードの包括的なブロックリスト。utm_source、fbclid、gclidなど50以上を事前登録。
-
-<img src="screenshots/trackless-links-url-tracking-filter-list.png" alt="URLトラッキングパラメータフィルターリスト - utm_source fbclid gclidなどのトラッキングコードをブロック" width="400"/>
+<img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="検索とドラッグ＆ドロップ並べ替えを備えたURLリダイレクトルールエディター" width="400"/>
 
 </td>
 <td width="50%">
 
 ### ⚡ ブラウザ拡張調整
-無効化されたウェブサイト機能を復元。テキスト選択、右クリックメニュー、動画コントロールを有効化し、ブラウジング制限を解除。
+無効化されたウェブサイト機能を復元。スクロールロックなしでCookieバナーをブロックし、自動再生を停止し、YouTubeのピクチャーインピクチャーを有効化し、ブラウジング制限を解除。
 
-<img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="ブラウザ調整パネル - テキスト選択有効化、自動再生ブロック、ダークモード強制、ピクチャ・イン・ピクチャ" width="400"/>
+<img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Cookieバナー処理、自動再生ブロック、ピクチャーインピクチャーを備えたブラウザ調整パネル" width="400"/>
 
 </td>
 </tr>
@@ -241,21 +275,27 @@ URLトラッキングは初めて？プライバシー保護の仕組みを知�
 - [FAQ (Deutsch)](FAQ_de.md)
 - [FAQ (Español)](FAQ_es.md)
 - [FAQ (Français)](FAQ_fr.md)
+- [FAQ (Italiano)](FAQ_it.md)
 - [FAQ (日本語)](FAQ_ja.md)
+- [FAQ (한국어)](FAQ_ko.md)
 - [FAQ (简体中文)](FAQ_zh-Hans.md)
+- [FAQ (繁體中文)](FAQ_zh-Hant.md)
 
 ---
 
 ## 🌍 対応言語
 
-Trackless Linksは以下の言語に完全対応：
+Trackless Linksは9言語に完全対応しています：
 
 - 🇺🇸 [English](README.md)
 - 🇩🇪 [Deutsch（ドイツ語）](README_de.md)
 - 🇪🇸 [Español（スペイン語）](README_es.md)
 - 🇫🇷 [Français（フランス語）](README_fr.md)
+- 🇮🇹 [Italiano（イタリア語）](README_it.md)
 - 🇯🇵 日本語
+- 🇰🇷 [한국어（韓国語）](README_ko.md)
 - 🇨🇳 [简体中文（中国語簡体字）](README_zh-Hans.md)
+- 🇹🇼 [繁體中文（中国語繁体字）](README_zh-Hant.md)
 
 ---
 

@@ -1,4 +1,4 @@
-🇺🇸 **English** | 🇩🇪 [Deutsch](FAQ_de.md) | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 [Français](FAQ_fr.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇨🇳 [中文](FAQ_zh-Hans.md)
+🇺🇸 **English** | 🇩🇪 [Deutsch](FAQ_de.md) | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 [Français](FAQ_fr.md) | 🇮🇹 [Italiano](FAQ_it.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇰🇷 [한국어](FAQ_ko.md) | 🇨🇳 [简体中文](FAQ_zh-Hans.md) | 🇹🇼 [繁體中文](FAQ_zh-Hant.md)
 
 # Trackless Links FAQ
 
@@ -456,6 +456,37 @@ Some banners use unusual implementations. You can:
 ### Is this the same as "Experimental" cookie blocking from older versions?
 
 This feature was labeled "Experimental" in earlier releases. It has since been significantly improved with a native Content Blocker engine and is now a stable, fully supported feature.
+
+---
+
+## Link Safety & Safe QR Codes
+
+### How does the on-device link safety check work?
+
+Whenever you inspect a link in the Share Sheet, scan a QR code, or test a URL inside Trackless Links (on iPhone, iPad, or Mac), the app automatically analyzes the destination directly on your device for common phishing signals:
+
+- **Brand impersonation** on unrelated domains
+- **Punycode / IDN lookalike domains** (`xn--...`)
+- **Direct IP-address URLs** instead of normal domain names
+- **Login-prefix tricks** (`https://trusted.com@evil.example`)
+- **Suspicious top-level domains** frequently abused in phishing campaigns
+- **Unencrypted HTTP** connections
+
+If everything looks normal, Trackless Links stays out of your way. A **Suspicious Link Detected** warning only appears when one or more signals are triggered. Everything runs locally on your device - no link is sent to a server.
+
+### How do I scan a QR code or screenshot safely?
+
+To prevent QR phishing ("quishing"), Trackless Links lets you inspect any QR code before Safari opens it:
+
+1. **Camera (iPhone & iPad):** Open **Overview** and tap **Safe QR Scanner** to scan a QR code directly
+2. **Photos or screenshots (iPhone & iPad):** Tap **Share** on any photo or screenshot containing a QR code and choose **Trackless Links**
+3. **Mac (Trackless Links Pro):** Drop or open a QR screenshot directly from **Overview**
+
+Trackless Links decodes the QR code on-device, shows the real destination, runs the link safety check, lets you resolve short links on tap, and strips tracking parameters before you choose **Clean & Copy** or **Clean & Open in Safari**.
+
+### How do I share a link as a Clean QR code?
+
+When sharing a link from any app on iPhone or iPad, open the Share Sheet, tap **Trackless Links**, and choose **Share as Clean QR**. On Mac, create Clean QR codes directly from **Overview**. Trackless Links generates a static, tracker-free QR code locally on your device that you can display or copy as an image in one tap.
 
 ---
 

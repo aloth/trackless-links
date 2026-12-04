@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trackless Links - Safari Extension for Privacy &amp; URL Cleaning</title>
-<meta name="description" content="Strip tracking parameters, block cookie banners, watch YouTube in PiP, and get CRED-1 Source Credibility warnings on iPhone, iPad, and Mac. Links cleaned on-device.">
+<title>Trackless Links - Safari Extension for Privacy, Link Safety &amp; URL Cleaning</title>
+<meta name="description" content="Strip tracking parameters, run on-device phishing &amp; link safety checks, scan and share Clean QR codes, block cookie banners, watch YouTube in PiP, and get CRED-1 warnings on iPhone, iPad, and Mac.">
 <meta name="author" content="Alexander Loth">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://trackless.alexloth.com/">
@@ -13,13 +13,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trackless Links">
 <meta property="og:url" content="https://trackless.alexloth.com/">
-<meta property="og:title" content="Trackless Links - Break the Tracking Chain in Safari">
-<meta property="og:description" content="Safari extension for iPhone, iPad, and Mac: strip URL trackers, block cookie banners, YouTube PiP, Siri Shortcuts, and CRED-1 Source Credibility.">
+<meta property="og:title" content="Trackless Links 4.7 - Clean Links, Safe QR Codes &amp; Safari Privacy">
+<meta property="og:description" content="Safari extension for iPhone, iPad, and Mac: strip URL trackers, on-device phishing checks, Safe QR Scanner, Clean QR sharing, cookie banners, YouTube PiP, and CRED-1.">
 <meta property="og:image" content="https://trackless.alexloth.com/assets/social-preview.jpg">
-<meta property="og:image:alt" content="Trackless Links Pro on Mac and iPhone: URL cleaning, CRED-1 source credibility, and Safari privacy tweaks">
+<meta property="og:image:alt" content="Trackless Links 4.7 on Mac and iPhone: URL cleaning, on-device phishing check, Safe QR Scanner, and CRED-1 source credibility">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Trackless Links - Break the Tracking Chain in Safari">
-<meta name="twitter:description" content="Remove URL trackers, block cookie banners, watch YouTube in PiP, and check source credibility in Safari on iPhone, iPad, and Mac.">
+<meta name="twitter:title" content="Trackless Links 4.7 - Clean Links, Safe QR Codes &amp; Safari Privacy">
+<meta name="twitter:description" content="Remove URL trackers, detect phishing links on-device, scan and share Clean QR codes, block cookie banners, and check CRED-1 source credibility on iPhone, iPad, and Mac.">
 <meta name="twitter:image" content="https://trackless.alexloth.com/assets/social-preview.jpg">
 <meta name="twitter:creator" content="@xlth">
 <meta name="theme-color" content="#0f1729">
@@ -29,7 +29,8 @@
   "@type": "SoftwareApplication",
   "name": "Trackless Links",
   "alternateName": "Trackless Links Pro",
-  "description": "Safari extension for iPhone, iPad, and Mac that strips tracking parameters from links, blocks cookie banners, cleans URLs via Siri Shortcuts and Share Sheet, adds YouTube Picture-in-Picture, and checks Source Credibility with CRED-1. Links cleaned on-device, zero data collection.",
+  "softwareVersion": "4.7",
+  "description": "Safari extension for iPhone, iPad, and Mac that strips tracking parameters from links, checks links on-device for phishing signals, scans QR codes safely and shares Clean QR codes, blocks cookie banners, cleans URLs via Siri Shortcuts and Share Sheet, adds YouTube Picture-in-Picture, and checks Source Credibility with CRED-1. Link cleaning and safety checks run on-device, zero data collection.",
   "applicationCategory": "https://schema.org/UtilitiesApplication",
   "operatingSystem": "iOS 17+, iPadOS 17+, macOS 14+",
   "url": "https://trackless.alexloth.com/",
@@ -165,7 +166,7 @@ footer a:hover{text-decoration:underline}
       <span class="hero-badge">Safari Extension &middot; iPhone, iPad &amp; Mac</span>
     </div>
     <h1>Break the <span>tracking chain.</span></h1>
-    <p class="lead">Strip tracking parameters, block cookie banners, clean links with Siri&nbsp;Shortcuts, watch YouTube in PiP, and spot unreliable domains with CRED-1. Links cleaned on&#8209;device.</p>
+    <p class="lead">Strip tracking parameters, check links for phishing on&#8209;device, scan &amp; share Clean QR codes, block cookie banners, watch YouTube in PiP, and spot unreliable domains with CRED&#8209;1.</p>
     <div class="hero-cta">
       <a href="https://apps.apple.com/us/app/trackless-links-pro/id6754613166" class="app-store-btn">
         <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download Trackless Links Pro on the App Store">
@@ -179,7 +180,7 @@ footer a:hover{text-decoration:underline}
         </a>
       </div>
     </div>
-    <img src="assets/hero-devices.png" alt="Trackless Links Pro on macOS and iPhone showing URL cleaning (132 to 20 characters) and CRED-1 source credibility" class="hero-devices" width="1160" height="712" loading="eager">
+    <img src="assets/hero-devices.png" alt="Trackless Links 4.7 on macOS and iPhone showing the Overview dashboard, on-device phishing link safety check, and Safe QR Scanner" class="hero-devices" width="1160" height="714" loading="eager">
   </div>
 </header>
 
@@ -202,6 +203,16 @@ footer a:hover{text-decoration:underline}
   <p class="subtitle">Native Safari extension plus iOS Share Sheet and Siri Shortcuts - one purchase across iPhone, iPad, and Mac.</p>
   <div class="feature-grid">
     <div class="feature-card">
+      <span class="feature-tag">Link Safety</span>
+      <h3>On-Device Phishing Check</h3>
+      <p>Inspects links locally for brand impersonation, Punycode domains, IP addresses, login-prefix tricks (@), suspicious TLDs, and unencrypted HTTP - before Safari opens.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-tag">QR Protection</span>
+      <h3>Safe QR Scanner &amp; Clean QR</h3>
+      <p>Scan QR codes with your camera or share/drop screenshots (iOS &amp; Mac) to inspect the real destination and strip trackers. Share any cleaned link as a static Clean QR code.</p>
+    </div>
+    <div class="feature-card">
       <span class="feature-tag">URL Cleaning</span>
       <h3>Tracker &amp; Share ID Removal</h3>
       <p>Strips utm_*, fbclid, gclid, and dozens of tracking parameters automatically. Optionally removes share IDs from YouTube, Instagram, TikTok, Spotify, and X.</p>
@@ -214,7 +225,7 @@ footer a:hover{text-decoration:underline}
     <div class="feature-card">
       <span class="feature-tag">Safari Control</span>
       <h3>Cookie Banners &amp; Browser Tweaks</h3>
-      <p>Hide cookie banners before they render (or auto-reject tracking), restore text selection, stop autoplay, block "Open App" nags, and stay in Safari.</p>
+      <p>Hide cookie banners before they render (or auto-reject tracking) without scroll locks, restore text selection, stop autoplay, block "Open App" nags, and stay in Safari.</p>
     </div>
     <div class="feature-card">
       <span class="feature-tag">Video</span>
@@ -224,49 +235,54 @@ footer a:hover{text-decoration:underline}
     <div class="feature-card">
       <span class="feature-tag">Automation</span>
       <h3>Siri Shortcuts &amp; Redirects</h3>
-      <p>Five built-in Shortcut actions (Clean URL, Check Credibility, Batch Clean) plus custom redirect rules and quick Wayback Machine / Web Archive access.</p>
+      <p>Five built-in Shortcut actions (Clean URL, Check Credibility, Batch Clean) plus custom redirect rules with search, drag-and-drop priority, and Web Archive access.</p>
     </div>
     <div class="feature-card">
       <span class="feature-tag">Research</span>
       <h3>CRED-1 Source Credibility</h3>
       <p>Optional warnings for low-credibility domains powered by the open CRED-1 dataset, checked locally on device with optional weekly updates.</p>
     </div>
+    <div class="feature-card">
+      <span class="feature-tag">9 Languages</span>
+      <h3>Native on iPhone, iPad &amp; Mac</h3>
+      <p>Clean SwiftUI Overview with tracker insights charts, localized in 9 languages, with optional private iCloud Sync and zero data collection.</p>
+    </div>
   </div>
 </section>
 
 <section class="gallery" id="screenshots">
-  <h2>See it on iPhone &amp; Mac</h2>
-  <p class="subtitle">Native SwiftUI interface with optional private iCloud sync across all your Apple devices.</p>
+  <h2>See Trackless Links 4.7 in action</h2>
+  <p class="subtitle">Native SwiftUI interface with on-device safety checks, Safe QR tools, and optional private iCloud sync.</p>
   <div class="gallery-grid">
     <div class="shot-card">
-      <img src="assets/gallery/01-test-link.png" alt="Test Your Setup showing URL stripped from 132 to 20 characters" width="402" height="848" loading="lazy">
-      <h3>Instant URL Test</h3>
-      <p>See tracking parameters stripped live before opening in Safari.</p>
+      <img src="assets/gallery/01-overview.png" alt="Trackless Links 4.7 Overview dashboard with quick tools and active protections" width="408" height="853" loading="lazy">
+      <h3>Redesigned Overview</h3>
+      <p>Safe QR Scanner, Test Link, and active protections at a glance.</p>
     </div>
     <div class="shot-card">
-      <img src="assets/gallery/02-credibility.png" alt="CRED-1 Source Credibility intelligence settings and statistics" width="402" height="848" loading="lazy">
-      <h3>CRED-1 Credibility</h3>
-      <p>On-device warnings backed by 2,600+ rated domains.</p>
+      <img src="assets/gallery/02-phishing-check.png" alt="On-device phishing and link safety check warning on suspicious URL" width="408" height="853" loading="lazy">
+      <h3>Phishing Link Check</h3>
+      <p>Flags brand impersonation, Punycode, and suspicious links locally.</p>
     </div>
     <div class="shot-card">
-      <img src="assets/gallery/03-dashboard.png" alt="Trackless Links overview dashboard showing active protections" width="402" height="848" loading="lazy">
-      <h3>Overview Dashboard</h3>
-      <p>Active filters, redirects, tweaks, and credibility at a glance.</p>
+      <img src="assets/gallery/03-safe-qr.png" alt="Safe QR Scanner inspecting a QR code destination before opening Safari" width="408" height="853" loading="lazy">
+      <h3>Safe QR Scanner</h3>
+      <p>Inspect QR targets from camera or screenshots before loading them.</p>
     </div>
     <div class="shot-card">
-      <img src="assets/gallery/04-tweaks.png" alt="Browser privacy tweaks including Archive Search and text selection" width="402" height="848" loading="lazy">
+      <img src="assets/gallery/04-clean-qr.png" alt="Share as Clean QR generating a static tracker-free QR code" width="408" height="853" loading="lazy">
+      <h3>Share as Clean QR</h3>
+      <p>Turn any cleaned URL into a static, tracker-free QR code.</p>
+    </div>
+    <div class="shot-card">
+      <img src="assets/gallery/05-insights.png" alt="Trackless Links 4.7 Insights showing tracker removal statistics and horizontal bar chart" width="408" height="853" loading="lazy">
+      <h3>Tracker Insights</h3>
+      <p>Horizontal bar chart of your most frequently removed tracking parameters.</p>
+    </div>
+    <div class="shot-card">
+      <img src="assets/gallery/06-tweaks.png" alt="Browser privacy tweaks including Cookie Banner Handling and YouTube PiP" width="408" height="853" loading="lazy">
       <h3>Browser Tweaks</h3>
-      <p>Web Archive buttons, YouTube PiP, and site annoyance fixes.</p>
-    </div>
-    <div class="shot-card">
-      <img src="assets/gallery/05-filters.png" alt="Tracking filter list with per-parameter toggles" width="402" height="848" loading="lazy">
-      <h3>Tracking Filter List</h3>
-      <p>Built-in and custom tracking parameter rules, synced via iCloud.</p>
-    </div>
-    <div class="shot-card">
-      <img src="assets/gallery/06-redirects.png" alt="Custom URL redirect rules in Trackless Links" width="402" height="848" loading="lazy">
-      <h3>Custom Redirects</h3>
-      <p>Rewrite domains automatically with your own redirect rules.</p>
+      <p>Cookie banners, YouTube PiP, and site annoyance fixes.</p>
     </div>
   </div>
 </section>

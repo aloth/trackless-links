@@ -1,4 +1,4 @@
-🇺🇸 [English](FAQ.md) | 🇩🇪 **Deutsch** | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 [Français](FAQ_fr.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇨🇳 [中文](FAQ_zh-Hans.md)
+🇺🇸 [English](FAQ.md) | 🇩🇪 **Deutsch** | 🇪🇸 [Español](FAQ_es.md) | 🇫🇷 [Français](FAQ_fr.md) | 🇮🇹 [Italiano](FAQ_it.md) | 🇯🇵 [日本語](FAQ_ja.md) | 🇰🇷 [한국어](FAQ_ko.md) | 🇨🇳 [简体中文](FAQ_zh-Hans.md) | 🇹🇼 [繁體中文](FAQ_zh-Hant.md)
 
 # Trackless Links FAQ
 
@@ -428,8 +428,8 @@ Ja. Einmal konfiguriert, laufen Kurzbefehle im Hintergrund. Du kannst sie vom Sp
 
 Trackless Links verwendet einen zweischichtigen Ansatz:
 
-1. **Nativer Content Blocker** — Safari blendet Banner auf der Rendering-Ebene aus, bevor die Seite fertig geladen ist. Kein JavaScript-Overhead.
-2. **JavaScript-Fallback** — Für Banner, die der Content Blocker übersieht, erkennt ein leichtgewichtiges Skript diese nach dem Laden der Seite und entfernt sie.
+1. **Nativer Content Blocker** - Safari blendet Banner auf der Rendering-Ebene aus, bevor die Seite fertig geladen ist. Kein JavaScript-Overhead.
+2. **JavaScript-Fallback** - Für Banner, die der Content Blocker übersieht, erkennt ein leichtgewichtiges Skript diese nach dem Laden der Seite und entfernt sie.
 
 Diese Kombination deckt Hunderte von Cookie- und Consent-Bannern im Web ab.
 
@@ -456,6 +456,37 @@ Manche Banner haben ungewöhnliche Implementierungen. Du kannst:
 ### Ist das dasselbe wie die „Experimentelle“ Cookie-Blockierung aus älteren Versionen?
 
 Diese Funktion war in früheren Versionen als „Experimentell“ gekennzeichnet. Seitdem wurde sie mit einem nativen Content-Blocker-Engine deutlich verbessert und ist nun eine stabile, vollständig unterstützte Funktion.
+
+---
+
+## Link-Sicherheit & sichere QR-Codes
+
+### Wie funktioniert die lokale Link-Sicherheitsprüfung?
+
+Immer wenn du einen Link im Share Sheet prüfst, einen QR-Code scannst oder eine URL in Trackless Links testest (auf iPhone, iPad oder Mac), analysiert die App das Ziel automatisch direkt auf deinem Gerät auf typische Phishing-Signale:
+
+- **Markenimitation** auf fremden Domains
+- **Punycode-/IDN-Nachahmungen** (`xn--...`)
+- **Direkte IP-Adress-URLs** statt normaler Domainnamen
+- **Login-Präfix-Tricks** (`https://trusted.com@evil.example`)
+- **Verdächtige Top-Level-Domains**, die häufig in Phishing-Kampagnen missbraucht werden
+- **Unverschlüsselte HTTP**-Verbindungen
+
+Sieht alles unauffällig aus, hält sich Trackless Links im Hintergrund. Die Warnung **Verdächtiger Link erkannt** erscheint nur, wenn mindestens ein Signal anschlägt. Alles läuft lokal auf deinem Gerät - kein Link wird an einen Server gesendet.
+
+### Wie scanne ich einen QR-Code oder Screenshot sicher?
+
+Um QR-Phishing („Quishing“) zu verhindern, lässt dich Trackless Links jeden QR-Code prüfen, bevor Safari ihn öffnet:
+
+1. **Kamera (iPhone & iPad):** Öffne **Übersicht** und tippe auf **Sicherer QR-Scanner**, um einen QR-Code direkt zu scannen
+2. **Fotos oder Screenshots (iPhone & iPad):** Tippe bei einem Foto oder Screenshot mit QR-Code auf **Teilen** und wähle **Trackless Links**
+3. **Mac (Trackless Links Pro):** Ziehe einen QR-Screenshot direkt auf **Übersicht** oder öffne ihn dort
+
+Trackless Links dekodiert den QR-Code auf dem Gerät, zeigt das echte Ziel an, führt die Link-Sicherheitsprüfung aus, lässt dich Kurzlinks per Tipp auflösen und entfernt Tracking-Parameter, bevor du **Bereinigen & kopieren** oder **Bereinigen & in Safari öffnen** wählst.
+
+### Wie teile ich einen Link als sauberen QR-Code?
+
+Wenn du einen Link aus einer beliebigen App auf iPhone oder iPad teilst, öffne das Share Sheet, tippe auf **Trackless Links** und wähle **Als sauberen QR-Code teilen**. Auf dem Mac erstellst du saubere QR-Codes direkt über **Übersicht**. Trackless Links erzeugt lokal auf deinem Gerät einen statischen, trackerfreien QR-Code, den du anzeigen oder mit einem Tipp als Bild kopieren kannst.
 
 ---
 

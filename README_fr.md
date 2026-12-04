@@ -1,4 +1,4 @@
-🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 **Français** | 🇯🇵 [日本語](README_ja.md) | 🇨🇳 [中文](README_zh-Hans.md)
+🇺🇸 [English](README.md) | 🇩🇪 [Deutsch](README_de.md) | 🇪🇸 [Español](README_es.md) | 🇫🇷 **Français** | 🇮🇹 [Italiano](README_it.md) | 🇯🇵 [日本語](README_ja.md) | 🇰🇷 [한국어](README_ko.md) | 🇨🇳 [简体中文](README_zh-Hans.md) | 🇹🇼 [繁體中文](README_zh-Hant.md)
 
 # <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – Extension Safari pour la confidentialité, le nettoyage d'URL et le blocage des traqueurs
 
@@ -18,7 +18,7 @@ Vous possédez déjà Trackless Links ? Le [pack de mise à niveau](https://apps
 
 **[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
-**L'extension Safari qui supprime les codes de suivi, redirige les sites pénibles et restaure les fonctionnalités web qui vous manquaient.**
+**L'extension Safari et l'utilitaire de sécurité des liens qui supprime les codes de suivi, signale les liens de phishing sur l'appareil, scanne et crée des codes QR propres, redirige les sites pénibles et restaure les fonctionnalités web qui vous manquaient.**
 
 > 📰 **Testée dans Mac & i 4/2026 (heise).** "Trackless Links est pratique pour effacer ses traces numériques et contourner les restrictions pénibles des sites web" et, face à son concurrent StopTheMadness Pro, elle est "nettement moins chère et plus simple à utiliser". (Traduit de l'allemand. Original : "praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen".) [Lire le test](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131) (payant, en allemand).
 
@@ -46,15 +46,31 @@ Protection complète de la vie privée et contrôle total de la navigation sur i
 
 La plupart des extensions « vie privée » se contentent de bloquer les publicités. Trackless Links va plus loin : elle nettoie vos URL, vous éloigne des sites les plus intrusifs et répare les comportements cassés des pages web. Les liens sont nettoyés entièrement sur votre appareil, et l'app ne se connecte à Internet que lorsque vous le demandez.
 
+### 🔒 Sécurité des liens et détection de phishing sur l'appareil
+
+Vérifiez les liens avant même que Safari ne les charge.
+
+- **Détection locale du phishing** – Signale l'usurpation de marque, les domaines sosies Punycode/IDN, les URL à adresse IP, les ruses de préfixe de connexion (`@`), les extensions de domaine suspectes et le HTTP non chiffré
+- **Discret par défaut** – Les avertissements n'apparaissent que lorsqu'un signal de risque est détecté
+- **100 % sur l'appareil** – Les vérifications s'exécutent localement sur votre iPhone, iPad ou Mac sans envoyer aucun lien à un serveur
+
+### 📷 Scanner QR sécurisé et partage en QR propre
+
+Bloquez le phishing par QR (« quishing ») et partagez des codes QR sans traqueurs.
+
+- **Scan QR par caméra et capture d'écran** – Scannez des codes QR depuis **Aperçu → Scanner QR sécurisé**, partagez n'importe quelle photo ou capture d'écran vers Trackless Links sur iPhone/iPad, ou déposez des captures QR directement dans Trackless Links Pro sur Mac
+- **Inspecter avant d'ouvrir** – Voyez la vraie destination, résolvez les liens courts en un appui, lancez la vérification de sécurité des liens et supprimez les paramètres de suivi avant que Safari ne charge la page
+- **Partager en QR propre** – Transformez n'importe quel lien nettoyé dans la feuille de partage (ou depuis Aperçu sur Mac) en un code QR statique sans traqueurs et copiez l'image QR en un appui
+
 ### 🛡️ Suppression automatique des traqueurs
 
 Arrêtez de partager des liens qui révèlent vos habitudes de navigation.
 
 - **Supprime les paramètres de suivi** comme `utm_source`, `fbclid`, `gclid`, `mc_eid` de chaque URL
 - **Supprime les identifiants de partage** comme `si` et `igsh` que YouTube, Spotify, Instagram, TikTok et X ajoutent aux liens partagés (facultatif, désactivé par défaut)
-- **Liste de blocage préchargée** avec plus de 50 codes de suivi courants
+- **Liste de blocage préchargée** avec plus de 50 codes de suivi courants et recherche intégrée dans **Filtres**
 - **Ajoutez vos propres règles** pour une personnalisation totale
-- **Statistiques en temps réel** qui montrent précisément combien de traqueurs ont été bloqués
+- **Statistiques en temps réel** avec un graphique à barres horizontal des paramètres de suivi les plus fréquemment supprimés
 
 ### 🌐 Ouvrir dans Safari
 
@@ -87,7 +103,7 @@ Nettoyez vos liens sans les mains - depuis l'écran verrouillé, le bouton Actio
 Les bannières disparaissent avant même d'être affichées. Fini la fatigue du "Tout accepter".
 
 - **Content Blocker natif** - agit au niveau du rendu de Safari pour un blocage instantané
-- **Des centaines de bannières cookies couvertes** - les popups de consentement disparaissent automatiquement
+- **Des centaines de bannières cookies couvertes** - les popups de consentement disparaissent automatiquement sans bloquer le défilement des pages (y compris Sourcepoint et les principaux CMP)
 - **Mode auto-rejet** - clique sur "Tout refuser" là où c'est possible
 - **Aucun impact sur le chargement** - plus rapide que les bloqueurs basés sur JavaScript
 
@@ -101,8 +117,8 @@ Les bannières disparaissent avant même d'être affichées. Fini la fatigue du 
 - **Instagram → Imginn** – Consultable sans connexion
 - **Google Maps → Apple Maps** – Une expérience cartographique native
 - **Plus de 20 redirections intégrées** axées sur la confidentialité et la rapidité
-- **Créez des règles personnalisées** en texte simple ou en regex
-- **Priorité par glisser-déposer** – Vos règles, votre ordre
+- **Créez des règles personnalisées** en texte simple ou en regex, plus une recherche instantanée sur toutes les règles dans **Redirections**
+- **Priorité par glisser-déposer** – Vos règles, votre ordre sur iPhone, iPad et Mac
 
 ### ⚡ Des tweaks de navigateur qui fonctionnent vraiment
 
@@ -155,6 +171,42 @@ Retrouvez instantanément les contenus supprimés ou modifiés.
 <tr>
 <td width="50%">
 
+### 🏠 Tableau de bord Aperçu repensé
+Accès rapide à Scanner QR sécurisé, test de lien, Filtres actifs, Redirections, Réglages et Crédibilité CRED-1 sur iPhone, iPad et Mac.
+
+<img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="Tableau de bord Aperçu de Trackless Links 4.7 affichant Scanner QR sécurisé, test de lien et protections actives" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🔒 Détection locale de phishing et sécurité des liens
+Inspecte localement les liens pour repérer l'usurpation de marque, les domaines Punycode, les TLD suspects et le HTTP non chiffré avant l'ouverture dans Safari.
+
+<img src="screenshots/trackless-links-phishing-link-safety-check.png" alt="Avertissement Lien suspect détecté de Trackless Links 4.7 sur une URL suspecte" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📷 Scanner QR sécurisé
+Scannez des codes QR avec votre caméra ou partagez/déposez des captures d'écran pour inspecter la vraie destination et supprimer les traqueurs avant le chargement.
+
+<img src="screenshots/trackless-links-safe-qr-scanner.png" alt="Scanner QR sécurisé de Trackless Links 4.7 inspectant la destination d'un code QR et supprimant les traqueurs" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🔳 Partager en QR propre
+Transformez n'importe quel lien nettoyé en un code QR statique sans traqueurs et copiez l'image QR en un appui.
+
+<img src="screenshots/trackless-links-share-clean-qr-code.png" alt="Partager en QR propre de Trackless Links 4.7 générant un code QR statique sans traqueurs" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
 ### 📤 Feuille de partage : résoudre les liens courts
 Partagez un lien court t.co, bit.ly, TikTok ou Reddit et touchez Résoudre pour voir où il mène, déjà sans traqueurs (iPhone et iPad).
 
@@ -173,36 +225,18 @@ Partagez un message ou une note contenant plusieurs liens et touchez Nettoyer et
 <tr>
 <td width="50%">
 
-### 🏠 Tableau de bord de confidentialité
-Statistiques en temps réel : traqueurs bloqués, redirections appliquées, bande passante économisée. Design Liquid Glass épuré pour iPhone, iPad et Mac.
-
-<img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="Trackless Links Safari extension dashboard showing privacy statistics - blocked trackers count and applied redirects" width="400"/>
-
-</td>
-<td width="50%">
-
 ### 🔀 Règles de redirection personnalisées
-Gestion puissante des redirections d'URL avec réorganisation par glisser-déposer. Compatible avec les correspondances exactes et les motifs regex.
+Gestion puissante des redirections d'URL avec recherche et réorganisation par glisser-déposer. Compatible avec les correspondances exactes et les motifs regex.
 
-<img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="URL redirect rules editor - create custom redirects from tracking sites to privacy-focused alternatives" width="400"/>
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🛡️ Filtre des paramètres de suivi
-Liste de blocage complète des codes de suivi d'URL. Préchargée avec utm_source, fbclid, gclid et plus de 50 autres.
-
-<img src="screenshots/trackless-links-url-tracking-filter-list.png" alt="URL tracking parameter filter list - block utm_source fbclid gclid and other tracking codes" width="400"/>
+<img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="Éditeur de règles de redirection d'URL avec recherche et réorganisation par glisser-déposer" width="400"/>
 
 </td>
 <td width="50%">
 
-### ⚡ Tweaks d'amélioration du navigateur
-Restaurez les fonctionnalités désactivées par les sites. Activez la sélection de texte, les menus contextuels, les contrôles vidéo et supprimez les restrictions de navigation.
+### ⚡ Réglages d'amélioration du navigateur
+Restaurez les fonctionnalités désactivées par les sites. Bloquez les bannières cookies sans verrouillage du défilement, coupez la lecture automatique, activez Picture-in-Picture sur YouTube et supprimez les restrictions de navigation.
 
-<img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Browser tweaks panel - enable text selection, block autoplay, force dark mode, Picture-in-Picture" width="400"/>
+<img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Panneau Réglages du navigateur avec gestion des bannières cookies, blocage de la lecture automatique et Picture-in-Picture" width="400"/>
 
 </td>
 </tr>
@@ -243,21 +277,27 @@ Nouveau dans le suivi d'URL ? Vous voulez comprendre comment fonctionne la prote
 - [FAQ (Deutsch)](FAQ_de.md)
 - [FAQ (Español)](FAQ_es.md)
 - [FAQ (Français)](FAQ_fr.md)
+- [FAQ (Italiano)](FAQ_it.md)
 - [FAQ (日本語)](FAQ_ja.md)
+- [FAQ (한국어)](FAQ_ko.md)
 - [FAQ (简体中文)](FAQ_zh-Hans.md)
+- [FAQ (繁體中文)](FAQ_zh-Hant.md)
 
 ---
 
 ## 🌍 Langues disponibles
 
-Trackless Links est entièrement localisée en :
+Trackless Links est entièrement localisée en 9 langues :
 
 - 🇺🇸 [English (Anglais)](README.md)
 - 🇩🇪 [Deutsch (Allemand)](README_de.md)
 - 🇪🇸 [Español (Espagnol)](README_es.md)
 - 🇫🇷 Français
+- 🇮🇹 [Italiano (Italien)](README_it.md)
 - 🇯🇵 [日本語 (Japonais)](README_ja.md)
+- 🇰🇷 [한국어 (Coréen)](README_ko.md)
 - 🇨🇳 [简体中文 (Chinois simplifié)](README_zh-Hans.md)
+- 🇹🇼 [繁體中文 (Chinois traditionnel)](README_zh-Hant.md)
 
 ---
 
