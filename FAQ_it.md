@@ -241,7 +241,7 @@ Consulta la sezione dedicata [Blocco dei banner cookie e consenso](#blocco-dei-b
 
 | Miglioramento | Cosa fa |
 |---------------|---------|
-| **Blocca gli avvisi di browser e app** | Nasconde i banner "Scarica Chrome", "Passa a Edge" e "Apri nell'app", inclusi i pulsanti "Apri nell'app" su Reddit, YouTube e Instagram. |
+| **Blocca gli avvisi di browser e app** | Nasconde i banner "Scarica Chrome", "Passa a Edge" e "Apri nell'app", inclusi i pulsanti "Apri nell'app" su Reddit, YouTube, Instagram, LinkedIn e Google. |
 
 #### Controlli multimediali
 
@@ -259,7 +259,7 @@ Consulta la sezione dedicata [Blocco dei banner cookie e consenso](#blocco-dei-b
 | Miglioramento | Cosa fa |
 |---------------|---------|
 | **Pulisci gli URL che copi** | Rimuove i parametri di tracciamento dai link presenti nel testo che selezioni e copi su una pagina web. La voce **Copia link** del menu contestuale di Safari non è coperta; per quella usa **Pulisci e copia** nel menu di condivisione. |
-| **Bypassa i redirector comuni** | Risolve i link che contengono la destinazione dentro l'URL (Facebook, Reddit, Google, Outlook Safe Links, tracciamento clic AWS) e va direttamente lì. I servizi di abbreviazione opachi come t.co o bit.ly non vengono risolti, perché richiederebbero di contattare lo shortener prima di te. Nel menu di condivisione puoi risolverli con **Risolvi**. |
+| **Bypassa i redirector comuni** | Risolve i link che contengono la destinazione dentro l'URL (Facebook, Reddit, Google, Outlook Safe Links, tracciamento clic AWS inclusi `/L0/` e `/CL0/`) e va direttamente lì - in Safari, nel menu di condivisione e in Comandi Rapidi. I servizi di abbreviazione opachi come t.co o bit.ly non vengono risolti automaticamente, perché richiederebbero di contattare lo shortener prima di te; nel menu di condivisione puoi risolverli con **Risolvi**. |
 | **Rimuovi ID di condivisione** | Rimuove gli ID di condivisione che YouTube, Spotify, Instagram, TikTok e X aggiungono ai link quando li condividi, come `si` o `igsh`. Si applica solo a quei siti, perché gli stessi nomi brevi altrove hanno altri significati. Disattivato per impostazione predefinita. Si applica a Safari, menu di condivisione e Comandi Rapidi. |
 | **Mantieni i link in Safari** | Forza l'apertura dei link dei domini configurati dentro Safari invece di passare all'app installata. Include un elenco per dominio con Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest e Spotify. Tutte le voci sono disattivate per impostazione predefinita. Puoi aggiungere anche domini personalizzati. |
 

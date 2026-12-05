@@ -131,7 +131,7 @@ Restaurez les fonctionnalités du web que les sites tentent de désactiver.
 - **Supprimer les pop-ups « Voulez-vous vraiment quitter cette page ? »**
 - **Appliquer le mode sombre** à n'importe quel site avec une inversion de couleurs intelligente
 - **Verrouiller la vitesse de lecture** pour que les vidéos ne reviennent plus à 1x
-- **Masquer les invites « Ouvrir l'app »** sur Reddit, YouTube et Instagram, ainsi que les bannières « Télécharger Chrome » et « Passer à Edge »
+- **Masquer les invites « Ouvrir l'app »** sur Reddit, YouTube, Instagram, LinkedIn et Google, ainsi que les bannières « Télécharger Chrome » et « Passer à Edge »
 - **Mettre en pause sur ce site** quand un site fonctionne mal : ni nettoyage, ni réglages, ni masquage de bannières sur ce site jusqu'à ce que vous le repreniez (les sites en pause sont listés dans les paramètres de l'app)
 
 ### 🔍 Crédibilité des sources - Sachez avant de cliquer

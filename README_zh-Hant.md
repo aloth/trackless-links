@@ -131,7 +131,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 - **移除「確定要離開此頁面嗎？」彈窗**
 - **強制深色模式** - 以智慧色彩反轉讓任何網站套用深色外觀
 - **鎖定播放速度** - 防止影片播放速度重設回 1x
-- **隱藏「開啟 App」提示** - 移除 Reddit、YouTube 與 Instagram 的 App 引導按鈕，以及「下載 Chrome」、「改用 Edge」橫幅
+- **隱藏「開啟 App」提示** - 移除 Reddit、YouTube、Instagram、LinkedIn 與 Google 的 App 引導按鈕，以及「下載 Chrome」、「改用 Edge」橫幅
 - **在此網站暫停** - 當某個網站運作異常時暫停清理、調整與橫幅隱藏，直到你手動恢復（暫停清單位於設定中）
 
 ### 🔍 來源可信度 - 點擊前先掌握風險

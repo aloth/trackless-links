@@ -241,7 +241,7 @@ Trackless Links는 다음과 같은 일반적인 추적 코드를 제거합니�
 
 | 튜닝 | 기능 설명 |
 |------|---------|
-| **브라우저 및 앱 유도 배너 차단** | "Chrome 받기", "Edge로 전환", "앱에서 열기" 배너와 Reddit, YouTube, Instagram의 "앱 열기" 버튼을 숨깁니다. |
+| **브라우저 및 앱 유도 배너 차단** | "Chrome 받기", "Edge로 전환", "앱에서 열기" 배너와 Reddit, YouTube, Instagram, LinkedIn, Google의 "앱 열기" 버튼을 숨깁니다. |
 
 #### 미디어 제어
 
@@ -259,7 +259,7 @@ Trackless Links는 다음과 같은 일반적인 추적 코드를 제거합니�
 | 튜닝 | 기능 설명 |
 |------|---------|
 | **복사하는 URL 정리** | 웹페이지에서 텍스트를 선택해 복사할 때 포함된 링크의 추적 파라미터를 제거합니다. Safari 컨텍스트 메뉴의 **링크 복사**에는 적용되지 않으므로 이 경우 공유 시트의 **정리 후 복사**를 사용하세요. |
-| **주요 리다이렉터 우회** | 목적지가 URL 안에 들어 있는 링크(Facebook, Reddit, Google, Outlook Safe Links, AWS 클릭 추적)를 해석해 곧장 이동합니다. t.co나 bit.ly 같은 불투명 단축 링크는 미리 단축 서버에 접속해야 하므로 자동 해석하지 않으며, 공유 시트에서 **해석**으로 확인할 수 있습니다. |
+| **주요 리다이렉터 우회** | 목적지가 URL 안에 들어 있는 링크(Facebook, Reddit, Google, Outlook Safe Links, `/L0/` 및 `/CL0/` 포함 AWS 클릭 추적)를 Safari, 공유 시트 및 단축어에서 해석해 곧장 이동합니다. t.co나 bit.ly 같은 불투명 단축 링크는 미리 단축 서버에 접속해야 하므로 자동 해석하지 않으며, 공유 시트에서 **해석**으로 확인할 수 있습니다. |
 | **공유 ID 제거** | YouTube, Spotify, Instagram, TikTok, X가 링크 공유 시 붙이는 `si`, `igsh` 같은 공유 ID를 제거합니다. 다른 사이트에서는 같은 이름이 다른 용도로 쓰이므로 해당 플랫폼에만 적용됩니다. 기본 비활성화이며 Safari, 공유 시트, 단축어에 적용됩니다. |
 | **Safari에서 링크 유지** | 설정한 도메인의 링크가 설치된 앱으로 넘어가지 않고 Safari 안에서 열리도록 합니다. Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest, Spotify 도메인별 목록이 제공되며 기본값은 모두 꺼짐입니다. 사용자 지정 도메인도 추가할 수 있습니다. |
 

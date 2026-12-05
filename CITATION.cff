@@ -6,8 +6,8 @@ authors:
   - family-names: Loth
     given-names: Alexander
     orcid: "https://orcid.org/0009-0003-9327-6865"
-version: "4.7"
-date-released: "2026-12-04"
+version: "4.7.1"
+date-released: "2026-12-05"
 repository-code: "https://github.com/aloth/trackless-links"
 url: "https://trackless.alexloth.com/"
 abstract: >

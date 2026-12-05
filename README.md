@@ -131,7 +131,7 @@ Restore the web functionality that sites try to break.
 - **Remove "Are you sure you want to leave?" popups**
 - **Apply dark mode** to any website with smart color inversion
 - **Lock playback speed** so videos don't reset to 1x
-- **Hide "Open App" nags** on Reddit, YouTube, and Instagram, plus "Get Chrome" and "Switch to Edge" banners
+- **Hide "Open App" nags** on Reddit, YouTube, Instagram, LinkedIn, and Google, plus "Get Chrome" and "Switch to Edge" banners
 - **Pause on this site** when a site misbehaves: no cleaning, tweaks, or banner hiding there until you resume it (paused sites are listed in Settings)
 
 ### 🔍 Source Credibility - Know Before You Click

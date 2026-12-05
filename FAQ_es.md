@@ -241,7 +241,7 @@ Consulta la sección dedicada [Bloqueo de banners de cookies y consentimiento](#
 
 | Tweak | Qué hace |
 |-------|----------|
-| **Bloquear avisos del navegador y apps** | Oculta los banners de "Descargar Chrome", "Cambiar a Edge" y "Abrir en la app", incluidos los botones "Abrir app" de Reddit, YouTube e Instagram. |
+| **Bloquear avisos del navegador y apps** | Oculta los banners de "Descargar Chrome", "Cambiar a Edge" y "Abrir en la app", incluidos los botones "Abrir app" de Reddit, YouTube, Instagram, LinkedIn y Google. |
 
 #### Controles multimedia
 
@@ -259,7 +259,7 @@ Consulta la sección dedicada [Bloqueo de banners de cookies y consentimiento](#
 | Tweak | Qué hace |
 |-------|----------|
 | **Limpiar las URL que copia** | Elimina los parámetros de seguimiento de los enlaces del texto que seleccionas y copias en una página web. **Copiar enlace** del menú contextual de Safari no está incluido; para eso usa **Limpiar y copiar** en la hoja para compartir. |
-| **Evitar redirectores habituales** | Resuelve enlaces que llevan el destino dentro de la propia URL (Facebook, Reddit, Google, Outlook Safe Links, seguimiento de clics de AWS) y va directo allí. Los acortadores opacos como t.co o bit.ly no se resuelven, porque haría falta contactar con el servicio antes que tú. En la hoja para compartir puedes resolverlos con **Resolver**. |
+| **Evitar redirectores habituales** | Resuelve enlaces que llevan el destino dentro de la propia URL (Facebook, Reddit, Google, Outlook Safe Links, seguimiento de clics de AWS incluidos `/L0/` y `/CL0/`) y va directo allí - en Safari, la hoja para compartir y Atajos. Los acortadores opacos como t.co o bit.ly no se resuelven automáticamente, porque haría falta contactar con el servicio antes que tú; en la hoja para compartir puedes resolverlos con **Resolver**. |
 | **Eliminar ID de compartir** | Elimina los ID de compartir que YouTube, Spotify, Instagram, TikTok y X añaden a los enlaces al compartirlos, como `si` o `igsh`. Solo se aplica en esos sitios, porque los mismos nombres cortos significan otra cosa en otras webs. Desactivado por defecto. Funciona en Safari, en la hoja para compartir y en Atajos. |
 | **Mantener los enlaces en Safari** | Fuerza que los enlaces de los dominios configurados se abran en Safari en lugar de saltar a la app instalada. Incluye una lista por dominio con Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest y Spotify. Todas las entradas están desactivadas por defecto. También puedes añadir dominios personalizados. |
 

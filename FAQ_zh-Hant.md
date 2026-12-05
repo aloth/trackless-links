@@ -241,7 +241,7 @@ Trackless Links 會移除常見的追蹤碼，例如：
 
 | 調整項目 | 功能說明 |
 |----------|----------|
-| **封鎖瀏覽器與 App 推銷提示** | 隱藏「下載 Chrome」、「改用 Edge」與「在 App 中開啟」橫幅，包含 Reddit、YouTube 與 Instagram 上的「開啟 App」按鈕。 |
+| **封鎖瀏覽器與 App 推銷提示** | 隱藏「下載 Chrome」、「改用 Edge」與「在 App 中開啟」橫幅，包含 Reddit、YouTube、Instagram、LinkedIn 與 Google 上的「開啟 App」按鈕。 |
 
 #### 媒體控制
 
@@ -259,7 +259,7 @@ Trackless Links 會移除常見的追蹤碼，例如：
 | 調整項目 | 功能說明 |
 |----------|----------|
 | **清理你拷貝的網址** | 當你在網頁上選取並拷貝文字時，移除文字中連結的追蹤參數。Safari 右鍵選單原生的**拷貝連結**不在此範圍，請改用分享選單中的**清理並拷貝**。 |
-| **繞過常見轉址器** | 直接解析網址中已內含目的地的轉址連結（Facebook、Reddit、Google、Outlook Safe Links、AWS 點擊追蹤）並直達目標。像 t.co 或 bit.ly 這類不透明短網址不會自動展開，因為那會先連線到縮址服務；請改在分享選單使用**展開短網址**。 |
+| **繞過常見轉址器** | 直接解析網址中已內含目的地的轉址連結（Facebook、Reddit、Google、Outlook Safe Links、含 `/L0/` 與 `/CL0/` 的 AWS 點擊追蹤），在 Safari、分享選單與捷徑中直達目標。像 t.co 或 bit.ly 這類不透明短網址不會自動展開，因為那會先連線到縮址服務；請改在分享選單使用**展開短網址**。 |
 | **移除分享 ID** | 移除 YouTube、Spotify、Instagram、TikTok 與 X 分享連結時附加的 `si`、`igsh` 等分享 ID。因其他網站的同名參數有不同用途，僅套用於上述平台。預設關閉，同時適用於 Safari、分享選單與捷徑。 |
 | **讓連結留在 Safari** | 強制設定網域的連結在 Safari 內開啟，不跳轉至已安裝的 App。內含 Instagram、X (Twitter)、YouTube、TikTok、Reddit、LinkedIn、Pinterest 與 Spotify 的獨立開關，預設全部關閉，亦可新增自訂網域。 |
 

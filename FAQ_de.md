@@ -241,7 +241,7 @@ Ausführliche Informationen zu den Modi, der Funktionsweise und Fehlerbehebung f
 
 | Tweak | Was er bewirkt |
 |-------|----------------|
-| **Browser- & App-Hinweise blockieren** | Blendet Banner wie „Chrome laden“, „Zu Edge wechseln“ und „In App öffnen“ aus, auch die „App öffnen“-Buttons auf Reddit, YouTube und Instagram. |
+| **Browser- & App-Hinweise blockieren** | Blendet Banner wie „Chrome laden“, „Zu Edge wechseln“ und „In App öffnen“ aus, auch die „App öffnen“-Buttons auf Reddit, YouTube, Instagram, LinkedIn und Google. |
 
 #### Mediensteuerung
 
@@ -259,7 +259,7 @@ Ausführliche Informationen zu den Modi, der Funktionsweise und Fehlerbehebung f
 | Tweak | Was er bewirkt |
 |-------|----------------|
 | **Kopierte URLs bereinigen** | Entfernt Tracking-Parameter aus Links in Text, den du auf einer Webseite markierst und kopierst. Safaris eigenes **Link kopieren** im Kontextmenü ist davon nicht erfasst, dafür gibt es **Bereinigen & kopieren** im Share Sheet. |
-| **Gängige Weiterleitungen umgehen** | Löst Links auf, die ihr Ziel in der URL mitführen (Facebook, Reddit, Google, Outlook Safe Links, AWS-Klicktracking), und geht direkt dorthin. Undurchsichtige Kurzlinks wie t.co oder bit.ly werden nicht aufgelöst, denn dafür müsste der Kurzlink-Dienst vor dir kontaktiert werden. Im Share Sheet kannst du sie mit **Auflösen** auflösen. |
+| **Gängige Weiterleitungen umgehen** | Löst Links auf, die ihr Ziel in der URL mitführen (Facebook, Reddit, Google, Outlook Safe Links, AWS-Klicktracking inkl. `/L0/` und `/CL0/`), und geht direkt dorthin - in Safari, im Teilen-Menü und in Kurzbefehlen. Undurchsichtige Kurzlinks wie t.co oder bit.ly werden nicht automatisch aufgelöst, denn dafür müsste der Kurzlink-Dienst vor dir kontaktiert werden; im Teilen-Menü kannst du sie mit **Auflösen** prüfen. |
 | **Teilen-IDs entfernen** | Entfernt die Teilen-IDs, die YouTube, Spotify, Instagram, TikTok und X beim Teilen an Links anhängen, etwa `si` oder `igsh`. Gilt nur für diese Seiten, weil dieselben kurzen Namen anderswo etwas anderes bedeuten. Standardmäßig aus. Wirkt in Safari, im Share Sheet und in Kurzbefehlen. |
 | **Links in Safari behalten** | Erzwingt, dass Links von den konfigurierten Domains in Safari geöffnet werden, statt in die installierte App zu springen. Enthält eine Domain-Liste mit Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest und Spotify. Alle Einträge sind standardmäßig deaktiviert. Eigene Domains lassen sich hinzufügen. |
 

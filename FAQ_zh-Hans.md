@@ -241,7 +241,7 @@ Trackless Links 删除常见的追踪代码，如：
 
 | 调整 | 功能说明 |
 |------|----------|
-| **屏蔽浏览器和应用提示** | 隐藏“下载 Chrome”、“切换到 Edge”和“在 App 中打开”横幅，包括 Reddit、YouTube 和 Instagram 上的“打开 App”按钮。 |
+| **屏蔽浏览器和应用提示** | 隐藏“下载 Chrome”、“切换到 Edge”和“在 App 中打开”横幅，包括 Reddit、YouTube、Instagram、LinkedIn 和 Google 上的“打开 App”按钮。 |
 
 #### 媒体控制
 
@@ -259,7 +259,7 @@ Trackless Links 删除常见的追踪代码，如：
 | 调整 | 功能说明 |
 |------|----------|
 | **清理您复制的 URL** | 从你在网页上选择并复制的文本中的链接里清除跟踪参数。Safari 上下文菜单中的**拷贝链接**不在此范围内，请改用共享表单中的**清理并复制**。 |
-| **绕过常见重定向器** | 解析在网址中携带目标地址的链接（Facebook、Reddit、Google、Outlook Safe Links、AWS 点击追踪），直接前往目标。t.co、bit.ly 等不透明短链接不会被解析，因为那需要先于你联系短链接服务。在共享表单中，你可以点击**展开**来解析。 |
+| **绕过常见重定向器** | 解析在网址中携带目标地址的链接（Facebook、Reddit、Google、Outlook Safe Links、包含 `/L0/` 与 `/CL0/` 的 AWS 点击追踪），在 Safari、共享表单和快捷指令中直接前往目标。t.co、bit.ly 等不透明短链接不会被自动解析，因为那需要先于你联系短链接服务；在共享表单中，你可以点击**展开**来解析。 |
 | **移除分享 ID** | 移除 YouTube、Spotify、Instagram、TikTok 和 X 在分享时添加到链接中的分享 ID，例如 `si` 或 `igsh`。由于相同的短名称在其他网站上有不同含义，仅对这些网站生效。默认关闭。适用于 Safari、共享表单和快捷指令。 |
 | **在 Safari 中保留链接** | 强制让来自所配置域名的链接在 Safari 中打开，而不是跳转到已安装的 App。包含 Instagram、X (Twitter)、YouTube、TikTok、Reddit、LinkedIn、Pinterest 与 Spotify 的域名列表，所有项目默认关闭。也可以添加自定义域名。 |
 

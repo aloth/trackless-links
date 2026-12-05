@@ -131,7 +131,7 @@ Recupera funciones de la web que los sitios intentan romper.
 - **Eliminar los popups de "¿Seguro que quieres salir?"**
 - **Aplicar modo oscuro** a cualquier web con inversión inteligente de colores
 - **Bloquear la velocidad de reproducción** para que los vídeos no vuelvan a 1x
-- **Ocultar avisos de "Abrir app"** en Reddit, YouTube e Instagram, además de banners como "Descargar Chrome" y "Cambiar a Edge"
+- **Ocultar avisos de "Abrir app"** en Reddit, YouTube, Instagram, LinkedIn y Google, además de banners como "Descargar Chrome" y "Cambiar a Edge"
 - **Pausar en este sitio** cuando un sitio no funciona bien: allí no se limpian enlaces, no se aplican ajustes ni se ocultan avisos hasta que lo reanudes (los sitios en pausa aparecen en la configuración de la app)
 
 ### 🔍 Credibilidad de la fuente - Sabe antes de hacer clic

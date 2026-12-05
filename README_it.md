@@ -131,7 +131,7 @@ Ripristina le funzionalità del web che i siti cercano di bloccare.
 - **Rimuove i popup "Sei sicuro di voler lasciare la pagina?"**
 - **Applica la modalità scura** a qualsiasi sito con inversione intelligente dei colori
 - **Blocca la velocità di riproduzione** così i video non tornano a 1x
-- **Nasconde gli avvisi "Apri nell'app"** su Reddit, YouTube e Instagram, oltre ai banner "Scarica Chrome" e "Passa a Edge"
+- **Nasconde gli avvisi "Apri nell'app"** su Reddit, YouTube, Instagram, LinkedIn e Google, oltre ai banner "Scarica Chrome" e "Passa a Edge"
 - **Metti in pausa su questo sito** quando un sito non si comporta bene: nessuna pulizia, nessun miglioramento e nessun blocco banner finché non lo riattivi (i siti in pausa sono elencati in Impostazioni)
 
 ### 🔍 Credibilità delle fonti - Sapere prima di cliccare

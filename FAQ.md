@@ -241,7 +241,7 @@ See the dedicated [Cookie & Consent Banner Blocking](#cookie--consent-banner-blo
 
 | Tweak | What it does |
 |-------|--------------|
-| **Block browser & app nags** | Hides "Get Chrome", "Switch to Edge", and "Open in App" banners, including the "Open App" buttons on Reddit, YouTube, and Instagram. |
+| **Block browser & app nags** | Hides "Get Chrome", "Switch to Edge", and "Open in App" banners, including the "Open App" buttons on Reddit, YouTube, Instagram, LinkedIn, and Google. |
 
 #### Media Controls
 
@@ -259,7 +259,7 @@ See the dedicated [Cookie & Consent Banner Blocking](#cookie--consent-banner-blo
 | Tweak | What it does |
 |-------|--------------|
 | **Clean URLs you copy** | Removes tracking parameters from links in text you select and copy on a web page. Safari's own **Copy Link** in the context menu is not covered; use **Clean & Copy** in the Share Sheet for that. |
-| **Bypass common redirectors** | Resolves links that carry their destination inside the URL (Facebook, Reddit, Google, Outlook Safe Links, AWS click tracking) and goes straight there. Opaque shorteners like t.co or bit.ly are not resolved, because that would require contacting the shortener before you do. In the Share Sheet, you can resolve them with **Resolve**. |
+| **Bypass common redirectors** | Resolves links that carry their destination inside the URL (Facebook, Reddit, Google, Outlook Safe Links, AWS click tracking including `/L0/` and `/CL0/`) and goes straight there - in Safari, the Share Sheet, and Shortcuts. Opaque shorteners like t.co or bit.ly are not resolved automatically, because that would require contacting the shortener before you do; in the Share Sheet, you can resolve them on tap with **Resolve**. |
 | **Remove share IDs** | Removes the share IDs that YouTube, Spotify, Instagram, TikTok, and X add to links when you share them, such as `si` or `igsh`. Only applied on those sites, because the same short names mean something else elsewhere. Off by default. Applies in Safari, the Share Sheet, and Shortcuts. |
 | **Keep links in Safari** | Forces links from the configured domains to open inside Safari instead of jumping into the installed app. Includes a per-domain list with Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest, and Spotify. All entries are off by default. You can also add custom domains. |
 

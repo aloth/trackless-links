@@ -129,7 +129,7 @@ Stelle die Web-Funktionen wieder her, die Seiten gerne kaputt machen.
 - **„Seite wirklich verlassen?"-Popups entfernen**
 - **Dark Mode anwenden** auf jede Website mit intelligenter Farbumkehrung
 - **Wiedergabegeschwindigkeit fixieren** damit Videos nicht auf 1x zurückspringen
-- **„App öffnen“-Hinweise ausblenden** auf Reddit, YouTube und Instagram, dazu Banner wie „Chrome laden“ und „Zu Edge wechseln“
+- **„App öffnen“-Hinweise ausblenden** auf Reddit, YouTube, Instagram, LinkedIn und Google, dazu Banner wie „Chrome laden“ und „Zu Edge wechseln“
 - **Auf dieser Website pausieren**, wenn eine Website nicht richtig funktioniert: Dort wird nichts bereinigt, angepasst oder ausgeblendet, bis du sie fortsetzt (pausierte Websites findest du in den Einstellungen)
 
 ### 🔍 Quellen-Glaubwürdigkeit - Wissen vor dem Klick
