@@ -147,6 +147,14 @@ Contrairement aux listes de blocage commerciales, les données derrière ces ave
 - **100 % sur l'appareil** – Aucune donnée de navigation n'est envoyée où que ce soit
 - **Désactivé par défaut** – Activez-le quand vous voulez dans l'onglet Crédibilité, avec ou sans mises à jour automatiques
 
+### 🖥️ Mises en page adaptatives pour iPhone Duo, iPad et Mac
+
+Conçues pour les grands écrans et le multitâche sans encombrement.
+
+- **Mises en page multi-colonnes** - Tuiles de tableau de bord uniformes, Filtres et Redirections sur deux colonnes et feuilles d'édition plus larges sur iPhone Duo, iPad et Mac Apple Silicon
+- **Statistiques de protection intégrées** - Consultez vos actions de protection et les paramètres supprimés directement sur l'Aperçu sur grand écran
+- **Vérificateur CRED-1 intégré** - Vérifiez un domaine directement dans l'onglet Crédibilité à côté du résumé d'activité
+
 ### 📦 Recherche dans les archives web
 
 Retrouvez instantanément les contenus supprimés ou modifiés.
@@ -237,6 +245,24 @@ Gestion puissante des redirections d'URL avec recherche et réorganisation par g
 Restaurez les fonctionnalités désactivées par les sites. Bloquez les bannières cookies sans verrouillage du défilement, coupez la lecture automatique, activez Picture-in-Picture sur YouTube et supprimez les restrictions de navigation.
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Panneau Réglages du navigateur avec gestion des bannières cookies, blocage de la lecture automatique et Picture-in-Picture" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📱 Aperçu adaptatif sur iPhone Duo
+Vue large multi-colonnes avec statistiques de protection en direct et paramètres supprimés côte à côte.
+
+<img src="docs/assets/gallery/07-iphone-duo-overview.png" alt="Trackless Links 4.8 sur iPhone Duo affichant l'aperçu multi-colonnes et les statistiques de protection" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🖥️ Grand écran iPad 13" et Mac
+Tuiles uniformes, statistiques de protection intégrées et vérification CRED-1 en ligne pour grands écrans.
+
+<img src="docs/assets/gallery/08-ipad-13-overview.png" alt="Trackless Links 4.8 sur iPad 13 pouces affichant le tableau de bord et les statistiques intégrées" width="400"/>
 
 </td>
 </tr>

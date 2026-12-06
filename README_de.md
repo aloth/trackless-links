@@ -145,6 +145,14 @@ Anders als bei kommerziellen Sperrlisten sind die Daten hinter diesen Warnungen 
 - **100% auf dem Gerät** – Keine Browsing-Daten werden gesendet
 - **Standardmäßig deaktiviert** – Im Glaubwürdigkeits-Tab aktivieren, inklusive Auto-Updates wenn du möchtest
 
+### 🖥️ Adaptive Layouts für iPhone Duo, iPad & Mac
+
+Für große Displays und Multitasking ohne Ballast gestaltet.
+
+- **Mehrspaltige Breitbild-Layouts** - Einheitliche Dashboard-Kacheln, zweispaltige Filter und Weiterleitungen sowie breitere Editor-Ansichten auf iPhone Duo, iPad und Apple Silicon Mac
+- **Eingebettete Live-Schutz-Statistiken** - Gesamtaktionen und häufigste entfernte Tracking-Parameter direkt auf der Übersicht auf breiten Displays
+- **Inline-CRED-1-Domainprüfung** - Domains direkt im Glaubwürdigkeits-Tab neben der Schutzaktivität nachschlagen
+
 ### 📦 Web-Archiv-Suche
 
 Finde gelöschte oder geänderte Inhalte sofort.
@@ -235,6 +243,24 @@ Leistungsstarke URL-Weiterleitungsverwaltung mit Suche und Drag-and-Drop-Sortier
 Deaktivierte Website-Funktionen wiederherstellen. Cookie-Banner ohne Scroll-Sperre blockieren, Autoplay stoppen, YouTube Bild-in-Bild aktivieren und Surf-Beschränkungen entfernen.
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Anpassungen-Panel mit Cookie-Banner-Behandlung, Autoplay-Blockierung und Bild-in-Bild" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📱 iPhone Duo Adaptive Übersicht
+Breite Mehrspalten-Übersicht mit eingebetteten Live-Schutz-Statistiken und häufigsten Trackern.
+
+<img src="docs/assets/gallery/07-iphone-duo-overview.png" alt="Trackless Links 4.8 auf iPhone Duo mit mehrspaltiger Übersicht und Schutz-Statistiken" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🖥️ iPad 13" & Mac Breitbild-Layout
+Einheitliche Dashboard-Kacheln, eingebettete Schutz-Statistiken und Inline-CRED-1-Prüfung für große Displays.
+
+<img src="docs/assets/gallery/08-ipad-13-overview.png" alt="Trackless Links 4.8 auf dem iPad 13 Zoll mit Übersicht und eingebetteten Schutz-Statistiken" width="400"/>
 
 </td>
 </tr>

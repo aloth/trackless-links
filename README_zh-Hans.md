@@ -145,6 +145,14 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 - **100% 设备本地处理** – 不发送任何浏览数据
 - **默认关闭** – 可在“可信度”标签页中启用，也可按需开启自动更新
 
+### 🖥️ 适配 iPhone Duo、iPad 与 Mac 的自适应布局
+
+专为大屏与分屏多任务打造，井然有序。
+
+- **多栏宽屏布局** - 在 iPhone Duo、iPad 和 Apple Silicon Mac 上提供统一对齐的仪表盘磁贴、双栏过滤器与重定向以及更宽敞的编辑面板
+- **首页嵌入实时保护洞察** - 宽屏模式下直接在概览页展示总保护次数和最常移除的追踪参数
+- **内联 CRED-1 域名检查器** - 在可信度标签页中与保护活动概览并排即时查询任意域名
+
 ### 📦 网页存档搜索
 
 即时查找已删除或更改的内容。
@@ -235,6 +243,24 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 恢复被禁用的网站功能。拦截 Cookie 横幅且不锁死页面滚动、阻止自动播放、启用 YouTube 画中画并移除浏览限制。
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="带 Cookie 横幅处理、自动播放拦截和画中画功能的浏览器调整面板" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📱 iPhone Duo 自适应概览
+宽屏多栏概览，将实时保护洞察与最常移除的追踪参数并排呈现。
+
+<img src="docs/assets/gallery/07-iphone-duo-overview.png" alt="Trackless Links 4.8 在 iPhone Duo 上的多栏概览与实时保护洞察" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🖥️ iPad 13" 与 Mac 宽屏画布
+面向大屏打造的统一仪表盘磁贴、内嵌保护洞察与内联 CRED-1 域名查询。
+
+<img src="docs/assets/gallery/08-ipad-13-overview.png" alt="Trackless Links 4.8 在 13 英寸 iPad 上的概览仪表盘与内嵌保护洞察" width="400"/>
 
 </td>
 </tr>

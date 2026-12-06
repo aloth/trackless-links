@@ -147,6 +147,14 @@ Unlike commercial blocklists, the data behind these warnings is public. [CRED-1]
 - **100% on-device** – No browsing data sent anywhere
 - **Off by default** – Enable when you're ready in the Credibility tab, including auto-updates if you want them
 
+### 🖥️ Adaptive Layouts for iPhone Duo, iPad & Mac
+
+Built for wide screens and split multitasking without clutter.
+
+- **Multi-column wide layouts** - Uniform dashboard tiles, two-column Filters and Redirects, and wider editor sheets across iPhone Duo, iPad, and Apple Silicon Mac
+- **Embedded live Protection Insights** - View total protection actions and your top removed tracking parameters directly on Overview on wide displays
+- **Inline CRED-1 domain checker** - Look up any domain directly inside the Credibility tab alongside your protection activity overview
+
 ### 📦 Web Archive Search
 
 Find deleted or changed content instantly.
@@ -237,6 +245,24 @@ Powerful URL redirect management with search and drag-and-drop reordering. Suppo
 Restore disabled website features. Block cookie banners without scroll locks, stop autoplay, enable YouTube Picture-in-Picture, and remove browsing restrictions.
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Browser tweaks panel with cookie banner handling, autoplay blocking, and Picture-in-Picture" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📱 iPhone Duo Adaptive Overview
+Wide multi-column Overview with live Protection Insights and top removed trackers side by side.
+
+<img src="docs/assets/gallery/07-iphone-duo-overview.png" alt="Trackless Links 4.8 on iPhone Duo showing multi-column Overview with live Protection Insights" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🖥️ iPad 13" & Mac Wide Canvas
+Uniform dashboard tiles, embedded Protection Insights, and inline CRED-1 lookup built for large displays.
+
+<img src="docs/assets/gallery/08-ipad-13-overview.png" alt="Trackless Links 4.8 on iPad 13-inch showing Overview dashboard and embedded Protection Insights" width="400"/>
 
 </td>
 </tr>

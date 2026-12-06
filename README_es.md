@@ -147,6 +147,14 @@ A diferencia de las listas de bloqueo comerciales, los datos detrás de estos av
 - **100% en el dispositivo** – Ningún dato de navegación se envía a ningún sitio
 - **Desactivado por defecto** – Actívalo cuando quieras en la pestaña Credibilidad, con o sin actualizaciones automáticas
 
+### 🖥️ Diseños adaptables para iPhone Duo, iPad y Mac
+
+Pensado para pantallas amplias y multitarea sin desorden.
+
+- **Diseños multicolumna** - Tarjetas alineadas en el panel, Filtros y Redirecciones en dos columnas y editores más amplios en iPhone Duo, iPad y Mac con Apple Silicon
+- **Estadísticas de protección integradas** - Consulta el total de acciones y los parámetros eliminados directamente en Resumen en pantallas amplias
+- **Comprobador CRED-1 integrado** - Verifica cualquier dominio directamente en la pestaña Credibilidad junto al resumen de actividad
+
 ### 📦 Búsqueda en archivos web
 
 Encuentra al instante contenido borrado o modificado.
@@ -237,6 +245,24 @@ Gestión potente de redirecciones de URL con búsqueda y reordenación arrastran
 Recupera funciones desactivadas por las webs. Bloquea banners de cookies sin bloquear el desplazamiento, detén el autoplay, activa Picture-in-Picture en YouTube y elimina restricciones de navegación.
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Panel de Ajustes del navegador con bloqueo de banners de cookies, bloqueo de autoplay y Picture-in-Picture" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📱 Resumen adaptable en iPhone Duo
+Panel amplio en varias columnas con estadísticas de protección en vivo y los rastreadores más eliminados.
+
+<img src="docs/assets/gallery/07-iphone-duo-overview.png" alt="Trackless Links 4.8 en iPhone Duo mostrando el panel multicolumna con estadísticas de protección" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🖥️ Lienzo amplio en iPad 13" y Mac
+Tarjetas alineadas, estadísticas de protección integradas y búsqueda CRED-1 en línea para pantallas grandes.
+
+<img src="docs/assets/gallery/08-ipad-13-overview.png" alt="Trackless Links 4.8 en iPad de 13 pulgadas mostrando el panel y las estadísticas integradas" width="400"/>
 
 </td>
 </tr>

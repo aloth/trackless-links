@@ -13,13 +13,13 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Trackless Links">
 <meta property="og:url" content="https://trackless.alexloth.com/">
-<meta property="og:title" content="Trackless Links 4.7.1 - Clean Links, Safe QR Codes &amp; Safari Privacy">
-<meta property="og:description" content="Safari extension for iPhone, iPad, and Mac: strip URL trackers, on-device phishing checks, Safe QR Scanner, Clean QR sharing, cookie banners, YouTube PiP, and CRED-1.">
+<meta property="og:title" content="Trackless Links 4.8 - Clean Links, Safe QR Codes &amp; Safari Privacy">
+<meta property="og:description" content="Safari extension for iPhone, iPhone Duo, iPad, and Mac: adaptive multi-column layouts, live Protection Insights, inline CRED-1 checker, Safe QR Scanner, phishing checks, and cookie banner blocking.">
 <meta property="og:image" content="https://trackless.alexloth.com/assets/social-preview.jpg">
-<meta property="og:image:alt" content="Trackless Links 4.7.1 on Mac and iPhone: URL cleaning, on-device phishing check, Safe QR Scanner, and CRED-1 source credibility">
+<meta property="og:image:alt" content="Trackless Links 4.8 on Mac, iPad, iPhone Duo, and iPhone: URL cleaning, live Protection Insights, Safe QR Scanner, and CRED-1 source credibility">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Trackless Links 4.7.1 - Clean Links, Safe QR Codes &amp; Safari Privacy">
-<meta name="twitter:description" content="Remove URL trackers, detect phishing links on-device, scan and share Clean QR codes, block cookie banners, and check CRED-1 source credibility on iPhone, iPad, and Mac.">
+<meta name="twitter:title" content="Trackless Links 4.8 - Clean Links, Safe QR Codes &amp; Safari Privacy">
+<meta name="twitter:description" content="Adaptive layouts for iPhone Duo, iPad, and Mac, live Protection Insights, inline CRED-1 lookup, phishing checks, and Safe QR Scanner.">
 <meta name="twitter:image" content="https://trackless.alexloth.com/assets/social-preview.jpg">
 <meta name="twitter:creator" content="@xlth">
 <meta name="theme-color" content="#0f1729">
@@ -29,8 +29,8 @@
   "@type": "SoftwareApplication",
   "name": "Trackless Links",
   "alternateName": "Trackless Links Pro",
-  "softwareVersion": "4.7.1",
-  "description": "Safari extension for iPhone, iPad, and Mac that strips tracking parameters from links, checks links on-device for phishing signals, scans QR codes safely and shares Clean QR codes, blocks cookie banners, cleans URLs via Siri Shortcuts and Share Sheet, adds YouTube Picture-in-Picture, and checks Source Credibility with CRED-1. Link cleaning and safety checks run on-device, zero data collection.",
+  "softwareVersion": "4.8",
+  "description": "Safari extension for iPhone, iPhone Duo, iPad, and Mac with adaptive multi-column layouts, embedded Protection Insights, inline CRED-1 domain lookup, tracking parameter removal, on-device phishing checks, Safe QR Scanner, Clean QR sharing, cookie banner blocking, Siri Shortcuts, Share Sheet cleaning, and YouTube Picture-in-Picture. Link cleaning and safety checks run on-device, zero data collection.",
   "applicationCategory": "https://schema.org/UtilitiesApplication",
   "operatingSystem": "iOS 17+, iPadOS 17+, macOS 14+",
   "url": "https://trackless.alexloth.com/",
@@ -116,6 +116,11 @@ a{color:var(--accent)}
 .shot-card img{width:100%;max-width:230px;height:auto;display:block;margin:0 auto 14px}
 .shot-card h3{font-size:15.5px;font-weight:700;color:#fff;margin-bottom:4px}
 .shot-card p{font-size:13.5px;color:var(--muted)}
+.wide-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;max-width:1000px;margin:24px auto 0}
+.wide-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px 18px 18px;text-align:center}
+.wide-card img{width:100%;height:auto;border-radius:12px;display:block;margin:0 auto 14px}
+.wide-card h3{font-size:15.5px;font-weight:700;color:#fff;margin-bottom:4px}
+.wide-card p{font-size:13.5px;color:var(--muted)}
 
 /* CRED-1 section */
 .credibility{padding:56px 24px;background:#f0fdf4;text-align:center;color:var(--light-ink)}
@@ -139,6 +144,7 @@ footer a:hover{text-decoration:underline}
 
 @media(max-width:860px){
   .feature-grid,.gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .wide-grid{grid-template-columns:1fr}
 }
 @media(max-width:600px){
   .hero{padding:26px 16px 28px}
@@ -163,7 +169,7 @@ footer a:hover{text-decoration:underline}
       <span class="brand-name">Trackless Links</span>
     </div>
     <div>
-      <span class="hero-badge">Safari Extension &middot; iPhone, iPad &amp; Mac</span>
+      <span class="hero-badge">Safari Extension &middot; iPhone, iPhone Duo, iPad &amp; Mac</span>
     </div>
     <h1>Break the <span>tracking chain.</span></h1>
     <p class="lead">Strip tracking parameters, check links for phishing on&#8209;device, scan &amp; share Clean QR codes, block cookie banners, watch YouTube in PiP, and spot unreliable domains with CRED&#8209;1.</p>
@@ -180,7 +186,7 @@ footer a:hover{text-decoration:underline}
         </a>
       </div>
     </div>
-    <img src="assets/hero-devices.png" alt="Trackless Links 4.7.1 on macOS and iPhone showing the Overview dashboard, on-device phishing link safety check, and Safe QR Scanner" class="hero-devices" width="1160" height="714" loading="eager">
+    <img src="assets/hero-devices.png" alt="Trackless Links 4.8 on macOS and iPhone showing the Overview dashboard, on-device phishing link safety check, and Safe QR Scanner" class="hero-devices" width="1160" height="714" loading="eager">
   </div>
 </header>
 
@@ -239,23 +245,23 @@ footer a:hover{text-decoration:underline}
     </div>
     <div class="feature-card">
       <span class="feature-tag">Research</span>
-      <h3>CRED-1 Source Credibility</h3>
-      <p>Optional warnings for low-credibility domains powered by the open CRED-1 dataset, checked locally on device with optional weekly updates.</p>
+      <h3>CRED-1 &amp; Inline Domain Checker</h3>
+      <p>Optional warnings for low-credibility domains powered by the open CRED-1 dataset, plus an inline on-device domain lookup right inside the Credibility tab.</p>
     </div>
     <div class="feature-card">
-      <span class="feature-tag">9 Languages</span>
-      <h3>Native on iPhone, iPad &amp; Mac</h3>
-      <p>Clean SwiftUI Overview with tracker insights charts, localized in 9 languages, with optional private iCloud Sync and zero data collection.</p>
+      <span class="feature-tag">iPhone Duo, iPad &amp; Mac</span>
+      <h3>Adaptive Multi-Column Layouts</h3>
+      <p>Wide SwiftUI layouts with live Protection Insights embedded right on Overview, two-column Filters and Redirects, 9 languages, and optional private iCloud Sync.</p>
     </div>
   </div>
 </section>
 
 <section class="gallery" id="screenshots">
-  <h2>See Trackless Links 4.7.1 in action</h2>
-  <p class="subtitle">Native SwiftUI interface with on-device safety checks, Safe QR tools, and optional private iCloud sync.</p>
+  <h2>See Trackless Links 4.8 in action</h2>
+  <p class="subtitle">Adaptive SwiftUI layouts across iPhone, iPhone Duo, iPad, and Mac with live Protection Insights and Safe QR tools.</p>
   <div class="gallery-grid">
     <div class="shot-card">
-      <img src="assets/gallery/01-overview.png" alt="Trackless Links 4.7.1 Overview dashboard with quick tools and active protections" width="408" height="853" loading="lazy">
+      <img src="assets/gallery/01-overview.png" alt="Trackless Links 4.8 Overview dashboard with quick tools and active protections" width="408" height="853" loading="lazy">
       <h3>Redesigned Overview</h3>
       <p>Safe QR Scanner, Test Link, and active protections at a glance.</p>
     </div>
@@ -275,7 +281,7 @@ footer a:hover{text-decoration:underline}
       <p>Turn any cleaned URL into a static, tracker-free QR code.</p>
     </div>
     <div class="shot-card">
-      <img src="assets/gallery/05-insights.png" alt="Trackless Links 4.7.1 Insights showing tracker removal statistics and horizontal bar chart" width="408" height="853" loading="lazy">
+      <img src="assets/gallery/05-insights.png" alt="Trackless Links 4.8 Insights showing tracker removal statistics and horizontal bar chart" width="408" height="853" loading="lazy">
       <h3>Tracker Insights</h3>
       <p>Horizontal bar chart of your most frequently removed tracking parameters.</p>
     </div>
@@ -283,6 +289,18 @@ footer a:hover{text-decoration:underline}
       <img src="assets/gallery/06-tweaks.png" alt="Browser privacy tweaks including Cookie Banner Handling and YouTube PiP" width="408" height="853" loading="lazy">
       <h3>Browser Tweaks</h3>
       <p>Cookie banners, YouTube PiP, and site annoyance fixes.</p>
+    </div>
+  </div>
+  <div class="wide-grid">
+    <div class="wide-card">
+      <img src="assets/gallery/07-iphone-duo-overview.png" alt="Trackless Links 4.8 on iPhone Duo with multi-column Overview and embedded live Protection Insights" width="1100" height="774" loading="lazy">
+      <h3>iPhone Duo Wide Overview</h3>
+      <p>Quick actions, protection tiles, and live Protection Insights side by side on wide displays.</p>
+    </div>
+    <div class="wide-card">
+      <img src="assets/gallery/08-ipad-13-overview.png" alt="Trackless Links 4.8 on iPad 13-inch showing uniform dashboard tiles and live Protection Insights" width="900" height="1200" loading="lazy">
+      <h3>iPad 13&quot; &amp; Mac Canvas</h3>
+      <p>Uniform dashboard alignment, embedded Protection Insights, and inline CRED-1 lookup.</p>
     </div>
   </div>
 </section>

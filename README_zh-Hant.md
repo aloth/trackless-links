@@ -147,6 +147,14 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 - **100% 裝置端運作** - 不會將瀏覽資料傳送到任何地方
 - **預設關閉** - 隨時可在**可信度**分頁中啟用，也可自行決定是否開啟自動更新
 
+### 🖥️ 專為 iPhone Duo、iPad 與 Mac 打造的自適應版面
+
+為大螢幕與多工視窗設計，清楚俐落。
+
+- **多欄寬螢幕版面** - 在 iPhone Duo、iPad 與 Apple Silicon Mac 上提供整齊對齊的儀表板區塊、雙欄過濾器與重新導向以及更寬敞的編輯表單
+- **首頁內嵌即時保護洞察** - 寬螢幕模式下直接在概覽頁顯示總保護次數與最常移除的追蹤參數
+- **內嵌 CRED-1 網域檢查器** - 在可信度分頁中與保護活動概覽並列，即時查詢任何網域
+
 ### 📦 網頁封存搜尋
 
 立即找回已刪除或遭修改的內容。
@@ -237,6 +245,24 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 還原被網站停用的功能。封鎖 Cookie 橫幅且不鎖死捲動、停止自動播放、啟用 YouTube 子母畫面並移除瀏覽限制。
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="包含 Cookie 橫幅處理、封鎖自動播放與子母畫面的瀏覽器調整面板" width="400"/>
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📱 iPhone Duo 自適應概覽
+寬螢幕多欄概覽，將即時保護洞察與最常移除的追蹤參數並列顯示。
+
+<img src="docs/assets/gallery/07-iphone-duo-overview.png" alt="Trackless Links 4.8 在 iPhone Duo 上的多欄概覽與即時保護洞察" width="400"/>
+
+</td>
+<td width="50%">
+
+### 🖥️ iPad 13" 與 Mac 寬螢幕畫布
+專為大螢幕設計的整齊儀表板區塊、內嵌保護洞察與內嵌 CRED-1 網域查詢。
+
+<img src="docs/assets/gallery/08-ipad-13-overview.png" alt="Trackless Links 4.8 在 13 吋 iPad 上的概覽儀表板與內嵌保護洞察" width="400"/>
 
 </td>
 </tr>
