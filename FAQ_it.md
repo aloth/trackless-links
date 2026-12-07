@@ -252,7 +252,7 @@ Consulta la sezione dedicata [Blocco dei banner cookie e consenso](#blocco-dei-b
 | **Applica velocità predefinita** | Imposta tutti i contenuti multimediali alla tua velocità di riproduzione preferita (da 0.5x a 3.0x). |
 | **Mantieni la velocità durante la sessione** | Se il sito o il player cambia la velocità, Trackless Links la riporta al tuo valore predefinito. |
 | **Metti in pausa tutti i media al caricamento** | Mette in pausa ogni elemento audio e video al caricamento della pagina. |
-| **Abilita Picture-in-Picture** | Ripristina la funzione PiP sui siti che cercano di disabilitarla. Su YouTube, scorri verso la schermata Home o blocca il dispositivo per avviare il PiP automaticamente, oppure tieni premuto sul video per circa mezzo secondo. |
+| **Abilita Picture-in-Picture** | Ripristina il PiP sui siti che cercano di disabilitarlo. Aggiunge un pulsante PiP diretto con un tocco nel player di YouTube e un'azione universale **Picture in Picture** nel popover di Trackless in Safari su qualsiasi pagina con video. Su YouTube restano disponibili anche lo scorrimento verso Home, il blocco schermo e la pressione prolungata. |
 
 #### Privacy e pulizia
 
@@ -311,14 +311,14 @@ Alcuni siti web contrastano attivamente le modifiche. Se un miglioramento non fu
 
 Puoi usarli insieme per il massimo controllo.
 
-### Come uso Picture-in-Picture su YouTube?
+### Come uso Picture-in-Picture su YouTube e in Safari?
 
-Il player di YouTube nasconde il controllo standard Picture-in-Picture di Safari, quindi ripristinare il controllo lì non basta. Con **Miglioramenti** → **Controlli multimediali** → **Abilita Picture-in-Picture** attivo, Trackless Links aggiunge due modi per avviarlo su YouTube:
+Con **Miglioramenti** → **Controlli multimediali** → **Abilita Picture-in-Picture** attivo (facoltativo, disattivato per impostazione predefinita), Trackless Links avvia Picture-in-Picture con un tocco su YouTube e su qualsiasi pagina video in Safari:
 
-- **Quando esci**: mentre un video di YouTube è in riproduzione in Safari, scorri verso la schermata Home o blocca il dispositivo e il video continuerà in Picture-in-Picture.
-- **Pressione prolungata**: tocca e tieni premuto il video per circa mezzo secondo per avviare Picture-in-Picture senza lasciare Safari.
+- **Pulsante diretto nel player di YouTube**: tocca il nuovo pulsante PiP direttamente nei controlli del player di YouTube su iPhone, iPad o Mac.
+- **Pulsante universale nel popover di Safari**: su qualsiasi pagina web con un video, apri il popover di Trackless Links in Safari e tocca **Picture in Picture** (o **Esci da Picture in Picture**).
 
-I pulsanti Picture-in-Picture dentro il player di YouTube sono gestiti da YouTube e non sono influenzati da questo miglioramento.
+Su YouTube puoi anche scorrere verso la schermata Home o bloccare il dispositivo per avviare Picture-in-Picture automaticamente, oppure tenere premuto sul video per circa mezzo secondo.
 
 ---
 
@@ -466,7 +466,7 @@ Questa funzione era etichettata "Sperimentale" nelle versioni precedenti. Da all
 Ogni volta che ispezioni un link nel menu di condivisione, scansioni un codice QR o testi un URL dentro Trackless Links (su iPhone, iPad o Mac), l'app analizza automaticamente la destinazione direttamente sul tuo dispositivo per individuare segnali comuni di phishing:
 
 - **Imitazione di marchi** su domini non correlati
-- **Domini simili Punycode / IDN** (`xn--...`)
+- **Domini ingannevoli / Punycode** (`xn--...`), distinguendo con precisione gli indirizzi web internazionali legittimi
 - **URL con indirizzo IP diretto** al posto di normali nomi di dominio
 - **Trucchi con prefisso di accesso** (`https://trusted.com@evil.example`)
 - **Domini di primo livello sospetti** spesso usati in campagne di phishing
@@ -486,7 +486,7 @@ Trackless Links decodifica il codice QR sul dispositivo, mostra la destinazione 
 
 ### Come condivido un link come codice QR pulito?
 
-Quando condividi un link da qualsiasi app su iPhone o iPad, apri il menu di condivisione, tocca **Trackless Links** e scegli **Condividi come QR pulito**. Su Mac crea codici QR puliti direttamente da **Panoramica**. Trackless Links genera localmente sul dispositivo un codice QR statico privo di tracker che puoi mostrare o copiare come immagine con un solo tocco.
+Quando condividi un link da qualsiasi app su iPhone, iPad o Mac (Trackless Links Pro), apri il menu di condivisione, scegli **Trackless Links** e seleziona **Condividi come QR pulito**. Su Mac puoi anche creare codici QR puliti direttamente da **Panoramica**. Trackless Links genera localmente sul dispositivo un codice QR statico privo di tracker che puoi mostrare o copiare come immagine con un solo tocco.
 
 ---
 
@@ -506,15 +506,15 @@ Se condividi un testo con più link, come un messaggio o una nota, tocca **Pulis
 
 Ora puoi condividere un link pulito che non rivela dove l'hai trovato e non traccia chi ci clicca. Se **Rimuovi ID di condivisione** è attivo, vengono rimossi anche ID come `si` o `igsh`.
 
-L'estensione del menu di condivisione è disponibile su iPhone e iPad.
+L'estensione del menu di condivisione è disponibile su iPhone, iPad e Mac (con Trackless Links Pro, direttamente da Mail, Messaggi, Note e altre app per Mac). Su Mac, abilitala se necessario in **Impostazioni di Sistema → Elementi login ed estensioni → Condivisione**.
 
 ### Trackless Links può mostrare dove porta un link breve?
 
-Sì, nel menu di condivisione su iPhone e iPad. Condividi un link breve di t.co, bit.ly, TikTok (vm.tiktok.com) o Reddit con Trackless Links e tocca **Risolvi**. Trackless Links chiede una sola volta allo shortener dove porta il link, senza cookie, e mostra la destinazione con i tracker già rimossi. Il sito di destinazione non viene contattato finché non lo apri. **Pulisci e copia** e **Pulisci e apri in Safari** useranno poi quella destinazione.
+Sì, nel menu di condivisione su iPhone, iPad e Mac, e su richiesta nell'Ispettore link su Mac (Trackless Links Pro). Condividi un link breve di t.co, bit.ly, TikTok (vm.tiktok.com) o Reddit con Trackless Links e tocca **Risolvi**. Trackless Links chiede una sola volta allo shortener dove porta il link, senza cookie, e mostra la destinazione con i tracker già rimossi. Il sito di destinazione non viene contattato finché non lo apri. **Pulisci e copia** e **Pulisci e apri in Safari** useranno poi quella destinazione.
 
 Se non c'è connessione, il link breve resta così com'è e puoi toccare **Riprova**.
 
-Dopo la prima volta, Trackless Links chiede se risolvere automaticamente i link brevi. Puoi cambiare scelta in seguito in **Miglioramenti** → **Avanzate (potrebbe compromettere alcuni siti)** → **Risolvi automaticamente i link brevi**. Vale solo per il menu di condivisione e Comandi Rapidi.
+Dopo la prima volta, Trackless Links chiede se risolvere automaticamente i link brevi. Puoi cambiare scelta in seguito in **Miglioramenti** → **Privacy e pulizia** → **Link brevi**. Vale solo per il menu di condivisione e Comandi Rapidi.
 
 L'estensione Safari non risolve mai i link brevi. Risolvere in anticipo ogni link breve di una pagina segnalerebbe allo shortener anche i link che non apri mai.
 

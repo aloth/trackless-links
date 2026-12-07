@@ -2,23 +2,27 @@
 
 # <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – Safari-Erweiterung für Datenschutz, URL-Bereinigung & Tracker-Blockierung
 
+[![App Store](https://img.shields.io/badge/App_Store-Download-blue?logo=apple&logoColor=white)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
+
+Du besitzt Trackless Links bereits? Das [Upgrade-Bundle](https://apps.apple.com/app-bundle/id1850924833) berechnet nur die Preisdifferenz, nicht noch einmal den vollen Preis.
+[![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
+[![Platform](https://img.shields.io/badge/Platform-iOS_17+_|_macOS_14+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
+[![Powered by CRED-1](https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat)](https://github.com/aloth/cred-1)
+[![CRED-1 Paper](https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat)](https://doi.org/10.2139/ssrn.6448466)
+[![GitHub stars](https://img.shields.io/github/stars/aloth/trackless-links?style=social)](https://github.com/aloth/trackless-links/stargazers)
+[![Reviewed in Mac & i 4/2026](https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat)](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)
+
 <p align="center">
   <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
 
 **[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
-<p align="center">
-  <a href="https://github.com/aloth/cred-1"><img src="https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat" alt="Powered by CRED-1"></a>
-  <a href="https://doi.org/10.2139/ssrn.6448466"><img src="https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat" alt="CRED-1 Paper"></a>
-  <a href="https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131"><img src="https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat" alt="Reviewed in Mac & i 4/2026"></a>
-</p>
-
-**Die Safari-Erweiterung und das Link-Sicherheits-Tool, das Tracking-Codes entfernt, Phishing-Links direkt auf dem Gerät erkennt, sichere QR-Codes scannt und erstellt, nervige Seiten umleitet und Website-Funktionen wiederherstellt, die du vermisst hast.**
+**Sauberere Links. Ruhigeres Safari. Auf iPhone, iPad und Mac. Entfernt versteckte Tracking-Codes, prüft Webadressen direkt auf dem Gerät auf Phishing, scannt und teilt saubere QR-Codes und gibt dir ruhige Kontrolle über Websites in Safari.**
 
 > 📰 **Test in Mac & i 4/2026 (heise).** "Trackless Links ist praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen." Laut Test außerdem "deutlich günstiger und einfacher zu bedienen" als der Mitbewerber StopTheMadness Pro. [Zum Test](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131) (kostenpflichtig).
 
-Genug von hässlichen URLs voller `?utm_source=...` Tracking-Müll? Frustriert von Websites, die Textauswahl blockieren oder Videos automatisch abspielen? Trackless Links behebt all das automatisch – Links werden auf deinem Gerät bereinigt, ohne Datensammlung.
+Genug von überladenen Links voller versteckter Tracking-Anhänge oder von Websites, die Textauswahl blockieren und Videos ungefragt abspielen? Trackless Links erledigt all das still im Hintergrund - Links werden direkt auf deinem Gerät bereinigt, ganz ohne Datensammlung.
 
 Mit einem klaren, modernen Design fühlt sich Trackless Links leicht und leistungsstark an auf iPhone, iPad und Mac.
 
@@ -30,8 +34,6 @@ Mit einem klaren, modernen Design fühlt sich Trackless Links leicht und leistun
 **Ein Kauf. iPhone + iPad + Mac.** Voller Funktionsumfang mit nahtloser iCloud-Synchronisierung über alle Apple-Geräte.
 
 [![Im App Store laden](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
-
-Du besitzt Trackless Links bereits? Das [Upgrade-Bundle](https://apps.apple.com/app-bundle/id1850924833) berechnet nur die Preisdifferenz, nicht noch einmal den vollen Preis.
 
 ### Trackless Links - Ideal für iPhone & iPad
 Vollständiger Datenschutz und Browsing-Kontrolle für iOS. **Nur für iOS - für den Mac brauchst du Pro.**
@@ -48,7 +50,7 @@ Die meisten „Datenschutz"-Erweiterungen blockieren nur Werbung. Trackless Link
 
 Prüfe Links, bevor Safari sie überhaupt lädt.
 
-- **Lokale Phishing-Erkennung** – Erkennt Markenimitation, Punycode-/IDN-Nachahmungen, IP-Adress-URLs, Login-Präfix-Tricks (`@`), verdächtige Domain-Endungen und unverschlüsseltes HTTP
+- **Smartere lokale Link-Sicherheit** - Erkennt Markenimitation, täuschende Nachahmer-Domains (während echte internationale Webadressen zuverlässig zugelassen werden), direkte IP-Links, Login-Präfix-Tricks und unverschlüsseltes HTTP
 - **Standardmäßig unauffällig** – Warnungen erscheinen nur, wenn ein Risikosignal erkannt wird
 - **100 % auf dem Gerät** – Alle Prüfungen laufen lokal auf deinem iPhone, iPad oder Mac, ohne Links an einen Server zu senden
 
@@ -58,14 +60,14 @@ Stoppe QR-Phishing („Quishing“) und teile QR-Codes ganz ohne Tracker.
 
 - **Kamera- & Screenshot-QR-Scan** – Scanne QR-Codes über **Übersicht → Sicherer QR-Scanner**, teile Fotos oder Screenshots an Trackless Links auf iPhone/iPad oder ziehe QR-Screenshots direkt in Trackless Links Pro auf dem Mac
 - **Prüfen vor dem Öffnen** – Sieh das echte Ziel, löse Kurzlinks per Tipp auf, starte die Link-Sicherheitsprüfung und entferne Tracking-Parameter, bevor Safari die Seite lädt
-- **Als sauberen QR-Code teilen** – Verwandle jeden bereinigten Link im Share Sheet (oder über die Übersicht auf dem Mac) in einen statischen, trackerfreien QR-Code und kopiere das QR-Bild mit einem Tipp
+- **Als sauberen QR-Code teilen** - Verwandle jeden bereinigten Link im Teilen-Menü auf iPhone, iPad oder Mac (oder direkt über die Übersicht auf dem Mac) in einen statischen, trackerfreien QR-Code und kopiere das QR-Bild mit einem Tipp
 
 ### 🛡️ Automatische Tracker-Entfernung
 
 Schluss mit Links, die dein Surfverhalten verraten.
 
-- **Entfernt Tracking-Parameter** wie `utm_source`, `fbclid`, `gclid`, `mc_eid` aus jeder URL
-- **Entfernt Teilen-IDs** wie `si` und `igsh`, die YouTube, Spotify, Instagram, TikTok und X an geteilte Links hängen (optional, standardmäßig aus)
+- **Automatische Tracker-Entfernung** - Entfernt versteckte Marketing- und Klick-Tracking-Codes beim Surfen und Teilen aus jedem Link, ohne Seiten auszubremsen
+- **Optionale Teilen-ID-Entfernung** - Entfernt persönliche Teilen-Kennungen von YouTube, Spotify, Instagram, TikTok und X (optional, standardmäßig aus)
 - **Vorinstallierte Sperrliste** mit über 50 gängigen Tracking-Codes und integrierter Suche im Tab **Filter**
 - **Eigene Regeln hinzufügen** für vollständige Anpassung
 - **Echtzeit-Statistiken** mit horizontalem Balkendiagramm deiner am häufigsten entfernten Tracking-Parameter
@@ -79,13 +81,13 @@ Links bleiben **in Safari**, statt jedes Mal in die installierte App zu springen
 - **Standardmäßig aus** - nur für die Apps aktivieren, die dich nerven
 - Schluss mit dem ständigen App-Wechsel beim Teilen oder Browsen von Links
 
-### 📺 Bild-in-Bild auf YouTube
+### 📺 1-Tipp Bild-in-Bild
 
-Endlich auch in der Standardversion. Jedes YouTube-Video im PiP weiterschauen, ohne die Seite zu verlassen.
+Videos auf YouTube und im gesamten Web mit einem einzigen Tipp direkt in Safari im Bild-in-Bild ansehen.
 
-- **Auto-PiP**: Während ein Video läuft, zum Home-Bildschirm wischen oder das Gerät sperren - PiP startet automatisch
-- **Lange drücken**: Video etwa eine halbe Sekunde gedrückt halten, um PiP manuell zu starten
-- **Standardmäßig aus** - aktivieren unter **Einstellungen → Tweaks → Bild-in-Bild aktivieren**
+- **Direkte Taste im YouTube-Player**: Tippe direkt auf die neue PiP-Taste im YouTube-Player - oder wische hoch, sperre dein Gerät oder halte das Video gedrückt
+- **Universelle Taste im Safari-Popover**: Öffne auf jeder Videoseite das Trackless-Links-Popover in Safari und tippe auf **Bild-in-Bild**
+- **Standardmäßig aus** - aktivieren unter **Anpassungen → Mediensteuerung → Bild-in-Bild aktivieren**
 
 ### 🎙️ Siri Kurzbefehle & Aktionstaste
 
@@ -94,7 +96,7 @@ Links bereinigen ohne Tippen - vom Sperrbildschirm, per Aktionstaste oder einfac
 - **Fünf fertige Aktionen** - URL bereinigen, Glaubwürdigkeit prüfen, Beides, Stapelverarbeitung, Im Archiv öffnen
 - **Aktionstaste** - jede Aktion direkt auf die Aktionstaste legen
 - **Kurzbefehle-Integration** - mit anderen Apps in Automationen kombinieren
-- **Teilen-Menü** - Links direkt aus jeder App bereinigen
+- **Teilen-Menü auf iPhone, iPad & Mac** - Links direkt aus Mail, Nachrichten, Notizen und anderen Apps bereinigen, prüfen und auflösen
 
 ### 🍪 Cookie- & Consent-Banner blockieren
 
@@ -115,7 +117,7 @@ Banner verschwinden, bevor sie überhaupt gerendert werden. Schluss mit "Alle ak
 - **Instagram → Imginn** – Ansehen ohne Login
 - **Google Maps → Apple Maps** – Native Karten-Erfahrung
 - **20+ eingebaute Weiterleitungen** mit Fokus auf Datenschutz und Geschwindigkeit
-- **Eigene Regeln erstellen** mit Text oder Regex, plus Sofortsuche über alle Regeln unter **Weiterleitungen**
+- **Eigene Regeln erstellen** mit exakten Treffern oder erweiterten URL-Mustern, plus Sofortsuche über alle Regeln unter **Weiterleitungen**
 - **Drag-and-Drop-Priorität** – Deine Regeln, deine Reihenfolge auf iPhone, iPad und Mac
 
 ### ⚡ Browser-Tweaks, die wirklich funktionieren
@@ -125,7 +127,7 @@ Stelle die Web-Funktionen wieder her, die Seiten gerne kaputt machen.
 - **Textauswahl erzwingen** auf Seiten, die Kopieren blockieren
 - **Rechtsklick-Menüs aktivieren** überall
 - **Autoplay-Videos blockieren** auf allen Seiten
-- **Bild-in-Bild erzwingen** für jedes Video
+- **1-Tipp Bild-in-Bild** direkt im YouTube-Player und über das Safari-Popover auf jeder Videoseite
 - **„Seite wirklich verlassen?"-Popups entfernen**
 - **Dark Mode anwenden** auf jede Website mit intelligenter Farbumkehrung
 - **Wiedergabegeschwindigkeit fixieren** damit Videos nicht auf 1x zurückspringen
@@ -164,8 +166,8 @@ Finde gelöschte oder geänderte Inhalte sofort.
 
 ### 📤 Funktioniert überall, wo du surfst
 
-- **Share Sheet-Integration** – Mit **Bereinigen & kopieren** landet der Link ohne Tracker in der Zwischenablage, aus Reddit, X, E-Mail, überall (iPhone & iPad). Eine Zeile über den Tasten zeigt, welche Tracker entfernt werden, dass ein Link schon sauber ist oder dass ein Kurzlink wie t.co sein Ziel verbirgt. Mit **Auflösen** siehst du, wohin ein t.co-, bit.ly-, TikTok- oder Reddit-Kurzlink führt, ohne Tracker: Trackless Links fragt den Kurzlink-Dienst einmal, ohne Cookies (die Safari-Erweiterung tut das nie)
-- **Alle Links in geteiltem Text bereinigen** – Teile eine Nachricht oder Notiz mit mehreren Links und tippe auf **Bereinigen & Text kopieren**: Alle Links werden bereinigt, der Text bleibt genau so, wie er war (iPhone & iPad)
+- **Teilen-Menü & native Mac-Teilen-Erweiterung** - Mit **Bereinigen & kopieren** landet ein trackerfreier Link direkt aus Mail, Nachrichten, Notizen, Reddit, X oder jeder anderen App auf iPhone, iPad und Mac (Trackless Links Pro) in der Zwischenablage. Eine Zeile über den Tasten zeigt, welche Tracker entfernt werden, ob ein Link schon sauber ist oder ob ein Kurzlink sein Ziel verbirgt. Mit **Auflösen** - oder im Mac-Link-Inspektor - siehst du auf Wunsch, wohin ein Kurzlink führt, mit bereits entfernten Trackern: Trackless Links fragt den Kurzlink-Dienst einmal, ohne Cookies (die Safari-Erweiterung tut das nie)
+- **Alle Links in geteiltem Text bereinigen** - Teile eine Nachricht oder Notiz mit mehreren Links auf iPhone, iPad oder Mac und tippe auf **Bereinigen & Text kopieren**: Alle Links werden bereinigt, dein Text bleibt genau so, wie er war
 - **iCloud-Synchronisierung** – Einstellungen synchronisieren sofort zwischen iPhone, iPad und Mac
 - **Sofortige Safari-Integration** – Änderungen greifen unmittelbar
 
@@ -186,7 +188,7 @@ Schneller Zugriff auf Sicherer QR-Scanner, Link testen, aktive Filter, Weiterlei
 <td width="50%">
 
 ### 🔒 Lokale Phishing- & Link-Sicherheitsprüfung
-Prüft Links lokal auf Markenimitation, Punycode-Domains, verdächtige TLDs und unverschlüsseltes HTTP, bevor Safari sie öffnet.
+Prüft Links lokal auf Markenimitation, täuschende Nachahmer-Domains und Phishing-Tricks, bevor Safari sie öffnet, und unterscheidet dabei zuverlässig echte internationale Webadressen.
 
 <img src="screenshots/trackless-links-phishing-link-safety-check-de.png" alt="Trackless Links 4.7 Warnung Verdächtiger Link erkannt bei der lokalen Phishing- und Link-Sicherheitsprüfung" width="400"/>
 
@@ -214,7 +216,7 @@ Verwandle jeden bereinigten Link in einen statischen, trackerfreien QR-Code und 
 <td width="50%">
 
 ### 📤 Share Sheet: Kurzlinks auflösen
-Teile einen t.co-, bit.ly-, TikTok- oder Reddit-Kurzlink und tippe auf Auflösen: Du siehst, wohin er führt, mit bereits entfernten Trackern (iPhone & iPad).
+Teile einen Kurzlink aus Mail, Nachrichten, Notizen oder jeder anderen App auf iPhone, iPad oder Mac und tippe auf Auflösen, um das echte Ziel ohne Tracker zu sehen.
 
 <img src="screenshots/trackless-links-share-sheet-resolve-short-link-de.png" alt="Teilen-Menü löst einen t.co-Kurzlink zu seinem Ziel auf, Tracking-Parameter entfernt" width="400"/>
 
@@ -232,7 +234,7 @@ Teile eine Nachricht oder Notiz mit mehreren Links und tippe auf Bereinigen & Te
 <td width="50%">
 
 ### 🔀 Eigene Weiterleitungsregeln
-Leistungsstarke URL-Weiterleitungsverwaltung mit Suche und Drag-and-Drop-Sortierung. Unterstützt exakte Übereinstimmung und Regex-Muster.
+Übersichtliche URL-Weiterleitungsverwaltung mit Sofortsuche und Drag-and-Drop-Sortierung für exakte Treffer und eigene Muster.
 
 <img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="URL-Weiterleitungsregeln-Editor mit Suche und Drag-and-Drop-Sortierung" width="400"/>
 
@@ -240,7 +242,7 @@ Leistungsstarke URL-Weiterleitungsverwaltung mit Suche und Drag-and-Drop-Sortier
 <td width="50%">
 
 ### ⚡ Browser-Anpassungen
-Deaktivierte Website-Funktionen wiederherstellen. Cookie-Banner ohne Scroll-Sperre blockieren, Autoplay stoppen, YouTube Bild-in-Bild aktivieren und Surf-Beschränkungen entfernen.
+Deaktivierte Website-Funktionen wiederherstellen. Cookie-Banner ohne Scroll-Sperre ausblenden, Autoplay stoppen, 1-Tipp Bild-in-Bild starten und Einschränkungen aufheben.
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Anpassungen-Panel mit Cookie-Banner-Behandlung, Autoplay-Blockierung und Bild-in-Bild" width="400"/>
 

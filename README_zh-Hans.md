@@ -2,23 +2,27 @@
 
 # <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – 隐私保护、URL清理与追踪器拦截的Safari扩展
 
+[![App Store](https://img.shields.io/badge/App_Store-Download-blue?logo=apple&logoColor=white)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
+
+已经购买了 Trackless Links？[升级捆绑包](https://apps.apple.com/app-bundle/id1850924833)只收取差价，而不是再次收取全价。
+[![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
+[![Platform](https://img.shields.io/badge/Platform-iOS_17+_|_macOS_14+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
+[![Powered by CRED-1](https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat)](https://github.com/aloth/cred-1)
+[![CRED-1 Paper](https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat)](https://doi.org/10.2139/ssrn.6448466)
+[![GitHub stars](https://img.shields.io/github/stars/aloth/trackless-links?style=social)](https://github.com/aloth/trackless-links/stargazers)
+[![Reviewed in Mac & i 4/2026](https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat)](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)
+
 <p align="center">
   <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
 
 **[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
-<p align="center">
-  <a href="https://github.com/aloth/cred-1"><img src="https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat" alt="Powered by CRED-1"></a>
-  <a href="https://doi.org/10.2139/ssrn.6448466"><img src="https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat" alt="CRED-1 Paper"></a>
-  <a href="https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131"><img src="https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat" alt="Reviewed in Mac & i 4/2026"></a>
-</p>
-
-**这款 Safari 扩展与链接安全工具可删除追踪代码、在设备本地标记钓鱼链接、扫描和生成无追踪二维码、重定向烦人网站，并恢复你一直缺失的网站功能。**
+**更干净的链接，更安静的 Safari，覆盖 iPhone、iPad 与 Mac。移除隐藏的追踪代码，在设备本地检查网址钓鱼风险，安全扫描与生成无追踪二维码，让你安静掌控 Safari 中的网页行为。**
 
 > 📰 **《Mac & i》2026年第4期（heise）评测。** "Trackless Links 非常实用，可以抹去数字足迹并绕开网站恼人的限制"，与竞品 StopTheMadness Pro 相比"明显更便宜、更易用"。（译自德语。原文："praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen"。）[阅读评测](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)（付费，德语）
 
-受够了分享满是`?utm_source=...`追踪垃圾的网址？被那些阻止文字选择或强制自动播放视频的网站搞得很烦？Trackless Links自动解决这一切--链接在你的设备上清理，零数据收集。
+厌倦了分享夹带隐藏追踪标记的冗长链接，或是忍受禁止文字选择和自动播放视频的网站？Trackless Links 在后台安静地为你解决这一切 - 链接直接在你的设备本地清理，零数据收集。
 
 采用简洁现代的设计，Trackless Links在iPhone、iPad和Mac上都轻盈而强大。
 
@@ -30,8 +34,6 @@
 **一次购买，iPhone + iPad + Mac全覆盖。** 在所有Apple设备上享受完整功能，无缝iCloud同步。
 
 [![在App Store下载](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
-
-已经购买了 Trackless Links？[升级捆绑包](https://apps.apple.com/app-bundle/id1850924833)只收取差价，而不是再次收取全价。
 
 ### Trackless Links - iPhone & iPad首选
 iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro。**
@@ -48,7 +50,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 
 在 Safari 加载链接之前先完成检查。
 
-- **本地钓鱼检测** – 标记品牌仿冒、Punycode/IDN 仿冒域名、IP 地址 URL、登录前缀欺骗（`@`）、可疑顶级域名以及未加密的 HTTP
+- **更智能的本地链接安全检查** - 识别品牌仿冒、具有欺骗性的仿冒域名（同时准确区分正常的国际化网址）、直接 IP 链接、登录前缀欺骗以及未加密的 HTTP
 - **默认静默** – 仅在检测到风险信号时才显示警告
 - **100% 设备本地处理** – 检查完全在你的 iPhone、iPad 或 Mac 上运行，不会向任何服务器发送链接
 
@@ -58,14 +60,14 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 
 - **相机与截图二维码扫描** – 从**概览 → 安全扫码**直接扫描二维码，在 iPhone/iPad 上将任意照片或截图分享给 Trackless Links，或在 Mac 上直接将二维码截图拖放到 Trackless Links Pro 中
 - **打开前先检查** – 查看真实目标地址、轻点展开短链接、运行链接安全检查，并在 Safari 加载页面前清除追踪参数
-- **生成无追踪二维码** – 在共享表单（或 Mac 的主界面）中将任意清理后的链接转为静态无追踪二维码，一键复制二维码图片
+- **生成无追踪二维码** - 在 iPhone、iPad 或 Mac 的共享菜单（或 Mac 的概览界面）中将任意清理后的链接转为静态无追踪二维码，一键复制二维码图片
 
 ### 🛡️ 自动追踪器删除
 
 不再分享暴露你浏览习惯的链接。
 
-- **剥离追踪参数**--从每个URL中删除`utm_source`、`fbclid`、`gclid`、`mc_eid`
-- **移除分享 ID**：移除 YouTube、Spotify、Instagram、TikTok 和 X 添加到分享链接中的 `si`、`igsh` 等 ID（可选，默认关闭）
+- **自动移除追踪器** - 在浏览和分享时自动移除链接中隐藏的营销与点击追踪代码，不拖慢页面加载速度
+- **可选移除分享 ID** - 移除 YouTube、Spotify、Instagram、TikTok 和 X 添加到分享链接中的个人分享标识（可选，默认关闭）
 - **预装50多种常见追踪代码**，并在**过滤器**中内置搜索功能
 - **添加自定义规则**实现完全自定义
 - **实时数据洞察**，通过水平柱状图展示最常被移除的追踪参数
@@ -79,13 +81,13 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 - **默认关闭** - 只为你介意的那几个 App 启用
 - 告别分享或浏览链接时不断切换应用的麻烦
 
-### 📺 YouTube 画中画
+### 📺 一键画中画
 
-免费版终于支持。不需离开页面即可在画中画中观看 YouTube 视频。
+在 Safari 中轻点一下，即可在画中画中观看 YouTube 和任意网页视频。
 
-- **自动画中画**：YouTube 视频播放中上滑返回主屏或锁屏 - 画中画自动启动
-- **长按**：长按视频约半秒手动启动画中画
-- **默认关闭** - 在【设置 → 调整 → 启用画中画】中启用
+- **YouTube 播放器直接按钮**：直接点击 YouTube 播放器控制栏中新增的画中画按钮，或通过上滑、锁屏、长按视频启动
+- **通用 Safari 弹出窗口按钮**：在任意包含视频的网页上，打开 Safari 中的 Trackless Links 弹出窗口并点击**画中画**
+- **默认关闭** - 在**调整 → 媒体控制 → 启用画中画**中启用
 
 ### 🎙️ Siri 快捷指令和操作按钮
 
@@ -94,7 +96,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 - **五个即用操作** - 清理 URL、检查可信度、两者兼具、批量处理、在存档中打开
 - **操作按钮支持** - 将任意操作分配到 iPhone 的操作按钮
 - **快捷指令集成** - 与其他 App 组合创建自动化工作流
-- **共享菜单** - 从任何 App 直接清理链接
+- **iPhone、iPad 与 Mac 共享菜单** - 直接在邮件、信息、备忘录等应用中清理、检查和解析链接
 
 ### 🍪 Cookie 和同意横幅拦截
 
@@ -115,7 +117,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 - **Instagram → Imginn** – 无需登录即可查看
 - **Google Maps → Apple Maps** – 原生地图体验
 - **20多个内置重定向**专注于隐私和速度
-- **创建自定义规则**--支持纯文本或正则表达式，并可即时搜索全部规则
+- **创建自定义规则** - 支持精确匹配与高级网址模式，并可即时搜索全部规则
 - **拖放设置优先级** – 在 iPhone、iPad 和 Mac 上按你的规则与顺序排列
 
 ### ⚡ 真正有效的浏览器调整
@@ -125,7 +127,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 - **强制文字选择** – 在阻止复制的网站上
 - **启用右键菜单** – 任何地方
 - **阻止自动播放视频** – 所有网站
-- **强制画中画** – 任何视频
+- **一键画中画** - 在 YouTube 播放器内以及任意视频页面的 Safari 弹出窗口中直接启动
 - **移除"确定要离开此页面吗？"弹窗**
 - **应用深色模式** – 智能颜色反转适用于任何网站
 - **锁定播放速度** – 视频不会重置为1x
@@ -164,8 +166,8 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 
 ### 📤 随处可用
 
-- **共享表单集成** – 点击**清理并复制**，即可从 Reddit、X、邮件等任何地方将无追踪的链接复制到剪贴板（iPhone 和 iPad）。按钮上方的一行会显示将移除哪些跟踪参数、链接已经是干净的，或者像 t.co 这样的短链接隐藏了真实目标。点击**展开**即可查看 t.co、bit.ly、TikTok 或 Reddit 短链接指向哪里，并已移除跟踪器：Trackless Links 会在不使用 Cookie 的情况下向短链接服务查询一次（Safari 扩展绝不会这样做）
-- **清理分享文本中的所有链接** – 分享包含多个链接的消息或备忘录，点击**清理并复制文本**：所有链接都会被清理，文本保持原样（iPhone 和 iPad）
+- **共享菜单与原生 Mac 共享扩展** - 在 iPhone、iPad 和 Mac（Trackless Links Pro）的邮件、信息、备忘录、Reddit、X 等任意应用中点击**清理并复制**，即可获得无追踪链接。按钮上方的一行会显示将移除哪些追踪参数、链接是否已干净，或短链接是否隐藏了真实目标。点击**展开**或使用 Mac 链接检查器，即可按需查看短链接的真实去向并移除追踪器：Trackless Links 会在不使用 Cookie 的情况下向短链接服务查询一次（Safari 扩展绝不会这样做）
+- **清理分享文本中的所有链接** - 在 iPhone、iPad 或 Mac 上分享包含多个链接的消息或备忘录，点击**清理并复制文本**：所有链接都会被清理，你的文本保持原样
 - **iCloud同步** – 设置在iPhone、iPad、Mac之间即时同步
 - **即时Safari集成** – 更改立即生效
 
@@ -186,7 +188,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 <td width="50%">
 
 ### 🔒 设备本地钓鱼与链接安全检查
-在 Safari 打开前于本地检查品牌仿冒、Punycode 域名、可疑 TLD 和未加密 HTTP。
+在 Safari 打开前于本地检查品牌仿冒、仿冒域名与钓鱼手法，同时准确区分正常的国际化网址。
 
 <img src="screenshots/trackless-links-phishing-link-safety-check.png" alt="Trackless Links 4.7 设备本地钓鱼与链接安全检查对可疑 URL 发出警告" width="400"/>
 
@@ -214,7 +216,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 <td width="50%">
 
 ### 📤 共享表单：展开短链接
-分享 t.co、bit.ly、TikTok 或 Reddit 短链接并点击展开，即可查看它指向哪里，跟踪器已被移除（iPhone 和 iPad）。
+在 iPhone、iPad 或 Mac 的邮件、信息、备忘录等任意应用中分享短链接并点击展开，即可查看已移除追踪器的真实目标。
 
 <img src="screenshots/trackless-links-share-sheet-resolve-short-link.png" alt="共享表单将 t.co 短链接展开为已移除跟踪参数的目标地址" width="400"/>
 
@@ -232,7 +234,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 <td width="50%">
 
 ### 🔀 自定义重定向规则
-强大的 URL 重定向管理，支持搜索和拖放排序。支持精确匹配和正则表达式模式。
+简洁高效的 URL 重定向管理，支持即时搜索和拖放排序，兼容精确匹配与自定义网址模式。
 
 <img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="带搜索和拖放排序功能的 URL 重定向规则编辑器" width="400"/>
 
@@ -240,7 +242,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 <td width="50%">
 
 ### ⚡ 浏览器增强调整
-恢复被禁用的网站功能。拦截 Cookie 横幅且不锁死页面滚动、阻止自动播放、启用 YouTube 画中画并移除浏览限制。
+恢复被网站禁用的功能。在不锁定页面滚动的前提下拦截 Cookie 横幅、阻止自动播放、一键启动画中画，并解除浏览限制。
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="带 Cookie 横幅处理、自动播放拦截和画中画功能的浏览器调整面板" width="400"/>
 

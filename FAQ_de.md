@@ -252,7 +252,7 @@ Ausführliche Informationen zu den Modi, der Funktionsweise und Fehlerbehebung f
 | **Standardgeschwindigkeit anwenden** | Setzt alle Medien auf deine bevorzugte Wiedergabegeschwindigkeit (0,5x bis 3,0x). |
 | **Geschwindigkeit während der Sitzung beibehalten** | Ändert die Seite oder der Player die Geschwindigkeit, setzt Trackless Links sie auf deinen Standard zurück. |
 | **Alle Medien beim Seitenladen pausieren** | Pausiert jedes Audio- und Videoelement, wenn eine Seite lädt. |
-| **Bild-in-Bild aktivieren** | Stellt PiP-Funktionalität auf Seiten wieder her, die versuchen, sie zu deaktivieren. Auf YouTube: zum Home-Bildschirm wischen oder das Gerät sperren startet PiP automatisch, oder das Video etwa eine halbe Sekunde lang drücken. |
+| **Bild-in-Bild aktivieren** | Stellt Bild-in-Bild auf Websites wieder her, die es blockieren. Fügt eine direkte 1-Tipp-PiP-Taste im YouTube-Player sowie eine universelle **Bild-in-Bild**-Aktion im Trackless-Safari-Popover auf jeder Videoseite hinzu. Auf YouTube funktionieren weiterhin Hochwischen, Sperren und langes Drücken. |
 
 #### Datenschutz & Bereinigung
 
@@ -311,14 +311,14 @@ Einige Websites wehren sich aktiv gegen Modifikationen. Wenn ein Tweak nicht fun
 
 Du kannst beide zusammen verwenden für maximale Kontrolle.
 
-### Wie nutze ich Bild-in-Bild auf YouTube?
+### Wie nutze ich Bild-in-Bild auf YouTube und in Safari?
 
-Der Player von YouTube blendet Safaris Standard-Steuerelement für Bild-in-Bild aus, deshalb reicht es dort nicht, das Steuerelement wiederherzustellen. Ist **Anpassungen** → **Mediensteuerung** → **Bild-in-Bild aktivieren** an, bietet Trackless Links auf YouTube zwei Wege:
+Ist **Anpassungen** → **Mediensteuerung** → **Bild-in-Bild aktivieren** eingeschaltet (standardmäßig aus), bietet Trackless Links Bild-in-Bild mit einem Tipp auf YouTube und auf jeder Videoseite in Safari:
 
-- **Beim Verlassen**: Während ein YouTube-Video in Safari läuft, wische zum Home-Bildschirm oder sperre das Gerät. Das Video läuft dann in Bild-in-Bild weiter.
-- **Langes Drücken**: Halte das Video etwa eine halbe Sekunde gedrückt, um Bild-in-Bild zu starten, ohne Safari zu verlassen.
+- **Direkte Taste im YouTube-Player**: Tippe auf iPhone, iPad oder Mac direkt auf die neue Bild-in-Bild-Taste in den Steuerelementen des YouTube-Players.
+- **Universelle Taste im Safari-Popover**: Öffne auf jeder Webseite mit einem Video das Trackless-Links-Popover in Safari und tippe auf **Bild-in-Bild** (oder **Bild-in-Bild beenden**).
 
-Die Bild-in-Bild-Schaltflächen im Player von YouTube selbst steuert YouTube, diese Anpassung ändert daran nichts.
+Auf YouTube kannst du außerdem zum Home-Bildschirm wischen oder das Gerät sperren, damit Bild-in-Bild automatisch startet, oder das Video etwa eine halbe Sekunde lang gedrückt halten.
 
 ---
 
@@ -466,7 +466,7 @@ Diese Funktion war in früheren Versionen als „Experimentell“ gekennzeichnet
 Immer wenn du einen Link im Share Sheet prüfst, einen QR-Code scannst oder eine URL in Trackless Links testest (auf iPhone, iPad oder Mac), analysiert die App das Ziel automatisch direkt auf deinem Gerät auf typische Phishing-Signale:
 
 - **Markenimitation** auf fremden Domains
-- **Punycode-/IDN-Nachahmungen** (`xn--...`)
+- **Täuschende Nachahmer-/Punycode-Domains** (`xn--...`), während echte internationale Webadressen zuverlässig zugelassen werden
 - **Direkte IP-Adress-URLs** statt normaler Domainnamen
 - **Login-Präfix-Tricks** (`https://trusted.com@evil.example`)
 - **Verdächtige Top-Level-Domains**, die häufig in Phishing-Kampagnen missbraucht werden
@@ -486,7 +486,7 @@ Trackless Links dekodiert den QR-Code auf dem Gerät, zeigt das echte Ziel an, f
 
 ### Wie teile ich einen Link als sauberen QR-Code?
 
-Wenn du einen Link aus einer beliebigen App auf iPhone oder iPad teilst, öffne das Share Sheet, tippe auf **Trackless Links** und wähle **Als sauberen QR-Code teilen**. Auf dem Mac erstellst du saubere QR-Codes direkt über **Übersicht**. Trackless Links erzeugt lokal auf deinem Gerät einen statischen, trackerfreien QR-Code, den du anzeigen oder mit einem Tipp als Bild kopieren kannst.
+Wenn du einen Link aus einer beliebigen App auf iPhone, iPad oder Mac (Trackless Links Pro) teilst, öffne das Teilen-Menü, wähle **Trackless Links** und tippe auf **Als sauberen QR-Code teilen**. Auf dem Mac kannst du saubere QR-Codes auch direkt über **Übersicht** erstellen. Trackless Links erzeugt lokal auf deinem Gerät einen statischen, trackerfreien QR-Code, den du anzeigen oder mit einem Tipp als Bild kopieren kannst.
 
 ---
 
@@ -506,15 +506,15 @@ Teilst du Text mit mehreren Links, etwa eine Nachricht oder Notiz, tippe auf **B
 
 Jetzt kannst du einen sauberen Link teilen, der nicht verrät, wo du ihn gefunden hast, und nicht jeden trackt, der ihn anklickt. Ist **Teilen-IDs entfernen** eingeschaltet, verschwinden auch IDs wie `si` oder `igsh`.
 
-Die Share Sheet-Erweiterung gibt es auf iPhone und iPad.
+Die Teilen-Erweiterung gibt es auf iPhone, iPad und Mac (mit Trackless Links Pro direkt aus Mail, Nachrichten, Notizen und anderen Mac-Apps). Auf dem Mac aktivierst du sie bei Bedarf einmal unter **Systemeinstellungen → Anmeldeobjekte & Erweiterungen → Teilen**.
 
 ### Kann Trackless Links zeigen, wohin ein Kurzlink führt?
 
-Ja, im Share Sheet auf iPhone und iPad. Teile einen t.co-, bit.ly-, TikTok- (vm.tiktok.com) oder Reddit-Link mit Trackless Links und tippe auf **Auflösen**. Trackless Links fragt den Kurzlink-Dienst einmal, wohin der Link führt, ohne Cookies, und zeigt das Ziel ohne Tracker. Die Zielseite wird erst kontaktiert, wenn du sie öffnest. **Bereinigen & kopieren** und **Bereinigen & in Safari öffnen** verwenden danach das Ziel.
+Ja, im Teilen-Menü auf iPhone, iPad und Mac sowie auf Wunsch direkt im Link-Inspektor auf dem Mac (Trackless Links Pro). Teile einen t.co-, bit.ly-, TikTok- (vm.tiktok.com) oder Reddit-Link mit Trackless Links und tippe auf **Auflösen**. Trackless Links fragt den Kurzlink-Dienst einmal, wohin der Link führt, ohne Cookies, und zeigt das Ziel ohne Tracker. Die Zielseite wird erst kontaktiert, wenn du sie öffnest. **Bereinigen & kopieren** und **Bereinigen & in Safari öffnen** verwenden danach das Ziel.
 
 Ohne Verbindung bleibt der Kurzlink, wie er ist, und du kannst auf **Erneut versuchen** tippen.
 
-Nach dem ersten Mal fragt Trackless Links, ob Kurzlinks künftig automatisch aufgelöst werden sollen. Das kannst du später unter **Anpassungen** → **Erweitert (kann manche Websites beeinträchtigen)** → **Kurzlinks automatisch auflösen** ändern. Es gilt nur im Share Sheet und in Kurzbefehlen.
+Nach dem ersten Mal fragt Trackless Links, ob Kurzlinks künftig automatisch aufgelöst werden sollen. Das kannst du später unter **Anpassungen** → **Datenschutz & Bereinigung** → **Kurzlinks** ändern. Es gilt nur im Teilen-Menü und in Kurzbefehlen.
 
 Die Safari-Erweiterung löst Kurzlinks nie auf. Würde sie alle Kurzlinks auf einer Seite im Voraus abfragen, erführe der Kurzlink-Dienst von Links, die du nie öffnest.
 

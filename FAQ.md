@@ -252,7 +252,7 @@ See the dedicated [Cookie & Consent Banner Blocking](#cookie--consent-banner-blo
 | **Apply default speed** | Sets all media to your preferred playback speed (0.5x to 3.0x). |
 | **Keep speed during session** | If the site or player changes the speed, Trackless Links sets it back to your default. |
 | **Pause all media on page load** | Pauses every audio and video element when a page loads. |
-| **Enable Picture-in-Picture** | Restores PiP functionality on sites that try to disable it. On YouTube, swipe up to the home screen or lock your device to start PiP automatically, or long-press the video for about half a second. |
+| **Enable Picture-in-Picture** | Restores PiP functionality on sites that try to disable it. Adds a direct 1-tap PiP button inside YouTube's player and a universal **Picture in Picture** action inside the Trackless Safari popover on any video page. On YouTube, you can also swipe up, lock your device, or long-press the video. |
 
 #### Privacy & Clean-up
 
@@ -311,14 +311,14 @@ Some websites actively fight against modifications. If a tweak does not work:
 
 You can use them together for maximum control.
 
-### How do I use Picture-in-Picture on YouTube?
+### How do I use Picture-in-Picture on YouTube and in Safari?
 
-YouTube's player hides Safari's standard Picture-in-Picture control, so restoring the control is not enough there. With **Tweaks** → **Media Controls** → **Enable Picture-in-Picture** turned on, Trackless Links adds two ways to start it on YouTube:
+With **Tweaks** → **Media Controls** → **Enable Picture-in-Picture** turned on (opt-in, off by default), Trackless Links makes Picture-in-Picture available with one tap across YouTube and other video pages in Safari:
 
-- **When you leave**: while a YouTube video is playing in Safari, swipe up to the Home Screen or lock the device, and the video continues in Picture-in-Picture.
-- **Long press**: touch and hold the video for about half a second to start Picture-in-Picture without leaving Safari.
+- **Direct YouTube player button**: tap the new Picture-in-Picture button right inside YouTube's player controls on iPhone, iPad, or Mac.
+- **Universal Safari popover button**: on any web page with a video, open the Trackless Links popover in Safari and tap **Picture in Picture** (or **Exit Picture in Picture**).
 
-The Picture-in-Picture buttons inside YouTube's own player are controlled by YouTube and are not affected by this tweak.
+On YouTube, you can also swipe up to the Home Screen or lock your device for automatic Picture-in-Picture, or touch and hold the video for about half a second.
 
 ---
 
@@ -414,11 +414,11 @@ On iPhone 15 Pro or later:
 
 ### Can I build custom workflows with Shortcuts?
 
-Yes. All five actions are available in Apple's Shortcuts app. You can combine them with other apps to create automations — for example, clean a URL and then send it via Messages, or batch-clean your clipboard every morning.
+Yes. All five actions are available in Apple's Shortcuts app. You can combine them with other apps to create automations - for example, clean a URL and then send it via Messages, or batch-clean your clipboard every morning.
 
 ### Do Shortcuts work without opening the app?
 
-Yes. Once configured, Shortcuts run in the background. You can trigger them from the Lock Screen, via Siri, from the Action Button, or through automation triggers — without ever opening Trackless Links.
+Yes. Once configured, Shortcuts run in the background. You can trigger them from the Lock Screen, via Siri, from the Action Button, or through automation triggers - without ever opening Trackless Links.
 
 ---
 
@@ -428,8 +428,8 @@ Yes. Once configured, Shortcuts run in the background. You can trigger them from
 
 Trackless Links uses a dual-layer approach:
 
-1. **Native Content Blocker** — Safari hides banners at the rendering layer before the page finishes loading. No JavaScript overhead.
-2. **JavaScript fallback** — For banners the Content Blocker misses, a lightweight script detects and removes them after page load.
+1. **Native Content Blocker** - Safari hides banners at the rendering layer before the page finishes loading. No JavaScript overhead.
+2. **JavaScript fallback** - For banners the Content Blocker misses, a lightweight script detects and removes them after page load.
 
 This combination covers hundreds of cookie and consent banners across the web.
 
@@ -443,7 +443,7 @@ This combination covers hundreds of cookie and consent banners across the web.
 
 ### Does this slow down page loading?
 
-No. The native Content Blocker works at Safari's rendering layer — it is faster than JavaScript-based solutions because banners are hidden before they appear. There is no performance penalty.
+No. The native Content Blocker works at Safari's rendering layer - it is faster than JavaScript-based solutions because banners are hidden before they appear. There is no performance penalty.
 
 ### A cookie banner is not being blocked. What can I do?
 
@@ -451,7 +451,7 @@ Some banners use unusual implementations. You can:
 
 - Make sure Cookie Banner Handling is **enabled** (check the Tweaks tab)
 - Try switching to **Auto-reject** mode if you are using "Hide only"
-- Report the site on GitHub — we regularly update the blocking rules
+- Report the site on GitHub - we regularly update the blocking rules
 
 ### Is this the same as "Experimental" cookie blocking from older versions?
 
@@ -466,7 +466,7 @@ This feature was labeled "Experimental" in earlier releases. It has since been s
 Whenever you inspect a link in the Share Sheet, scan a QR code, or test a URL inside Trackless Links (on iPhone, iPad, or Mac), the app automatically analyzes the destination directly on your device for common phishing signals:
 
 - **Brand impersonation** on unrelated domains
-- **Punycode / IDN lookalike domains** (`xn--...`)
+- **Deceptive lookalike / Punycode domains** (`xn--...`), while accurately allowing legitimate international web addresses
 - **Direct IP-address URLs** instead of normal domain names
 - **Login-prefix tricks** (`https://trusted.com@evil.example`)
 - **Suspicious top-level domains** frequently abused in phishing campaigns
@@ -486,7 +486,7 @@ Trackless Links decodes the QR code on-device, shows the real destination, runs 
 
 ### How do I share a link as a Clean QR code?
 
-When sharing a link from any app on iPhone or iPad, open the Share Sheet, tap **Trackless Links**, and choose **Share as Clean QR**. On Mac, create Clean QR codes directly from **Overview**. Trackless Links generates a static, tracker-free QR code locally on your device that you can display or copy as an image in one tap.
+When sharing a link from any app on iPhone, iPad, or Mac (Trackless Links Pro), open the Share menu, choose **Trackless Links**, and select **Share as Clean QR**. On Mac, you can also create Clean QR codes directly from **Overview**. Trackless Links generates a static, tracker-free QR code locally on your device that you can display or copy as an image in one tap.
 
 ---
 
@@ -506,15 +506,15 @@ If you share text with several links, such as a message or a note, tap **Clean &
 
 Now you can share a clean link that does not reveal where you found it or track everyone who clicks it. If **Remove share IDs** is on, IDs like `si` or `igsh` are removed as well.
 
-The Share Sheet extension is available on iPhone and iPad.
+The Share Sheet extension is available on iPhone, iPad, and Mac (with Trackless Links Pro, directly from Mail, Messages, Notes, and other Mac apps). On Mac, enable it once under **System Settings → Login Items & Extensions → Sharing** if needed.
 
 ### Can Trackless Links show where a short link leads?
 
-Yes, in the Share Sheet on iPhone and iPad. Share a t.co, bit.ly, TikTok (vm.tiktok.com) or Reddit share link to Trackless Links and tap **Resolve**. Trackless Links asks the shortener once where the link leads, without cookies, and shows the destination with its trackers removed. The destination site is not contacted until you open it. **Clean & Copy** and **Clean & Open in Safari** then use the destination.
+Yes, in the Share Sheet on iPhone, iPad, and Mac, and on demand in the Mac Link Inspector (Trackless Links Pro). Share a t.co, bit.ly, TikTok (vm.tiktok.com) or Reddit share link to Trackless Links and tap **Resolve**. Trackless Links asks the shortener once where the link leads, without cookies, and shows the destination with its trackers removed. The destination site is not contacted until you open it. **Clean & Copy** and **Clean & Open in Safari** then use the destination.
 
 If there is no connection, the short link stays as it is and you can tap **Try Again**.
 
-After the first time, Trackless Links asks whether to resolve short links automatically. You can change this later under **Tweaks** → **Advanced (may break some sites)** → **Resolve short links automatically**. It applies to the Share Sheet and Shortcuts only.
+After the first time, Trackless Links asks whether to resolve short links automatically. You can change this later under **Tweaks** → **Privacy & Clean-up** → **Short links**. It applies to the Share Sheet and Shortcuts only.
 
 The Safari extension never resolves short links. Looking up every short link on a page in advance would tell the shortener about links you never open.
 

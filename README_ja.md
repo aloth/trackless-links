@@ -2,23 +2,27 @@
 
 # <img src="docs/assets/app-icon.png" alt="" width="34" align="absmiddle"> Trackless Links – プライバシー保護・URL浄化・トラッカーブロックのSafari拡張機能
 
+[![App Store](https://img.shields.io/badge/App_Store-Download-blue?logo=apple&logoColor=white)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
+
+すでにTrackless Linksをお持ちですか？[アップグレードバンドル](https://apps.apple.com/app-bundle/id1850924833)なら差額のみで、全額を再度支払う必要はありません。
+[![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
+[![Platform](https://img.shields.io/badge/Platform-iOS_17+_|_macOS_14+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
+[![Powered by CRED-1](https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat)](https://github.com/aloth/cred-1)
+[![CRED-1 Paper](https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat)](https://doi.org/10.2139/ssrn.6448466)
+[![GitHub stars](https://img.shields.io/github/stars/aloth/trackless-links?style=social)](https://github.com/aloth/trackless-links/stargazers)
+[![Reviewed in Mac & i 4/2026](https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat)](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)
+
 <p align="center">
   <img src="docs/assets/hero-devices.png" alt="Trackless Links - break the tracking chain and browse with clean, private URLs" width="760">
 </p>
 
 **[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
-<p align="center">
-  <a href="https://github.com/aloth/cred-1"><img src="https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat" alt="Powered by CRED-1"></a>
-  <a href="https://doi.org/10.2139/ssrn.6448466"><img src="https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat" alt="CRED-1 Paper"></a>
-  <a href="https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131"><img src="https://img.shields.io/badge/Reviewed%20in-Mac%20%26%20i%204%2F2026-c00?style=flat" alt="Reviewed in Mac & i 4/2026"></a>
-</p>
-
-**トラッキングコードを削除し、フィッシングリンクをデバイス上で検出し、クリーンなQRコードをスキャン・作成し、煩わしいサイトをリダイレクトし、失われたウェブサイト機能を復元するSafari拡張機能およびリンク安全性ユーティリティ。**
+**よりクリーンなリンク。より落ち着いたSafari。iPhone、iPad、Macのすべてで。隠れたトラッキングコードを除去し、デバイス上でフィッシングを検査し、クリーンなQRコードをスキャン・共有して、SafariでのWeb体験を静かに整えます。**
 
 > 📰 **Mac & i 4/2026 (heise) でレビュー。** 「Trackless Links はデジタルの足跡を消し、煩わしいウェブサイトの制限を回避するのに便利だ」、また競合の StopTheMadness Pro と比べて「明らかに安く、使いやすい」と評価されました。（ドイツ語からの翻訳。原文: "praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen"）[レビューを読む](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)（有料・ドイツ語）
 
-`?utm_source=...`だらけの汚いURLを共有するのにうんざりしていませんか？テキスト選択をブロックしたり、動画を自動再生するサイトにイライラしていませんか？Trackless Linksがすべて自動で解決します。しかもデータ収集ゼロ、リンクはデバイス上でクリーンにされます。
+隠れた追跡タグだらけの長いリンクを共有したり、テキスト選択の禁止や動画の自動再生に煩わされていませんか？Trackless Linksがすべて静かに自動処理します - リンクはデバイス上で直接クリーンアップされ、データ収集は一切ありません。
 
 クリーンでモダンなデザインで、iPhone、iPad、Macで軽快かつパワフルに動作します。
 
@@ -30,8 +34,6 @@
 **1回の購入でiPhone + iPad + Mac。** すべてのAppleデバイスでシームレスなiCloud同期とフル機能を提供。
 
 [![App Storeでダウンロード](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
-
-すでにTrackless Linksをお持ちですか？[アップグレードバンドル](https://apps.apple.com/app-bundle/id1850924833)なら差額のみで、全額を再度支払う必要はありません。
 
 ### Trackless Links - iPhone & iPadに最適
 iOS向けの完全なプライバシー保護とブラウジングコントロール。**iOS専用 - MacではProが必要です。**
@@ -48,7 +50,7 @@ iOS向けの完全なプライバシー保護とブラウジングコントロ�
 
 Safariが読み込む前にリンクを確認。
 
-- **ローカルのフィッシング検出** – ブランドなりすまし、Punycode/IDNの類似ドメイン、IPアドレスURL、ログインプレフィックスの細工（`@`）、不審なトップレベルドメイン、暗号化されていないHTTPを検出
+- **さらに賢くなったローカルのリンク安全性検査** - ブランドなりすまし、紛らわしい偽ドメイン（正規の国際化Webアドレスは正確に許可）、IPアドレスURL、ログインプレフィックスの細工、暗号化されていないHTTPを検出
 - **デフォルトでは静かに待機** – リスクの兆候を検出したときだけ警告を表示
 - **100%デバイス上で完結** – リンクをどのサーバーにも送信せず、iPhone、iPad、Mac上でローカルにチェック
 
@@ -58,14 +60,14 @@ QRフィッシング（「クイッシング」）を防ぎ、トラッカーの
 
 - **カメラ＆スクリーンショットのQRスキャン** – **概要 → セーフ QR スキャナー**からQRコードをスキャン、iPhone・iPadでは任意の写真やスクリーンショットをTrackless Linksに共有、MacではQRスクリーンショットをTrackless Links Proに直接ドロップ
 - **開く前に確認** – 本当のリンク先を表示し、タップで短縮リンクを展開し、リンク安全性チェックを実行して、Safariがページを読み込む前にトラッキングパラメータを削除
-- **クリーンな QR で共有** – 共有シート（またはMacのホーム画面）から、クリーンにしたリンクを静的でトラッカーのないQRコードに変換し、ワンタップでQR画像をコピー
+- **クリーンな QR で共有** - iPhone、iPad、Macの共有メニュー（またはMacの概要画面）から、クリーンにしたリンクを静的でトラッカーのないQRコードに変換し、ワンタップでQR画像をコピー
 
 ### 🛡️ 自動トラッカー削除
 
 閲覧履歴を晒すリンクの共有はもう終わり。
 
-- **トラッキングパラメータを除去** – `utm_source`、`fbclid`、`gclid`、`mc_eid`などをすべてのURLから削除
-- **共有IDを削除** – YouTube、Spotify、Instagram、TikTok、Xが共有リンクに付加する`si`や`igsh`などを削除（任意、デフォルトはオフ）
+- **自動トラッカー除去** - 閲覧や共有のたびに隠れたマーケティング・クリック追跡コードを自動で除去し、ページの読み込みを遅くしません
+- **共有IDの任意削除** - YouTube、Spotify、Instagram、TikTok、Xが共有リンクに付ける個人の共有IDを削除（任意、デフォルトはオフ）
 - **50以上の一般的なトラッキングコードを事前登録** – **フィルター**内の検索機能付き
 - **独自ルールを追加**して完全にカスタマイズ
 - **リアルタイムのインサイト** – 最も頻繁に削除されたトラッキングパラメータを横棒グラフで表示
@@ -79,13 +81,13 @@ QRフィッシング（「クイッシング」）を防ぎ、トラッカーの
 - **初期状態はオフ** - 気になるアプリだけオンに
 - リンクを共有したりタップしたりするたびにアプリ間をジャンプさせられる烦わしさとさよなら
 
-### 📺 YouTubeのピクチャーインピクチャー
+### 📺 ワンタップ・ピクチャ・イン・ピクチャ
 
-Free版でもついに実現。ページを離れずにYouTube動画をPiPで視聴できます。
+YouTubeやWeb上の動画を、Safariのままでワンタップでピクチャ・イン・ピクチャ視聴できます。
 
-- **自動PiP**：YouTube動画再生中にホーム画面へスワイプ、またはデバイスをロック - PiPが自動で開始
-- **長押し**：動画を約半秒長押ししてPiPを手動で開始
-- **初期状態はオフ** - **設定 → 調整 → ピクチャーインピクチャーを有効化**でオンにできます
+- **YouTubeプレーヤー内の直接ボタン**：YouTubeプレーヤーコントロールの新しいPiPボタンをタップするか、ホーム画面へのスワイプ、ロック、長押しで開始
+- **Safariポップオーバーの汎用ボタン**：動画のあるどのページでもSafariのTrackless Linksポップオーバーを開いて**ピクチャ・イン・ピクチャ**をタップ
+- **初期状態はオフ** - **調整 → メディアコントロール → ピクチャ・イン・ピクチャを有効化**でオンにできます
 
 ### 🎙️ Siriショートカット & アクションボタン
 
@@ -94,7 +96,7 @@ Free版でもついに実現。ページを離れずにYouTube動画をPiPで視
 - **5つのアクション** - URLクリーニング、信頼性チェック、両方、バッチ処理、アーカイブで開く
 - **アクションボタン対応** - iPhoneのアクションボタンに任意のアクションを割り当て
 - **ショートカット統合** - 他のアプリと組み合わせて自動化ワークフローを作成
-- **共有メニュー** - どのアプリからでもリンクを直接クリーニング
+- **iPhone・iPad・Macの共有メニュー** - メール、メッセージ、メモなどのアプリから直接リンクをクリーンアップ、検査、展開
 
 ### 🍪 Cookie・同意バナーのブロック
 
@@ -115,7 +117,7 @@ Free版でもついに実現。ページを離れずにYouTube動画をPiPで視
 - **Instagram → Imginn** – ログインなしで閲覧
 - **Google Maps → Apple Maps** – ネイティブマップ体験
 - **20以上の内蔵リダイレクト**でプライバシーとスピードを重視
-- **カスタムルールを作成** – テキストまたは正規表現で作成でき、すべてのルールを即座に検索可能
+- **カスタムルールを作成** - 完全一致や高度なURLパターンに対応し、すべてのルールを即座に検索可能
 - **ドラッグ＆ドロップで優先順位設定** – iPhone、iPad、Macであなたのルールを好きな順序に並べ替え
 
 ### ⚡ 本当に使えるブラウザ調整
@@ -125,7 +127,7 @@ Free版でもついに実現。ページを離れずにYouTube動画をPiPで視
 - **テキスト選択を強制** – コピーをブロックするサイトで
 - **右クリックメニューを有効化** – どこでも
 - **自動再生動画をブロック** – すべてのサイトで
-- **ピクチャ・イン・ピクチャを強制** – どの動画でも
+- **ワンタップ・ピクチャ・イン・ピクチャ** - YouTubeプレーヤー内や任意の動画ページのSafariポップオーバーから開始
 - **「このページを離れますか？」ポップアップを削除**
 - **ダークモードを適用** – スマートな色反転であらゆるサイトに
 - **再生速度を固定** – 動画が1xにリセットされない
@@ -164,8 +166,8 @@ Free版でもついに実現。ページを離れずにYouTube動画をPiPで視
 
 ### 📤 あらゆる場所で動作
 
-- **共有シート連携** – **クリーンにしてコピー**でトラッカーのないリンクをクリップボードへ。Reddit、X、メールなど、どこからでも（iPhone・iPad）。ボタンの上の1行で、削除するトラッカー、リンクがすでにクリーンであること、または t.co などの短縮リンクがリンク先を隠していることがわかります。**展開**をタップすると、t.co、bit.ly、TikTok、Redditの短縮リンクのリンク先をトラッカーなしで確認できます。Trackless LinksはCookieなしで短縮サービスに一度だけ問い合わせます（Safari拡張機能では行いません）
-- **共有テキスト内のすべてのリンクをクリーンに** – 複数のリンクを含むメッセージやメモを共有し、**クリーンにしてテキストをコピー**をタップ。テキストはそのままで、すべてのリンクがクリーンになります（iPhone・iPad）
+- **共有メニュー＆ネイティブMac共有機能拡張** - iPhone、iPad、Mac（Trackless Links Pro）のメール、メッセージ、メモ、Reddit、Xなど任意のアプリから**クリーンにしてコピー**でトラッカーのないリンクを取得。ボタンの上の1行で、削除するトラッカー、すでにクリーンであること、または短縮リンクがリンク先を隠していることがわかります。**展開**（またはMacのリンクインスペクタ）を使えば、必要なときだけ短縮リンクのリンク先をトラッカーなしで表示します。Trackless LinksはCookieなしで短縮サービスに一度だけ問い合わせます（Safari拡張機能では行いません）
+- **共有テキスト内のすべてのリンクをクリーンに** - iPhone、iPad、Macで複数のリンクを含むメッセージやメモを共有し、**クリーンにしてテキストをコピー**をタップ。テキストはそのままで、すべてのリンクがクリーンになります
 - **iCloud同期** – iPhone、iPad、Mac間で設定が即座に同期
 - **即時Safari連携** – 変更がすぐに反映
 
@@ -186,7 +188,7 @@ iPhone、iPad、Macで、セーフ QR スキャナー、リンクのテスト、
 <td width="50%">
 
 ### 🔒 デバイス上のフィッシング＆リンク安全性チェック
-Safariで開く前に、ブランドなりすまし、Punycodeドメイン、不審なTLD、暗号化されていないHTTPをローカルで検査。
+Safariで開く前に、ブランドなりすまし、紛らわしい偽ドメイン、フィッシングの手口をローカルで検査し、正規の国際化Webアドレスは正確に区別します。
 
 <img src="screenshots/trackless-links-phishing-link-safety-check.png" alt="不審なURLに対して警告を表示するTrackless Links 4.7のデバイス上フィッシング＆リンク安全性チェック" width="400"/>
 
@@ -214,7 +216,7 @@ Safariで開く前に、ブランドなりすまし、Punycodeドメイン、不
 <td width="50%">
 
 ### 📤 共有シート：短縮リンクを展開
-t.co、bit.ly、TikTok、Redditの短縮リンクを共有して展開をタップすると、トラッカーを削除したリンク先を確認できます（iPhone・iPad）。
+iPhone、iPad、Macのメール、メッセージ、メモなど任意のアプリから短縮リンクを共有して展開をタップすると、トラッカーを削除したリンク先を確認できます。
 
 <img src="screenshots/trackless-links-share-sheet-resolve-short-link.png" alt="t.coの短縮リンクをトラッキングパラメータなしのリンク先に展開する共有シート" width="400"/>
 
@@ -232,7 +234,7 @@ t.co、bit.ly、TikTok、Redditの短縮リンクを共有して展開をタッ�
 <td width="50%">
 
 ### 🔀 カスタムリダイレクトルール
-検索とドラッグ＆ドロップ並べ替え対応の強力なURLリダイレクト管理。完全一致と正規表現パターンをサポート。
+検索とドラッグ＆ドロップ並べ替えに対応したスマートなURLリダイレクト管理。完全一致とカスタムパターンをサポート。
 
 <img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="検索とドラッグ＆ドロップ並べ替えを備えたURLリダイレクトルールエディター" width="400"/>
 
@@ -240,7 +242,7 @@ t.co、bit.ly、TikTok、Redditの短縮リンクを共有して展開をタッ�
 <td width="50%">
 
 ### ⚡ ブラウザ拡張調整
-無効化されたウェブサイト機能を復元。スクロールロックなしでCookieバナーをブロックし、自動再生を停止し、YouTubeのピクチャーインピクチャーを有効化し、ブラウジング制限を解除。
+無効化されたWebサイト機能を復元。スクロールロックなしでCookieバナーをブロック、自動再生を停止、ワンタップでピクチャ・イン・ピクチャを起動し、閲覧制限を取り除きます。
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Cookieバナー処理、自動再生ブロック、ピクチャーインピクチャーを備えたブラウザ調整パネル" width="400"/>
 

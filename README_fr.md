@@ -18,11 +18,11 @@ Vous possédez déjà Trackless Links ? Le [pack de mise à niveau](https://apps
 
 **[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
-**L'extension Safari et l'utilitaire de sécurité des liens qui supprime les codes de suivi, signale les liens de phishing sur l'appareil, scanne et crée des codes QR propres, redirige les sites pénibles et restaure les fonctionnalités web qui vous manquaient.**
+**Des liens plus propres. Un Safari plus serein. Sur iPhone, iPad et Mac. Supprime les codes de suivi cachés, vérifie les adresses web contre le phishing sur l'appareil, scanne et partage des codes QR propres et vous redonne un contrôle discret sur les sites dans Safari.**
 
 > 📰 **Testée dans Mac & i 4/2026 (heise).** "Trackless Links est pratique pour effacer ses traces numériques et contourner les restrictions pénibles des sites web" et, face à son concurrent StopTheMadness Pro, elle est "nettement moins chère et plus simple à utiliser". (Traduit de l'allemand. Original : "praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen".) [Lire le test](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131) (payant, en allemand).
 
-Marre de partager des URL truffées de `?utm_source=...` et autres paramètres parasites ? Agacé par les sites qui bloquent la sélection de texte ou imposent la lecture automatique des vidéos ? Trackless Links règle tout cela automatiquement - les liens sont nettoyés sur votre appareil, sans la moindre collecte de données.
+Lassé de partager des liens encombrés de balises de suivi invisibles ou de subir des sites qui bloquent la sélection de texte et lancent les vidéos automatiquement ? Trackless Links s'occupe de tout discrètement - les liens sont nettoyés directement sur votre appareil, sans aucune collecte de données.
 
 Avec un design épuré et moderne, Trackless Links se révèle léger et puissant sur iPhone, iPad et Mac.
 
@@ -50,7 +50,7 @@ La plupart des extensions « vie privée » se contentent de bloquer les publici
 
 Vérifiez les liens avant même que Safari ne les charge.
 
-- **Détection locale du phishing** – Signale l'usurpation de marque, les domaines sosies Punycode/IDN, les URL à adresse IP, les ruses de préfixe de connexion (`@`), les extensions de domaine suspectes et le HTTP non chiffré
+- **Sécurité locale des liens plus intelligente** - Repère l'usurpation de marque, les domaines imitateurs trompeurs (tout en autorisant avec précision les véritables adresses web internationales), les adresses IP directes, les ruses de préfixe de connexion et le HTTP non chiffré
 - **Discret par défaut** – Les avertissements n'apparaissent que lorsqu'un signal de risque est détecté
 - **100 % sur l'appareil** – Les vérifications s'exécutent localement sur votre iPhone, iPad ou Mac sans envoyer aucun lien à un serveur
 
@@ -60,14 +60,14 @@ Bloquez le phishing par QR (« quishing ») et partagez des codes QR sans traque
 
 - **Scan QR par caméra et capture d'écran** – Scannez des codes QR depuis **Aperçu → Scanner QR sécurisé**, partagez n'importe quelle photo ou capture d'écran vers Trackless Links sur iPhone/iPad, ou déposez des captures QR directement dans Trackless Links Pro sur Mac
 - **Inspecter avant d'ouvrir** – Voyez la vraie destination, résolvez les liens courts en un appui, lancez la vérification de sécurité des liens et supprimez les paramètres de suivi avant que Safari ne charge la page
-- **Partager en QR propre** – Transformez n'importe quel lien nettoyé dans la feuille de partage (ou depuis Aperçu sur Mac) en un code QR statique sans traqueurs et copiez l'image QR en un appui
+- **Partager en QR propre** - Transformez n'importe quel lien nettoyé dans la feuille de partage sur iPhone, iPad ou Mac (ou directement depuis Aperçu sur Mac) en un code QR statique sans traqueurs et copiez l'image QR en un appui
 
 ### 🛡️ Suppression automatique des traqueurs
 
 Arrêtez de partager des liens qui révèlent vos habitudes de navigation.
 
-- **Supprime les paramètres de suivi** comme `utm_source`, `fbclid`, `gclid`, `mc_eid` de chaque URL
-- **Supprime les identifiants de partage** comme `si` et `igsh` que YouTube, Spotify, Instagram, TikTok et X ajoutent aux liens partagés (facultatif, désactivé par défaut)
+- **Suppression automatique des traqueurs** - Retire les balises cachées de marketing et de suivi des clics de chaque lien lorsque vous naviguez ou partagez, sans ralentir les pages
+- **Suppression optionnelle des identifiants de partage** - Supprime les identifiants personnels ajoutés par YouTube, Spotify, Instagram, TikTok et X (optionnel, désactivé par défaut)
 - **Liste de blocage préchargée** avec plus de 50 codes de suivi courants et recherche intégrée dans **Filtres**
 - **Ajoutez vos propres règles** pour une personnalisation totale
 - **Statistiques en temps réel** avec un graphique à barres horizontal des paramètres de suivi les plus fréquemment supprimés
@@ -81,13 +81,13 @@ Gardez les liens **dans Safari** au lieu de basculer dans l'application install�
 - **Désactivé par défaut** - n'activez que pour les applications qui vous dérangent
 - Fini les changements d'application incessants lorsque vous partagez ou suivez des liens
 
-### 📺 Picture-in-Picture sur YouTube
+### 📺 Image dans l'image en 1 appui
 
-Enfin disponible dans la version gratuite. Regardez n'importe quelle vidéo YouTube en PiP sans quitter la page.
+Regardez les vidéos YouTube et du web en Image dans l'image d'un seul geste, directement depuis Safari.
 
-- **Auto-PiP** : balayez vers l'écran d'accueil ou verrouillez votre appareil pendant la lecture - le PiP se lance automatiquement
-- **Appui long** : maintenez la vidéo enfoncée environ une demi-seconde pour démarrer le PiP à la demande
-- **Désactivé par défaut** - à activer dans **Réglages → Tweaks → Activer Picture-in-Picture**
+- **Bouton direct dans le lecteur YouTube** : touchez le nouveau bouton PiP dans les commandes du lecteur YouTube, ou balayez vers l'accueil, verrouillez l'appareil ou maintenez la vidéo enfoncée
+- **Bouton universel dans la fenêtre contextuelle Safari** : sur n'importe quelle page vidéo, ouvrez la fenêtre contextuelle Trackless Links dans Safari et touchez **Image dans l’image**
+- **Désactivé par défaut** - à activer dans **Réglages → Commandes multimédias → Activer l'image dans l'image**
 
 ### 🎙️ Raccourcis Siri et bouton Action
 
@@ -96,7 +96,7 @@ Nettoyez vos liens sans les mains - depuis l'écran verrouillé, le bouton Actio
 - **Cinq actions prêtes à l'emploi** - Nettoyer l'URL, Vérifier la crédibilité, Les deux, Nettoyage par lot, Ouvrir dans l'archive
 - **Bouton Action** - assignez n'importe quelle action au bouton Action de votre iPhone
 - **Intégration Raccourcis** - combinez avec d'autres apps dans des automatisations
-- **Menu Partager** - nettoyez les liens directement depuis n'importe quelle app
+- **Feuille de partage sur iPhone, iPad et Mac** - nettoyez, inspectez et résolvez les liens directement depuis Mail, Messages, Notes et d'autres apps
 
 ### 🍪 Blocage des bannières cookies et de consentement
 
@@ -117,7 +117,7 @@ Les bannières disparaissent avant même d'être affichées. Fini la fatigue du 
 - **Instagram → Imginn** – Consultable sans connexion
 - **Google Maps → Apple Maps** – Une expérience cartographique native
 - **Plus de 20 redirections intégrées** axées sur la confidentialité et la rapidité
-- **Créez des règles personnalisées** en texte simple ou en regex, plus une recherche instantanée sur toutes les règles dans **Redirections**
+- **Créez des règles personnalisées** avec correspondance exacte ou motifs avancés, plus une recherche instantanée dans **Redirections**
 - **Priorité par glisser-déposer** – Vos règles, votre ordre sur iPhone, iPad et Mac
 
 ### ⚡ Des tweaks de navigateur qui fonctionnent vraiment
@@ -127,7 +127,7 @@ Restaurez les fonctionnalités du web que les sites tentent de désactiver.
 - **Forcer la sélection de texte** sur les sites qui bloquent la copie
 - **Activer les menus contextuels** partout
 - **Bloquer la lecture automatique** sur tous les sites
-- **Forcer le Picture-in-Picture** sur n'importe quelle vidéo
+- **Image dans l'image en 1 appui** dans le lecteur YouTube et depuis la fenêtre contextuelle Safari sur toute page vidéo
 - **Supprimer les pop-ups « Voulez-vous vraiment quitter cette page ? »**
 - **Appliquer le mode sombre** à n'importe quel site avec une inversion de couleurs intelligente
 - **Verrouiller la vitesse de lecture** pour que les vidéos ne reviennent plus à 1x
@@ -166,8 +166,8 @@ Retrouvez instantanément les contenus supprimés ou modifiés.
 
 ### 📤 Partout où vous naviguez
 
-- **Intégration à la feuille de partage** – Touchez **Nettoyer et copier** pour obtenir un lien sans traqueurs dans le presse-papiers, depuis Reddit, X, vos e-mails, partout (iPhone et iPad). Une ligne au-dessus des boutons indique les traqueurs supprimés, qu'un lien est déjà propre ou qu'un lien court comme t.co masque sa destination. Touchez **Résoudre** pour voir où mène un lien court t.co, bit.ly, TikTok ou Reddit, sans traqueurs : Trackless Links interroge le raccourcisseur une seule fois, sans cookies (l'extension Safari ne le fait jamais)
-- **Nettoyer tous les liens d'un texte partagé** – Partagez un message ou une note contenant plusieurs liens et touchez **Nettoyer et copier le texte** : tous les liens sont nettoyés et le texte reste exactement tel quel (iPhone et iPad)
+- **Feuille de partage et extension de partage native sur Mac** - Touchez **Nettoyer et copier** pour obtenir un lien sans traqueurs depuis Mail, Messages, Notes, Reddit, X ou toute autre app sur iPhone, iPad et Mac (Trackless Links Pro). Une ligne au-dessus des boutons indique les traqueurs supprimés, si un lien est déjà propre ou si un lien court masque sa destination. Touchez **Résoudre** - ou utilisez l'Inspecteur de liens sur Mac - pour voir à la demande où mène un lien court, déjà sans traqueurs : Trackless Links interroge le raccourcisseur une seule fois, sans cookies (l'extension Safari ne le fait jamais)
+- **Nettoyer tous les liens d'un texte partagé** - Partagez un message ou une note contenant plusieurs liens sur iPhone, iPad ou Mac et touchez **Nettoyer et copier le texte** : tous les liens sont nettoyés et votre texte reste exactement tel quel
 - **Synchronisation iCloud** – Les réglages se synchronisent instantanément entre iPhone, iPad et Mac
 - **Intégration Safari immédiate** – Les changements s'appliquent aussitôt
 
@@ -188,7 +188,7 @@ Accès rapide à Scanner QR sécurisé, test de lien, Filtres actifs, Redirectio
 <td width="50%">
 
 ### 🔒 Détection locale de phishing et sécurité des liens
-Inspecte localement les liens pour repérer l'usurpation de marque, les domaines Punycode, les TLD suspects et le HTTP non chiffré avant l'ouverture dans Safari.
+Inspecte localement les liens pour repérer l'usurpation de marque, les domaines imitateurs trompeurs et les pièges de phishing avant l'ouverture dans Safari, tout en autorisant les véritables adresses web internationales.
 
 <img src="screenshots/trackless-links-phishing-link-safety-check.png" alt="Avertissement Lien suspect détecté de Trackless Links 4.7 sur une URL suspecte" width="400"/>
 
@@ -216,7 +216,7 @@ Transformez n'importe quel lien nettoyé en un code QR statique sans traqueurs e
 <td width="50%">
 
 ### 📤 Feuille de partage : résoudre les liens courts
-Partagez un lien court t.co, bit.ly, TikTok ou Reddit et touchez Résoudre pour voir où il mène, déjà sans traqueurs (iPhone et iPad).
+Partagez un lien court depuis Mail, Messages, Notes ou n'importe quelle app sur iPhone, iPad ou Mac et touchez Résoudre pour voir où il mène, déjà sans traqueurs.
 
 <img src="screenshots/trackless-links-share-sheet-resolve-short-link.png" alt="Feuille de partage résolvant un lien court t.co vers sa destination sans paramètres de suivi" width="400"/>
 
@@ -234,7 +234,7 @@ Partagez un message ou une note contenant plusieurs liens et touchez Nettoyer et
 <td width="50%">
 
 ### 🔀 Règles de redirection personnalisées
-Gestion puissante des redirections d'URL avec recherche et réorganisation par glisser-déposer. Compatible avec les correspondances exactes et les motifs regex.
+Gestion claire des redirections d'URL avec recherche instantanée et réorganisation par glisser-déposer, avec correspondances exactes et motifs personnalisés.
 
 <img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="Éditeur de règles de redirection d'URL avec recherche et réorganisation par glisser-déposer" width="400"/>
 
@@ -242,7 +242,7 @@ Gestion puissante des redirections d'URL avec recherche et réorganisation par g
 <td width="50%">
 
 ### ⚡ Réglages d'amélioration du navigateur
-Restaurez les fonctionnalités désactivées par les sites. Bloquez les bannières cookies sans verrouillage du défilement, coupez la lecture automatique, activez Picture-in-Picture sur YouTube et supprimez les restrictions de navigation.
+Rétablissez les fonctions désactivées des sites. Bloquez les bannières cookies sans bloquer le défilement, coupez la lecture automatique, lancez l'Image dans l'image en 1 appui et levez les restrictions.
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Panneau Réglages du navigateur avec gestion des bannières cookies, blocage de la lecture automatique et Picture-in-Picture" width="400"/>
 

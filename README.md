@@ -18,11 +18,11 @@ Already own Trackless Links? The [Upgrade Bundle](https://apps.apple.com/app-bun
 
 **[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[Privacy Policy](https://trackless.alexloth.com/privacy.html)**
 
-**The Safari extension and link safety utility that removes tracking codes, flags phishing links on-device, scans and creates Clean QR codes, redirects annoying sites, and restores website functionality you've been missing.**
+**Cleaner links. Calmer Safari. Across iPhone, iPad, and Mac. Removes hidden tracking codes, checks web addresses for phishing on-device, scans and shares Clean QR codes, and gives you quiet control over how websites behave in Safari.**
 
 > 📰 **Reviewed in Mac & i 4/2026 (heise).** "Trackless Links is useful for covering your digital tracks and getting around annoying website restrictions" - and, compared to competitor StopTheMadness Pro, "significantly cheaper and easier to use." (Translated from German. Original: "praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen".) [Read the review](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131) (paywalled, German).
 
-Tired of sharing messy URLs full of `?utm_source=...` tracking garbage? Frustrated by websites that block text selection or force autoplay videos? Trackless Links fixes all of this automatically – links are cleaned on your device, with zero data collection.
+Tired of sharing cluttered links full of hidden tracking tags, or dealing with websites that block text selection and autoplay videos? Trackless Links handles all of it quietly in the background - links are cleaned directly on your device, with zero data collection.
 
 Built with a clean, modern design, Trackless Links feels light and powerful on iPhone, iPad, and Mac.
 
@@ -50,7 +50,7 @@ Most "privacy" extensions just block ads. Trackless Links does more – it clean
 
 Check links before Safari ever loads them.
 
-- **Local phishing detection** – Flags brand impersonation, Punycode/IDN lookalikes, IP-address URLs, login-prefix tricks (`@`), suspicious domain endings, and unencrypted HTTP
+- **Smarter local link safety** - Spots brand impersonation, deceptive lookalike domains (while accurately allowing legitimate international web addresses), direct IP links, login-prefix tricks, and unencrypted HTTP
 - **Quiet by default** – Warnings appear only when a risk signal is detected
 - **100% on-device** – Checks run locally on your iPhone, iPad, or Mac without sending links to any server
 
@@ -60,14 +60,14 @@ Stop QR phishing ("quishing") and share tracker-free QR codes.
 
 - **Camera & screenshot QR scanning** – Scan QR codes from **Overview → Safe QR Scanner**, share any photo or screenshot to Trackless Links on iPhone/iPad, or drop QR screenshots directly into Trackless Links Pro on Mac
 - **Inspect before opening** – See the real destination, resolve short links on tap, run the link safety check, and strip tracking parameters before Safari loads the page
-- **Share as Clean QR** – Turn any cleaned link in the Share Sheet (or from Home on Mac) into a static, tracker-free QR code and copy the QR image in one tap
+- **Share as Clean QR** - Turn any cleaned link in the Share Sheet on iPhone, iPad, or Mac (or directly from Overview on Mac) into a static, tracker-free QR code and copy the QR image in one tap
 
 ### 🛡️ Automatic Tracker Removal
 
 Stop sharing links that expose your browsing habits.
 
-- **Strips tracking parameters** like `utm_source`, `fbclid`, `gclid`, `mc_eid` from every URL
-- **Removes share IDs** like `si` and `igsh` that YouTube, Spotify, Instagram, TikTok, and X add to shared links (optional, off by default)
+- **Automatic tracker removal** - Strips hidden marketing and click-tracking codes from every link as you browse or share, without slowing pages down
+- **Optional share ID removal** - Removes personal share identifiers added by YouTube, Spotify, Instagram, TikTok, and X (opt-in, off by default)
 - **Pre-loaded blocklist** with 50+ common tracking codes and built-in search in Filters
 - **Add your own rules** for complete customization
 - **Real-time Insights** with a horizontal bar chart of your most frequently removed tracking parameters
@@ -81,13 +81,13 @@ Keep links **inside Safari** instead of jumping into the installed app every tim
 - **Off by default** - opt in only for the apps that bug you
 - Stops the constant context-switch when sharing or browsing links
 
-### 📺 YouTube Picture-in-Picture
+### 📺 1-Tap Picture-in-Picture
 
-Finally on the free tier. Watch any YouTube video in PiP without leaving the page.
+Watch YouTube and web videos in Picture-in-Picture with a single tap, right inside Safari.
 
-- **Auto-PiP**: swipe up to the home screen or lock your device while a YouTube video plays - PiP starts automatically
-- **Long-press**: hold a video for about half a second to start PiP on demand
-- **Off by default** - enable in **Settings → Tweaks → Enable Picture-in-Picture**
+- **Direct YouTube player button**: tap the new PiP button right inside YouTube's player controls, or swipe up, lock your device, or long-press the video
+- **Universal Safari popover button**: on any video page, open the Trackless Links popover in Safari and tap **Picture in Picture**
+- **Opt-in by default** - enable in **Tweaks → Media Controls → Enable Picture-in-Picture**
 
 ### 🎙️ Siri Shortcuts & Action Button
 
@@ -96,7 +96,7 @@ Clean links hands-free - from the Lock Screen, Action Button, or just by asking 
 - **Five ready-to-use actions** - Clean URL, Check Credibility, Clean & Check, Batch Clean, Open in Archive
 - **Action Button support** - assign any action to your iPhone's Action Button
 - **Shortcuts integration** - combine with other apps in automation workflows
-- **Share Sheet** - clean links directly from any app's share menu
+- **Share Sheet on iPhone, iPad & Mac** - clean, inspect, and resolve links directly from Mail, Messages, Notes, and other apps
 
 ### 🍪 Cookie & Consent Banner Blocking
 
@@ -117,7 +117,7 @@ Skip annoying sites automatically.
 - **Instagram → Imginn** – View without login
 - **Google Maps → Apple Maps** – Native maps experience
 - **20+ built-in redirects** focusing on privacy and speed
-- **Create custom rules** with plain text or regex, plus instant search across all rules
+- **Create custom rules** with exact matches or advanced pattern matching, plus instant search across all rules
 - **Drag-and-drop priority** – Your rules, your order on iPhone, iPad, and Mac
 
 ### ⚡ Browser Tweaks That Actually Work
@@ -127,7 +127,7 @@ Restore the web functionality that sites try to break.
 - **Force text selection** on sites that block copying
 - **Enable right-click menus** everywhere
 - **Block autoplay videos** across all sites
-- **Force Picture-in-Picture** on any video
+- **1-tap Picture-in-Picture** in YouTube's player and from the Safari popover on any video page
 - **Remove "Are you sure you want to leave?" popups**
 - **Apply dark mode** to any website with smart color inversion
 - **Lock playback speed** so videos don't reset to 1x
@@ -166,8 +166,8 @@ Find deleted or changed content instantly.
 
 ### 📤 Works Everywhere You Browse
 
-- **Share Sheet integration** – Tap **Clean & Copy** to get a tracker-free link on your clipboard, from Reddit, X, email, anywhere (iPhone & iPad). A line above the buttons shows which trackers it removes, that a link is already clean, or that a short link like t.co hides its destination. Tap **Resolve** to see where a t.co, bit.ly, TikTok, or Reddit short link leads, with its trackers removed: Trackless Links asks the shortener once, without cookies (the Safari extension never does this)
-- **Clean every link in shared text** – Share a message or note with several links and tap **Clean & Copy Text**: every link is cleaned, and the text stays exactly as it was (iPhone & iPad)
+- **Share Sheet & Mac Share Extension** - Tap **Clean & Copy** to put a tracker-free link on your clipboard from Mail, Messages, Notes, Reddit, X, or any app on iPhone, iPad, and Mac (Trackless Links Pro). A line above the buttons shows which trackers it removes, whether a link is already clean, or whether a short link hides its destination. Tap **Resolve** - or use the Mac Link Inspector - to see where a shortened link leads on demand, with its trackers removed: Trackless Links asks the shortener once, without cookies (the Safari extension never does this)
+- **Clean every link in shared text** - Share a message or note with several links on iPhone, iPad, or Mac and tap **Clean & Copy Text**: every link is cleaned, and your text stays exactly as it was
 - **iCloud Sync** – Settings sync instantly across iPhone, iPad, and Mac
 - **Instant Safari integration** – Changes apply immediately
 
@@ -188,7 +188,7 @@ Quick access to Safe QR Scanner, Test Link, active filters, redirects, tweaks, a
 <td width="50%">
 
 ### 🔒 On-Device Phishing & Link Safety Check
-Inspects links locally for brand impersonation, Punycode domains, suspicious TLDs, and unencrypted HTTP before Safari opens.
+Inspects links locally for brand impersonation, deceptive lookalike domains, and phishing tricks before Safari opens, while accurately allowing legitimate international web addresses.
 
 <img src="screenshots/trackless-links-phishing-link-safety-check.png" alt="Trackless Links 4.7 on-device phishing and link safety check warning on a suspicious URL" width="400"/>
 
@@ -216,7 +216,7 @@ Turn any cleaned link into a static, tracker-free QR code and copy the QR image 
 <td width="50%">
 
 ### 📤 Share Sheet: Resolve Short Links
-Share a t.co, bit.ly, TikTok, or Reddit short link and tap Resolve to see where it leads, with its trackers already removed (iPhone & iPad).
+Share a shortened link from Mail, Messages, Notes, or any app on iPhone, iPad, or Mac and tap Resolve to see where it leads, with its trackers already removed.
 
 <img src="screenshots/trackless-links-share-sheet-resolve-short-link.png" alt="Share Sheet resolving a t.co short link to its destination with tracking parameters removed" width="400"/>
 
@@ -234,7 +234,7 @@ Share a message or note with several links and tap Clean & Copy Text. Every link
 <td width="50%">
 
 ### 🔀 Custom Redirect Rules
-Powerful URL redirect management with search and drag-and-drop reordering. Supports exact match and regex patterns.
+Clean redirect management with instant search and drag-and-drop reordering, supporting exact matches and custom URL patterns.
 
 <img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="URL redirect rules editor with search and drag-and-drop reordering" width="400"/>
 
@@ -242,7 +242,7 @@ Powerful URL redirect management with search and drag-and-drop reordering. Suppo
 <td width="50%">
 
 ### ⚡ Browser Enhancement Tweaks
-Restore disabled website features. Block cookie banners without scroll locks, stop autoplay, enable YouTube Picture-in-Picture, and remove browsing restrictions.
+Restore disabled website features. Block cookie banners without scroll locks, stop autoplay, launch 1-tap Picture-in-Picture, and remove browsing restrictions.
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="Browser tweaks panel with cookie banner handling, autoplay blocking, and Picture-in-Picture" width="400"/>
 

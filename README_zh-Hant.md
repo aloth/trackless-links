@@ -18,11 +18,11 @@
 
 **[trackless.alexloth.com](https://trackless.alexloth.com/)** · **[隱私權政策](https://trackless.alexloth.com/privacy.html)**
 
-**這款 Safari 延伸功能與連結安全工具可移除追蹤參數、在裝置端標記釣魚連結、掃描與產生無追蹤 QR 碼、重新導向擾人網站，並還原你一直懷念的網頁功能。**
+**更乾淨的連結，更平靜的 Safari，橫跨 iPhone、iPad 與 Mac。移除隱藏的追蹤碼、在裝置本機檢查釣魚網址、安全掃描與分享無追蹤 QR 碼，讓你安靜掌控 Safari 中的網頁行為。**
 
 > 📰 **獲選 Mac & i 4/2026 (heise) 專文評測。**「Trackless Links 非常實用，能抹除數位足跡並繞過網站煩人的限制」- 而且相較於競品 StopTheMadness Pro，「價格明顯更實惠，操作也更簡單。」（譯自德文。原文："praktisch, um digitale Spuren zu verwischen und lästige Einschränkungen von Websites zu umgehen" / "deutlich günstiger und einfacher zu bedienen"。）[閱讀評測](https://www.heise.de/select/mac-and-i/2026/4/2609012234834091131)（付費牆，德文）。
 
-厭倦分享夾帶滿滿 `?utm_source=...` 追蹤垃圾參數的凌亂網址嗎？對封鎖文字選取或強制自動播放影片的網站感到抓狂嗎？Trackless Links 會自動幫你解決這一切 - 所有連結清理都在裝置本機完成，零資料收集。
+厭倦分享夾帶隱藏追蹤標記的冗長網址，或面對封鎖文字選取與自動播放影片的網站嗎？Trackless Links 會在背景安靜替你處理這一切 - 所有連結都在你的裝置本機直接清理，零資料收集。
 
 Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都輕巧又強大。
 
@@ -50,7 +50,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 
 在 Safari 載入網頁之前，先幫你檢查連結。
 
-- **本機釣魚偵測** - 標記品牌冒充、Punycode/IDN 相似字元網域、IP 位址網址、登入前綴手法 (`@`)、可疑頂級網域與未加密的 HTTP 連線
+- **更聰明的本機連結安全檢查** - 辨識品牌冒充、具欺騙性的仿冒網域（同時準確區分正常的國際化網址）、直接 IP 連結、登入前綴手法與未加密的 HTTP 連線
 - **預設安靜不打擾** - 只有在偵測到風險訊號時才會顯示**偵測到可疑連結**警告
 - **100% 裝置端運作** - 所有檢查皆在 iPhone、iPad 或 Mac 本機執行，不會將任何連結傳送到外部伺服器
 
@@ -60,14 +60,14 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 
 - **相機與截圖 QR 碼掃描** - 從**總覽 → 安全掃碼**直接掃描 QR 碼、在 iPhone/iPad 上將任何照片或截圖分享給 Trackless Links，或在 Mac 上直接把 QR 碼截圖拖進 Trackless Links Pro
 - **開啟前先檢視** - 在 Safari 載入網頁前先看清真正目的地、輕點即可展開短網址、執行連結安全檢查並移除追蹤參數
-- **產生無追蹤 QR 碼** - 在分享選單（或 Mac 的總覽畫面）中將任何已清理的連結轉成靜態、無追蹤器的 QR 碼，輕點一下就能拷貝 QR 碼圖片
+- **產生無追蹤 QR 碼** - 在 iPhone、iPad 或 Mac 的分享選單（或 Mac 的總覽畫面）中將任何清理後的連結轉為靜態無追蹤 QR 碼，輕點一下即可拷貝圖片
 
 ### 🛡️ 自動移除追蹤器
 
 別再分享會暴露你瀏覽習慣的連結。
 
-- **自動移除追蹤參數** - 從每個網址中清除 `utm_source`、`fbclid`、`gclid`、`mc_eid` 等追蹤碼
-- **移除分享 ID** - 清除 YouTube、Spotify、Instagram、TikTok 與 X 加在分享連結中的 `si`、`igsh` 等分享 ID（選用功能，預設關閉）
+- **自動移除追蹤器** - 在瀏覽與分享時自動清除網址中隱藏的行銷與點擊追蹤碼，絕不拖慢網頁載入速度
+- **選用移除分享 ID** - 清除 YouTube、Spotify、Instagram、TikTok 與 X 加在分享連結中的個人分享識別碼（選用功能，預設關閉）
 - **內建封鎖清單** - 預載 50 種以上常見追蹤碼，並在**篩選器**中提供即時搜尋
 - **自訂規則** - 加入你自己的規則以達到完全客製化
 - **即時數據洞察** - 透過橫向長條圖顯示你最常被移除的追蹤參數
@@ -81,13 +81,13 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 - **預設關閉** - 只針對困擾你的 App 啟用
 - 終結分享或瀏覽連結時不斷切換 App 的煩躁體驗
 
-### 📺 YouTube 子母畫面 (PiP)
+### 📺 一鍵子母畫面 (PiP)
 
-免費方案也能享受。不必離開頁面，就能以子母畫面觀看任何 YouTube 影片。
+留在 Safari 裡，點一下就能以子母畫面觀看 YouTube 與任何網頁影片。
 
-- **自動子母畫面**：播放 YouTube 影片時上滑回到主畫面或鎖定裝置，子母畫面會自動啟動
-- **長按啟動**：在影片上長按約半秒即可隨時啟動子母畫面
-- **預設關閉** - 可於**設定 → 調整 → 啟用子母畫面**中開啟
+- **YouTube 播放器直接按鈕**：直接點一下 YouTube 播放器控制列中的新 PiP 按鈕，或透過上滑、鎖定裝置或長按影片啟動
+- **通用 Safari 彈出視窗按鈕**：在任何含影片的網頁上，開啟 Safari 的 Trackless Links 彈出視窗並點一下**子母畫面**
+- **預設關閉** - 可於**調整 → 媒體控制 → 啟用子母畫面**中開啟
 
 ### 🎙️ Siri 捷徑與動作按鈕
 
@@ -96,7 +96,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 - **五項即用動作** - 清理網址、檢查可信度、清理並檢查、批次清理、在封存檔開啟
 - **支援動作按鈕** - 將任意動作指定給 iPhone 的動作按鈕
 - **捷徑整合** - 與其他 App 串接打造自動化流程
-- **分享選單** - 直接從任何 App 的分享選單清理連結
+- **iPhone、iPad 與 Mac 分享選單** - 直接從郵件、訊息、備忘錄等 App 中清理、檢查與解析連結
 
 ### 🍪 封鎖 Cookie 與同意橫幅
 
@@ -117,7 +117,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 - **Instagram → Imginn** - 免登入瀏覽
 - **Google 地圖 → Apple 地圖** - 原生地圖體驗
 - **內建 20 種以上重新導向** - 專注於隱私與速度
-- **建立自訂規則** - 支援純文字與正規表示式，並可即時搜尋所有規則
+- **建立自訂規則** - 支援完全比對與進階網址模式，並提供所有規則的即時搜尋
 - **拖放排序優先順序** - 在 iPhone、iPad 與 Mac 上照你的順序執行規則
 
 ### ⚡ 真正有用的瀏覽器調整
@@ -127,7 +127,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 - **強制文字選取** - 讓禁止拷貝的網站重新可以選取文字
 - **隨處啟用右鍵選單** - 恢復被停用的內容選單
 - **封鎖自動播放影片** - 在所有網站停用自動播放
-- **強制啟用子母畫面** - 任何影片都能用 PiP 觀看
+- **一鍵子母畫面** - 直接在 YouTube 播放器中與任何影片頁面的 Safari 彈出視窗啟動
 - **移除「確定要離開此頁面嗎？」彈窗**
 - **強制深色模式** - 以智慧色彩反轉讓任何網站套用深色外觀
 - **鎖定播放速度** - 防止影片播放速度重設回 1x
@@ -166,8 +166,8 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 
 ### 📤 無論在哪裡瀏覽都能運作
 
-- **分享選單整合** - 在 Reddit、X、郵件或任何 App 中輕點**清理並拷貝**，立即將無追蹤連結拷貝到剪貼簿（iPhone 與 iPad）。按鈕上方會以一行文字說明移除的追蹤器、連結是否本來就乾淨，或是像 t.co 這類短網址隱藏了真實目的地。輕點**展開短網址**即可查看 t.co、bit.ly、TikTok 或 Reddit 短網址的去向並同時清除追蹤器：Trackless Links 只會在不帶 Cookie 的情況下向縮址服務查詢一次（Safari 延伸功能絕不會執行此操作）
-- **清理分享文字中的所有連結** - 分享包含多個連結的訊息或備忘錄並輕點**清理並拷貝文字**：每個連結都會被清理，其餘文字內容分毫不差（iPhone 與 iPad）
+- **分享選單與原生 Mac 分享延伸功能** - 在 iPhone、iPad 與 Mac（Trackless Links Pro）的郵件、訊息、備忘錄、Reddit、X 或任何 App 中點選**清理並拷貝**，立即取得無追蹤連結。按鈕上方會以一行文字說明移除的追蹤器、連結是否本來就乾淨，或短網址是否隱藏了目的地。點選**展開短網址**或透過 Mac 連結檢查器，即可依需求查看短網址的真實去向並清除追蹤器：Trackless Links 只會在不帶 Cookie 的情況下向縮址服務查詢一次（Safari 延伸功能絕不會執行此操作）
+- **清理分享文字中的所有連結** - 在 iPhone、iPad 或 Mac 上分享包含多個連結的訊息或備忘錄並點選**清理並拷貝文字**：每個連結都會被清理，其餘文字內容分毫不差
 - **iCloud 同步** - 設定會在 iPhone、iPad 與 Mac 之間即時同步
 - **即時整合 Safari** - 變更立刻生效
 
@@ -188,7 +188,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 <td width="50%">
 
 ### 🔒 裝置端釣魚與連結安全檢查
-在 Safari 開啟網頁前，於本機檢查品牌冒充、Punycode 網域、可疑頂級網域與未加密的 HTTP。
+在 Safari 開啟網頁前，於本機檢查品牌冒充、仿冒網域與釣魚手法，同時準確區分正常的國際化網址。
 
 <img src="screenshots/trackless-links-phishing-link-safety-check.png" alt="Trackless Links 4.7 裝置端釣魚與連結安全檢查對可疑網址顯示警告" width="400"/>
 
@@ -216,7 +216,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 <td width="50%">
 
 ### 📤 分享選單：展開短網址
-分享 t.co、bit.ly、TikTok 或 Reddit 短網址後輕點展開短網址，即可看到已清除追蹤器的最終目的地（iPhone 與 iPad）。
+在 iPhone、iPad 或 Mac 的郵件、訊息、備忘錄等任何 App 中分享短網址並點選展開短網址，即可看到已清除追蹤器的最終目的地。
 
 <img src="screenshots/trackless-links-share-sheet-resolve-short-link.png" alt="分享選單展開 t.co 短網址並移除追蹤參數的畫面" width="400"/>
 
@@ -234,7 +234,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 <td width="50%">
 
 ### 🔀 自訂重新導向規則
-強大的網址重新導向管理功能，支援搜尋與拖放排序，同時相容完全比對與正規表示式。
+清晰直覺的網址重新導向管理，支援即時搜尋與拖放排序，相容完全比對與自訂網址模式。
 
 <img src="screenshots/trackless-links-custom-url-redirect-rules.png" alt="支援搜尋與拖放排序的網址重新導向規則編輯器" width="400"/>
 
@@ -242,7 +242,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 <td width="50%">
 
 ### ⚡ 瀏覽器強化調整
-還原被網站停用的功能。封鎖 Cookie 橫幅且不鎖死捲動、停止自動播放、啟用 YouTube 子母畫面並移除瀏覽限制。
+恢復被網站停用的功能。在不鎖定捲動的情況下封鎖 Cookie 橫幅、停止自動播放、一鍵啟動子母畫面，並移除瀏覽限制。
 
 <img src="screenshots/trackless-links-browser-privacy-tweaks.png" alt="包含 Cookie 橫幅處理、封鎖自動播放與子母畫面的瀏覽器調整面板" width="400"/>
 
