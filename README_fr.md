@@ -6,7 +6,7 @@
 
 Vous possédez déjà Trackless Links ? Le [pack de mise à niveau](https://apps.apple.com/app-bundle/id1850924833) ne facture que la différence de prix, et non le prix complet une seconde fois.
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
-[![Platform](https://img.shields.io/badge/Platform-iOS_17+_|_macOS_14+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
+[![Platform](https://img.shields.io/badge/Platform-iOS_15.7+_%7C_macOS_14.6+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
 [![Powered by CRED-1](https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat)](https://github.com/aloth/cred-1)
 [![CRED-1 Paper](https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat)](https://doi.org/10.2139/ssrn.6448466)
 [![GitHub stars](https://img.shields.io/github/stars/aloth/trackless-links?style=social)](https://github.com/aloth/trackless-links/stargazers)
@@ -24,14 +24,14 @@ Vous possédez déjà Trackless Links ? Le [pack de mise à niveau](https://apps
 
 Lassé de partager des liens encombrés de balises de suivi invisibles ou de subir des sites qui bloquent la sélection de texte et lancent les vidéos automatiquement ? Trackless Links s'occupe de tout discrètement - les liens sont nettoyés directement sur votre appareil, sans aucune collecte de données.
 
-Avec un design épuré et moderne, Trackless Links se révèle léger et puissant sur iPhone, iPad et Mac.
+Sur iPhone et iPad, utilisez **Vérifier un lien** pour examiner un lien, un message entier ou une image contenant un code QR avant d’ouvrir une page. Copiez le message nettoyé sans modifier le texte ni les sauts de ligne.
 
 ---
 
 ## 🚀 Téléchargez maintenant
 
 ### Trackless Links Pro - Idéal pour les utilisateurs Mac
-**Un seul achat. iPhone + iPad + Mac.** Toutes les fonctionnalités, avec une synchronisation iCloud fluide entre tous vos appareils Apple.
+**Un seul achat. iPhone + iPad + Mac.** iPhone / iPad: 4.9 · Mac: 4.8.2
 
 [![Télécharger sur l'App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
@@ -44,7 +44,9 @@ Protection complète de la vie privée et contrôle total de la navigation sur i
 
 ## ✨ Qu'est-ce qui distingue Trackless Links ?
 
-La plupart des extensions « vie privée » se contentent de bloquer les publicités. Trackless Links va plus loin : elle nettoie vos URL, vous éloigne des sites les plus intrusifs et répare les comportements cassés des pages web. Les liens sont nettoyés entièrement sur votre appareil, et l'app ne se connecte à Internet que lorsque vous le demandez.
+Le nettoyage des liens et la détection des signes d’hameçonnage se font sur votre appareil. Sur iPhone et iPad, **Vérifier un lien** ne lit le presse-papiers que lorsque vous choisissez de coller du contenu.
+
+Sur iPhone et iPad, comparez le lien d’origine au lien nettoyé. Ouvrez **Détails du lien** pour voir les paramètres supprimés et ceux conservés, comme le point de départ d’une vidéo. Touchez **Garder cette fois** à côté d’un paramètre supprimé pour le rétablir uniquement pour ce lien sans modifier vos filtres.
 
 ### 🔒 Sécurité des liens et détection de phishing sur l'appareil
 
@@ -79,7 +81,7 @@ Gardez les liens **dans Safari** au lieu de basculer dans l'application install�
 - **Contrôle par domaine** - activez ou désactivez Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest et Spotify individuellement
 - **Domaines personnalisés** - ajoutez n'importe quel site que vous souhaitez conserver dans Safari
 - **Désactivé par défaut** - n'activez que pour les applications qui vous dérangent
-- Fini les changements d'application incessants lorsque vous partagez ou suivez des liens
+- Dans **Garder les liens dans Safari** sur iPhone et iPad, sélectionnez ou désélectionnez les huit domaines par défaut en une seule fois.
 
 ### 📺 Image dans l'image en 1 appui
 
@@ -91,9 +93,9 @@ Regardez les vidéos YouTube et du web en Image dans l'image d'un seul geste, di
 
 ### 🎙️ Raccourcis Siri et bouton Action
 
-Nettoyez vos liens sans les mains - depuis l'écran verrouillé, le bouton Action ou simplement en demandant à Siri.
+Sur les appareils compatibles sous iOS ou iPadOS 18 ou version ultérieure, ajoutez **Vérifier un lien** ou **Scanner QR sécurisé** au centre de contrôle ou à l’écran verrouillé, ou associez l’une de ces commandes au bouton Action.
 
-- **Cinq actions prêtes à l'emploi** - Nettoyer l'URL, Vérifier la crédibilité, Les deux, Nettoyage par lot, Ouvrir dans l'archive
+- **Cinq actions prêtes à l'emploi** - Nettoyer l'URL, Vérifier la crédibilité, Nettoyer et vérifier, Nettoyer tous les liens, Ouvrir dans l'archive
 - **Bouton Action** - assignez n'importe quelle action au bouton Action de votre iPhone
 - **Intégration Raccourcis** - combinez avec d'autres apps dans des automatisations
 - **Feuille de partage sur iPhone, iPad et Mac** - nettoyez, inspectez et résolvez les liens directement depuis Mail, Messages, Notes et d'autres apps
@@ -180,7 +182,7 @@ Retrouvez instantanément les contenus supprimés ou modifiés.
 <td width="50%">
 
 ### 🏠 Tableau de bord Aperçu repensé
-Accès rapide à Scanner QR sécurisé, test de lien, Filtres actifs, Redirections, Réglages et Crédibilité CRED-1 sur iPhone, iPad et Mac.
+Sur iPhone et iPad, **Aperçu** regroupe **Vérifier un lien**, **Scanner QR sécurisé** et les protections actives.
 
 <img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="Tableau de bord Aperçu de Trackless Links 4.7 affichant Scanner QR sécurisé, test de lien et protections actives" width="400"/>
 
@@ -313,7 +315,7 @@ Nouveau dans le suivi d'URL ? Vous voulez comprendre comment fonctionne la prote
 
 ## 🌍 Langues disponibles
 
-Trackless Links est entièrement localisée en 9 langues :
+Les deux éditions sont disponibles en 11 langues sur iPhone et iPad, dont le néerlandais et le portugais du Brésil. Les guides sont proposés en neuf langues :
 
 - 🇺🇸 [English (Anglais)](README.md)
 - 🇩🇪 [Deutsch (Allemand)](README_de.md)

@@ -6,7 +6,7 @@
 
 Already own Trackless Links? The [Upgrade Bundle](https://apps.apple.com/app-bundle/id1850924833) charges only the price difference, not the full price again.
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
-[![Platform](https://img.shields.io/badge/Platform-iOS_17+_|_macOS_14+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
+[![Platform](https://img.shields.io/badge/Platform-iOS_15.7+_%7C_macOS_14.6+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
 [![Powered by CRED-1](https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat)](https://github.com/aloth/cred-1)
 [![CRED-1 Paper](https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat)](https://doi.org/10.2139/ssrn.6448466)
 [![GitHub stars](https://img.shields.io/github/stars/aloth/trackless-links?style=social)](https://github.com/aloth/trackless-links/stargazers)
@@ -24,14 +24,14 @@ Already own Trackless Links? The [Upgrade Bundle](https://apps.apple.com/app-bun
 
 Tired of sharing cluttered links full of hidden tracking tags, or dealing with websites that block text selection and autoplay videos? Trackless Links handles all of it quietly in the background - links are cleaned directly on your device, with zero data collection.
 
-Built with a clean, modern design, Trackless Links feels light and powerful on iPhone, iPad, and Mac.
+On iPhone and iPad, use **Check Link** to inspect a link, a whole message, or a QR image before opening a page. Copy the cleaned message with its wording and line breaks intact.
 
 ---
 
 ## 🚀 Download Now
 
 ### Trackless Links Pro - Best for Mac Users
-**One purchase. iPhone + iPad + Mac.** Full feature set with seamless iCloud sync across all your Apple devices.
+**One purchase. iPhone + iPad + Mac.** iPhone / iPad: 4.9 · Mac: 4.8.2
 
 [![Download on the App Store](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
@@ -44,7 +44,9 @@ Complete privacy protection and browsing control for iOS. **iOS only - Mac users
 
 ## ✨ What Makes Trackless Links Different?
 
-Most "privacy" extensions just block ads. Trackless Links does more – it cleans your URLs, redirects you away from tracking-heavy sites, and fixes broken website behaviors. Links are cleaned entirely on your device, and the app only goes online when you ask it to.
+Link cleaning and phishing checks run on your device. On iPhone and iPad, **Check Link** reads the clipboard only when you choose to paste.
+
+On iPhone and iPad, compare the original link with the cleaned one. Expand **Link Details** to see what was removed and what stayed, like a video timestamp. Tap **Keep Once** next to a removed parameter to restore it for this link without changing your filters.
 
 ### 🔒 On-Device Link Safety & Phishing Check
 
@@ -79,7 +81,7 @@ Keep links **inside Safari** instead of jumping into the installed app every tim
 - **Per-domain control** - toggle Instagram, X (Twitter), YouTube, TikTok, Reddit, LinkedIn, Pinterest, and Spotify individually
 - **Custom domains** - add any site you want to keep in Safari
 - **Off by default** - opt in only for the apps that bug you
-- Stops the constant context-switch when sharing or browsing links
+- Under **Keep links in Safari** on iPhone and iPad, select or deselect all eight default domains at once.
 
 ### 📺 1-Tap Picture-in-Picture
 
@@ -91,9 +93,9 @@ Watch YouTube and web videos in Picture-in-Picture with a single tap, right insi
 
 ### 🎙️ Siri Shortcuts & Action Button
 
-Clean links hands-free - from the Lock Screen, Action Button, or just by asking Siri.
+On supported devices running iOS or iPadOS 18 or later, add **Check Link** or **Safe QR Scanner** to Control Center or the Lock Screen, or assign either control to the Action button.
 
-- **Five ready-to-use actions** - Clean URL, Check Credibility, Clean & Check, Batch Clean, Open in Archive
+- **Five ready-to-use actions** - Clean URL, Check Credibility, Clean & Check, Clean All Links, Open in Archive
 - **Action Button support** - assign any action to your iPhone's Action Button
 - **Shortcuts integration** - combine with other apps in automation workflows
 - **Share Sheet on iPhone, iPad & Mac** - clean, inspect, and resolve links directly from Mail, Messages, Notes, and other apps
@@ -180,7 +182,7 @@ Find deleted or changed content instantly.
 <td width="50%">
 
 ### 🏠 Redesigned Overview Dashboard
-Quick access to Safe QR Scanner, Test Link, active filters, redirects, tweaks, and CRED-1 credibility across iPhone, iPad, and Mac.
+On iPhone and iPad, **Overview** puts **Check Link** and **Safe QR Scanner** next to your active protections.
 
 <img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="Trackless Links 4.7 Overview dashboard showing Safe QR Scanner, Test Link, and active protections" width="400"/>
 
@@ -313,7 +315,7 @@ New to URL tracking? Want to understand how privacy protection works? Check out 
 
 ## 🌍 Available Languages
 
-Trackless Links is fully localized in 9 languages:
+Both editions support 11 app languages on iPhone and iPad, including Dutch and Brazilian Portuguese. The guides below are available in nine languages:
 
 - 🇺🇸 English
 - 🇩🇪 [Deutsch (German)](README_de.md)

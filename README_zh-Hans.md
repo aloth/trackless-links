@@ -6,7 +6,7 @@
 
 已经购买了 Trackless Links？[升级捆绑包](https://apps.apple.com/app-bundle/id1850924833)只收取差价，而不是再次收取全价。
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
-[![Platform](https://img.shields.io/badge/Platform-iOS_17+_|_macOS_14+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
+[![Platform](https://img.shields.io/badge/Platform-iOS_15.7+_%7C_macOS_14.6+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
 [![Powered by CRED-1](https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat)](https://github.com/aloth/cred-1)
 [![CRED-1 Paper](https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat)](https://doi.org/10.2139/ssrn.6448466)
 [![GitHub stars](https://img.shields.io/github/stars/aloth/trackless-links?style=social)](https://github.com/aloth/trackless-links/stargazers)
@@ -24,14 +24,14 @@
 
 厌倦了分享夹带隐藏追踪标记的冗长链接，或是忍受禁止文字选择和自动播放视频的网站？Trackless Links 在后台安静地为你解决这一切 - 链接直接在你的设备本地清理，零数据收集。
 
-采用简洁现代的设计，Trackless Links在iPhone、iPad和Mac上都轻盈而强大。
+在 iPhone 和 iPad 上，使用“**检查链接**”即可在访问网页前查看链接、整条消息或二维码图片。复制清理后的消息时，原有的文字和换行都会保留。
 
 ---
 
 ## 🚀 立即下载
 
 ### Trackless Links Pro - Mac用户首选
-**一次购买，iPhone + iPad + Mac全覆盖。** 在所有Apple设备上享受完整功能，无缝iCloud同步。
+**一次购买，iPhone + iPad + Mac全覆盖。** iPhone / iPad: 4.9 · Mac: 4.8.2
 
 [![在App Store下载](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
@@ -44,7 +44,9 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 
 ## ✨ Trackless Links有何不同？
 
-大多数"隐私"扩展只是拦截广告。Trackless Links做得更多--它清理你的URL，让你远离追踪密集的网站，并修复被破坏的网站功能。链接完全在你的设备上清理，只有在你需要时 App 才会联网。
+链接清理和钓鱼风险检查都在设备上完成。在 iPhone 和 iPad 上，只有当你选择粘贴时，“**检查链接**”才会读取剪贴板。
+
+在 iPhone 或 iPad 上对比原始链接和清理后的链接。展开“**链接详情**”，即可看到移除了哪些参数，以及保留了哪些内容，例如视频起播时间。轻点已移除参数旁的“**仅此次保留**”，即可只为这个链接恢复该参数，无需更改过滤器。
 
 ### 🔒 设备本地链接安全与钓鱼检查
 
@@ -79,7 +81,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 - **按域名控制** - 可单独开关 Instagram、X (Twitter)、YouTube、TikTok、Reddit、LinkedIn、Pinterest 与 Spotify
 - **自定义域名** - 添加任意你希望留在 Safari 的网站
 - **默认关闭** - 只为你介意的那几个 App 启用
-- 告别分享或浏览链接时不断切换应用的麻烦
+- 在 iPhone 和 iPad 上，你可以在“**在 Safari 中保留链接**”中一次选中或取消选中全部八个默认域名。
 
 ### 📺 一键画中画
 
@@ -91,9 +93,9 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 
 ### 🎙️ Siri 快捷指令和操作按钮
 
-无需动手即可清理链接 - 从锁屏界面、操作按钮或直接询问 Siri。
+在运行 iOS 18、iPadOS 18 或更高版本的受支持设备上，你可以将“**检查链接**”或“**安全扫码**”添加到控制中心或锁定屏幕，也可以将其中一个控件分配给操作按钮。
 
-- **五个即用操作** - 清理 URL、检查可信度、两者兼具、批量处理、在存档中打开
+- **五个即用操作** - 清理URL、检查可信度、清理并检查、清理所有链接、在存档中打开
 - **操作按钮支持** - 将任意操作分配到 iPhone 的操作按钮
 - **快捷指令集成** - 与其他 App 组合创建自动化工作流
 - **iPhone、iPad 与 Mac 共享菜单** - 直接在邮件、信息、备忘录等应用中清理、检查和解析链接
@@ -180,7 +182,7 @@ iOS完整的隐私保护和浏览控制。**仅支持 iOS - Mac 用户需要 Pro
 <td width="50%">
 
 ### 🏠 全新设计的概览仪表板
-在 iPhone、iPad 和 Mac 上快速访问安全扫码、测试链接、已启用的过滤器、重定向、调整和 CRED-1 可信度。
+在 iPhone 和 iPad 上，“**概览**”会同时显示“**检查链接**”、“**安全扫码**”和已启用的保护功能。
 
 <img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="Trackless Links 4.7 概览仪表板，显示安全扫码、测试链接及已启用的保护功能" width="400"/>
 
@@ -313,7 +315,7 @@ URL追踪新手？想了解隐私保护如何工作？查看完整的FAQ：
 
 ## 🌍 可用语言
 
-Trackless Links 完整支持 9 种语言：
+两个版本在 iPhone 和 iPad 上都支持 11 种语言，包括荷兰语和巴西葡萄牙语。使用指南提供以下九种语言：
 
 - 🇺🇸 [English](README.md)
 - 🇩🇪 [Deutsch（德语）](README_de.md)

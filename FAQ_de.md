@@ -398,14 +398,18 @@ Trackless Links enthält fünf sofort einsatzbereite Kurzbefehl-Aktionen:
 | **URL bereinigen** | Entfernt Tracking-Parameter aus einer URL |
 | **Glaubwürdigkeit prüfen** | Schlägt eine Domain im CRED-1-Datensatz nach |
 | **Bereinigen & Prüfen** | Bereinigt die URL und prüft die Glaubwürdigkeit in einem Schritt |
-| **Mehrere URLs bereinigen** | Bereinigt mehrere URLs auf einmal |
+| **Alle Links bereinigen** | Bereinigt mehrere URLs auf einmal |
 | **Im Archiv öffnen** | Sucht die aktuelle Seite in einem Webarchiv-Dienst |
 
-Alle Aktionen funktionieren mit Siri-Sprachbefehlen, der Kurzbefehle-App und dem Teilen-Menü.
+Für Automationen in der App „Kurzbefehle“ gibt es **Alle Links im Text bereinigen**. Die Aktion gibt den Text mit den bereinigten Links zurück.
+
+### Wie öffne ich die Linkprüfung oder den QR-Scanner schneller?
+
+Auf unterstützten Geräten ab iOS oder iPadOS 18 kannst du **Link prüfen** oder **Sicherer QR-Scanner** zum Kontrollzentrum oder zum Sperrbildschirm hinzufügen oder auf die Aktionstaste legen.
 
 ### Wie richte ich die Aktionstaste ein?
 
-Auf iPhone 15 Pro oder neuer:
+So startest du einen Kurzbefehl auf einem iPhone mit Aktionstaste:
 
 1. Öffne **Einstellungen → Aktionstaste**
 2. Scrolle zu **Kurzbefehl**
@@ -418,7 +422,7 @@ Ja. Alle fünf Aktionen sind in Apples Kurzbefehle-App verfügbar. Du kannst sie
 
 ### Funktionieren Kurzbefehle ohne die App zu öffnen?
 
-Ja. Einmal konfiguriert, laufen Kurzbefehle im Hintergrund. Du kannst sie vom Sperrbildschirm aus, über Siri, über die Aktionstaste oder durch Automations-Trigger ausführen – ohne Trackless Links je zu öffnen.
+Ein Kurzbefehl kann eine URL im Hintergrund bereinigen. Die Steuerelemente **Link prüfen** und **Sicherer QR-Scanner** öffnen die App, damit du das Ergebnis selbst prüfen kannst.
 
 ---
 
@@ -461,6 +465,20 @@ Diese Funktion war in früheren Versionen als „Experimentell“ gekennzeichnet
 
 ## Link-Sicherheit & sichere QR-Codes
 
+### Wie prüfe ich einen Link, ohne ihn zu öffnen?
+
+Gehe auf dem iPhone oder iPad zu **Übersicht** → **Link prüfen**. Kopiere eine Webadresse, eine Nachricht mit Links oder ein Bild mit einem QR-Code und tippe auf **Einfügen & prüfen**. Prüfe die Adresse, bevor du sie öffnest.
+
+Linkbereinigung und Phishing-Prüfung laufen auf deinem Gerät. Auf dem iPhone und iPad liest **Link prüfen** die Zwischenablage nur, wenn du etwas einfügst.
+
+### Wie behalte ich einen Parameter nur für diesen einen Link?
+
+Vergleiche auf dem iPhone oder iPad den ursprünglichen mit dem bereinigten Link. Unter **Linkdetails** siehst du, was entfernt wurde und was erhalten bleibt, etwa die Startzeit eines Videos. Tippe neben einem entfernten Parameter auf **Einmal behalten**, um ihn nur für diesen Link wiederherzustellen. Deine Filter bleiben unverändert.
+
+### Kann ich mehrere Links bereinigen, ohne die Nachricht neu zu schreiben?
+
+Ja. Füge auf dem iPhone oder iPad die ganze Nachricht unter **Link prüfen** ein. Prüfe jeden Link einzeln und tippe auf **Text kopieren**. Der übrige Text und die Zeilenumbrüche bleiben erhalten.
+
 ### Wie funktioniert die lokale Link-Sicherheitsprüfung?
 
 Immer wenn du einen Link im Share Sheet prüfst, einen QR-Code scannst oder eine URL in Trackless Links testest (auf iPhone, iPad oder Mac), analysiert die App das Ziel automatisch direkt auf deinem Gerät auf typische Phishing-Signale:
@@ -472,7 +490,7 @@ Immer wenn du einen Link im Share Sheet prüfst, einen QR-Code scannst oder eine
 - **Verdächtige Top-Level-Domains**, die häufig in Phishing-Kampagnen missbraucht werden
 - **Unverschlüsselte HTTP**-Verbindungen
 
-Sieht alles unauffällig aus, hält sich Trackless Links im Hintergrund. Die Warnung **Verdächtiger Link erkannt** erscheint nur, wenn mindestens ein Signal anschlägt. Alles läuft lokal auf deinem Gerät - kein Link wird an einen Server gesendet.
+Eine Warnung weist auf mögliche Phishing-Merkmale hin. Auch ohne Warnung kann ein Link gefährlich sein. Die Prüfung läuft lokal. Bei einem einzelnen Kurzlink fragt **Auflösen** den Kurzlinkdienst ohne Cookies ab. Kurzlinks in einer Nachricht werden nicht abgefragt.
 
 ### Wie scanne ich einen QR-Code oder Screenshot sicher?
 
@@ -580,9 +598,11 @@ Schau dir die **Statistiken** auf dem Haupt-Dashboard an. Sie zeigen:
 
 Wenn du einen Link mit Trackless Links teilst, nennt die Zeile über den Buttons die Tracker, die entfernt werden.
 
+Öffne in Safari auf dem iPhone oder iPad das Menü von Trackless Links. Dort siehst du, wie viele Parameter deinen Filtern entsprechen. Wurde der Link bereinigt, tippe auf **Bereinigten Link kopieren**.
+
 ### Kann ich meine Einstellungen exportieren?
 
-Einstellungen werden in iCloud (falls aktiviert) oder lokal auf deinem Gerät gespeichert. Alle Daten bleiben unter deiner Kontrolle und werden niemals an Drittanbieter-Server gesendet.
+Deine Einstellungen bleiben auf deinem Gerät, sofern du nicht die Synchronisierung über dein persönliches iCloud-Konto aktivierst.
 
 ### Verlangsamt Trackless Links das Surfen?
 

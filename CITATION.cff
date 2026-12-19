@@ -6,16 +6,16 @@ authors:
   - family-names: Loth
     given-names: Alexander
     orcid: "https://orcid.org/0009-0003-9327-6865"
-version: "4.8.1"
-date-released: "2026-12-07"
+version: "4.9"
+date-released: "2026-12-19"
 repository-code: "https://github.com/aloth/trackless-links"
 url: "https://trackless.alexloth.com/"
 abstract: >
-  A Safari extension and link utility for iOS, iPadOS and macOS that strips tracking
-  parameters from links, checks links on-device for phishing signals, scans and generates
-  tracker-free QR codes, blocks cookie banners, and warns about low-credibility domains
-  using the CRED-1 dataset. Link cleaning and safety checks run on device; no browsing
-  data leaves it.
+  Trackless Links 4.9 for iPhone and iPad removes tracking parameters and checks
+  links for signs of phishing on the device. Check Link accepts a web address,
+  a message with links, or a QR image. Link Details shows which parameters were
+  removed or kept. Keep Once restores a parameter without changing saved filters.
+  Resolving a short link contacts the shortening service without cookies.
 keywords:
   - privacy
   - safari extension

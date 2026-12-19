@@ -395,21 +395,25 @@ Trackless Links inclut cinq actions prêtes à l’emploi dans l’app Raccourci
 
 | Action | Ce qu’elle fait |
 |--------|------------------|
-| **Nettoyer l’URL** | Supprime les paramètres de suivi d’une URL |
+| **Nettoyer l'URL** | Supprime les paramètres de suivi d’une URL |
 | **Vérifier la crédibilité** | Consulte un domaine dans le jeu de données CRED-1 |
 | **Nettoyer et vérifier** | Nettoie l’URL et vérifie sa crédibilité en une seule étape |
-| **Nettoyage groupé** | Nettoie plusieurs URL à la fois |
-| **Ouvrir dans l’archive** | Recherche la page actuelle dans un service d’archives web |
+| **Nettoyer tous les liens** | Nettoie plusieurs URL à la fois |
+| **Ouvrir dans l'archive** | Recherche la page actuelle dans un service d’archives web |
 
-Toutes les actions fonctionnent avec les commandes vocales Siri, l’app Raccourcis et la feuille de partage.
+Dans Raccourcis, utilisez **Nettoyer tous les liens dans le texte** pour automatiser le nettoyage des liens d’un message. L’action renvoie le texte modifié.
+
+### Comment accéder plus vite à la vérification des liens ou au scanner QR ?
+
+Sur les appareils compatibles sous iOS ou iPadOS 18 ou version ultérieure, ajoutez **Vérifier un lien** ou **Scanner QR sécurisé** au centre de contrôle ou à l’écran verrouillé, ou associez l’une de ces commandes au bouton Action.
 
 ### Comment configurer le bouton Action ?
 
-Sur iPhone 15 Pro ou ultérieur :
+Pour lancer un raccourci sur un iPhone doté du bouton Action :
 
 1. Ouvrez **Réglages → Bouton Action**
 2. Faites défiler jusqu’à **Raccourci**
-3. Sélectionnez n’importe quelle action Trackless Links (par exemple « Nettoyer l’URL »)
+3. Sélectionnez n’importe quelle action Trackless Links (par exemple « Nettoyer l'URL »)
 4. Appuyez sur le bouton Action pour la déclencher instantanément
 
 ### Puis-je créer des workflows personnalisés avec Raccourcis ?
@@ -418,7 +422,7 @@ Oui. Les cinq actions sont disponibles dans l’app Raccourcis d’Apple. Vous p
 
 ### Les raccourcis fonctionnent-ils sans ouvrir l’app ?
 
-Oui. Une fois configurés, les raccourcis s’exécutent en arrière-plan. Vous pouvez les déclencher depuis l’écran verrouillé, via Siri, depuis le bouton Action ou grâce à des déclencheurs d’automatisation - sans jamais ouvrir Trackless Links.
+Un raccourci peut nettoyer une URL en arrière-plan. Les commandes **Vérifier un lien** et **Scanner QR sécurisé** ouvrent l’app pour vous permettre d’examiner le résultat.
 
 ---
 
@@ -461,6 +465,20 @@ Cette fonctionnalité était labellisée « Expérimental » dans les versions a
 
 ## Sécurité des liens et codes QR sécurisés
 
+### Comment vérifier un lien sans l’ouvrir ?
+
+Sur iPhone ou iPad, ouvrez **Aperçu** → **Vérifier un lien**. Copiez une adresse web, un message contenant des liens ou une image avec un code QR, puis touchez **Coller et vérifier**. Examinez l’adresse avant de décider de l’ouvrir.
+
+Le nettoyage des liens et la détection des signes d’hameçonnage se font sur votre appareil. Sur iPhone et iPad, **Vérifier un lien** ne lit le presse-papiers que lorsque vous choisissez de coller du contenu.
+
+### Comment conserver un paramètre pour un seul lien ?
+
+Sur iPhone et iPad, comparez le lien d’origine au lien nettoyé. Ouvrez **Détails du lien** pour voir les paramètres supprimés et ceux conservés, comme le point de départ d’une vidéo. Touchez **Garder cette fois** à côté d’un paramètre supprimé pour le rétablir uniquement pour ce lien sans modifier vos filtres.
+
+### Puis-je nettoyer plusieurs liens sans réécrire mon message ?
+
+Oui. Sur iPhone ou iPad, collez le message entier dans **Vérifier un lien**. Examinez chaque lien séparément, puis touchez **Copier le texte**. Le reste du texte et les sauts de ligne sont conservés.
+
 ### Comment fonctionne la vérification de sécurité des liens sur l'appareil ?
 
 Chaque fois que vous inspectez un lien dans la feuille de partage, scannez un code QR ou testez une URL dans Trackless Links (sur iPhone, iPad ou Mac), l'application analyse automatiquement la destination directement sur votre appareil pour détecter les signaux courants de phishing :
@@ -472,7 +490,7 @@ Chaque fois que vous inspectez un lien dans la feuille de partage, scannez un co
 - **Domaines de premier niveau suspects** fréquemment utilisés dans des campagnes de phishing
 - **Connexions HTTP non chiffrées**
 
-Si tout semble normal, Trackless Links reste discret. L'avertissement **Lien suspect détecté** n'apparaît que lorsqu'un ou plusieurs signaux sont déclenchés. Tout s'exécute localement sur votre appareil - aucun lien n'est envoyé à un serveur.
+Une alerte signale des indices d’hameçonnage. L’absence d’alerte ne garantit pas qu’un lien est sûr. La vérification est locale. Pour un lien court isolé, **Résoudre** interroge le service de raccourcissement sans cookies. Les liens courts d’un message ne font pas l’objet de cette requête.
 
 ### Comment scanner un code QR ou une capture d'écran en toute sécurité ?
 
@@ -580,9 +598,11 @@ Consultez les **Statistiques** sur le tableau de bord principal. Elles affichent
 
 Quand vous partagez un lien avec Trackless Links, la ligne au-dessus des boutons indique les traqueurs qui seront supprimés.
 
+Dans Safari sur iPhone ou iPad, ouvrez le menu de Trackless Links pour voir combien de paramètres correspondent à vos filtres. Si le lien a changé, touchez **Copier le lien nettoyé** pour copier le résultat.
+
 ### Puis-je exporter mes réglages ?
 
-Les réglages sont stockés dans iCloud (si activé) ou localement sur votre appareil. Toutes les données restent sous votre contrôle et ne sont jamais envoyées à des serveurs tiers.
+Vos réglages restent sur votre appareil sauf si vous activez la synchronisation via votre compte iCloud personnel.
 
 ### Trackless Links ralentit-il la navigation ?
 

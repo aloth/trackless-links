@@ -6,7 +6,7 @@
 
 已經購買 Trackless Links 了嗎？[升級套裝](https://apps.apple.com/app-bundle/id1850924833)只會收取差額，不需要再付一次原價。
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
-[![Platform](https://img.shields.io/badge/Platform-iOS_17+_|_macOS_14+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
+[![Platform](https://img.shields.io/badge/Platform-iOS_15.7+_%7C_macOS_14.6+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
 [![Powered by CRED-1](https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat)](https://github.com/aloth/cred-1)
 [![CRED-1 Paper](https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat)](https://doi.org/10.2139/ssrn.6448466)
 [![GitHub stars](https://img.shields.io/github/stars/aloth/trackless-links?style=social)](https://github.com/aloth/trackless-links/stargazers)
@@ -24,14 +24,14 @@
 
 厭倦分享夾帶隱藏追蹤標記的冗長網址，或面對封鎖文字選取與自動播放影片的網站嗎？Trackless Links 會在背景安靜替你處理這一切 - 所有連結都在你的裝置本機直接清理，零資料收集。
 
-Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都輕巧又強大。
+在 iPhone 和 iPad 上，使用「**檢查連結**」就能在開啟網頁前查看連結、整則訊息或 QR 碼圖片。拷貝清理後的訊息時，原有的文字和換行都會保留。
 
 ---
 
 ## 🚀 立即下載
 
 ### Trackless Links Pro - Mac 使用者首選
-**一次購買，iPhone + iPad + Mac 全平台通用。** 包含完整功能與所有 Apple 裝置間順暢的 iCloud 同步。
+**一次購買，iPhone + iPad + Mac 全平台通用。** iPhone / iPad: 4.9 · Mac: 4.8.2
 
 [![在 App Store 下載](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
@@ -44,7 +44,9 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 
 ## ✨ Trackless Links 有何不同？
 
-多數「隱私」延伸功能只會封鎖廣告。Trackless Links 做得更多 - 它會清理你的網址、將你重新導向離開充滿追蹤器的網站，並修復被網站破壞的瀏覽行為。連結完全在你的裝置端進行清理，只有當你主動要求時 App 才會連線。
+連結清理和網路釣魚風險檢查都在裝置上進行。在 iPhone 和 iPad 上，只有當你選擇貼上時，「**檢查連結**」才會讀取剪貼板。
+
+在 iPhone 或 iPad 上比較原始連結和清理後的連結。展開「**連結詳細資訊**」，即可查看哪些參數已移除，以及哪些項目已保留，例如影片開始播放的時間。點一下已移除參數旁的「**僅此一次保留**」，就能只為這個連結還原該參數，不必更改篩選器。
 
 ### 🔒 裝置端連結安全與釣魚檢查
 
@@ -79,7 +81,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 - **依網域獨立控制** - 可分別開關 Instagram、X (Twitter)、YouTube、TikTok、Reddit、LinkedIn、Pinterest 與 Spotify
 - **自訂網域** - 加入任何你想留在 Safari 開啟的網站
 - **預設關閉** - 只針對困擾你的 App 啟用
-- 終結分享或瀏覽連結時不斷切換 App 的煩躁體驗
+- 在 iPhone 和 iPad 上，你可以在「**在 Safari 中開啟連結**」中一次選取或取消選取全部八個預設網域。
 
 ### 📺 一鍵子母畫面 (PiP)
 
@@ -91,9 +93,9 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 
 ### 🎙️ Siri 捷徑與動作按鈕
 
-免動手就能清理連結 - 從鎖定畫面、動作按鈕或直接呼叫 Siri 都能完成。
+在搭載 iOS 18、iPadOS 18 或以上版本的支援裝置上，你可以將「**檢查連結**」或「**安全掃碼**」加入控制中心或鎖定畫面，也可以將其中一個控制項指定給動作按鈕。
 
-- **五項即用動作** - 清理網址、檢查可信度、清理並檢查、批次清理、在封存檔開啟
+- **五項即用動作** - 清理URL、檢查可信度、清理並檢查、清理所有連結、在封存中開啟
 - **支援動作按鈕** - 將任意動作指定給 iPhone 的動作按鈕
 - **捷徑整合** - 與其他 App 串接打造自動化流程
 - **iPhone、iPad 與 Mac 分享選單** - 直接從郵件、訊息、備忘錄等 App 中清理、檢查與解析連結
@@ -180,7 +182,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 <td width="50%">
 
 ### 🏠 全新設計的總覽儀表板
-在 iPhone、iPad 與 Mac 上快速存取安全掃碼、測試連結、使用中的篩選器、重新導向、調整與 CRED-1 可信度。
+在 iPhone 和 iPad 上，「**總覽**」會一併顯示「**檢查連結**」、「**安全掃碼**」和已啟用的保護功能。
 
 <img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="Trackless Links 4.7 總覽儀表板，顯示安全掃碼、測試連結與啟用中的保護功能" width="400"/>
 
@@ -313,7 +315,7 @@ Trackless Links 採用簡潔現代的設計，在 iPhone、iPad 與 Mac 上都�
 
 ## 🌍 支援語言
 
-Trackless Links 已完整在地化為 9 種語言：
+兩個版本在 iPhone 和 iPad 上都支援 11 種語言，包括荷蘭文和巴西葡萄牙文。使用指南提供以下九種語言：
 
 - 🇺🇸 [English (英文)](README.md)
 - 🇩🇪 [Deutsch (德文)](README_de.md)

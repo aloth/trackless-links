@@ -398,14 +398,18 @@ Trackless Links includes five ready-to-use Shortcuts actions:
 | **Clean URL** | Strips tracking parameters from a URL |
 | **Check Credibility** | Looks up a domain in the CRED-1 dataset |
 | **Clean & Check** | Cleans the URL and checks credibility in one step |
-| **Batch Clean** | Cleans multiple URLs at once |
+| **Clean All Links** | Cleans multiple URLs at once |
 | **Open in Archive** | Searches the current page in a web archive service |
 
-All actions work with Siri voice commands, the Shortcuts app, and the Share Sheet.
+For automation in Shortcuts, use **Clean All Links in Text** to clean links in a message. The action returns the edited text.
+
+### How can I open the link checker or QR scanner faster?
+
+On supported devices running iOS or iPadOS 18 or later, add **Check Link** or **Safe QR Scanner** to Control Center or the Lock Screen, or assign either control to the Action button.
 
 ### How do I set up the Action Button?
 
-On iPhone 15 Pro or later:
+To run a shortcut on an iPhone with an Action button:
 
 1. Open **Settings → Action Button**
 2. Scroll to **Shortcut**
@@ -418,7 +422,7 @@ Yes. All five actions are available in Apple's Shortcuts app. You can combine th
 
 ### Do Shortcuts work without opening the app?
 
-Yes. Once configured, Shortcuts run in the background. You can trigger them from the Lock Screen, via Siri, from the Action Button, or through automation triggers - without ever opening Trackless Links.
+A shortcut can clean a URL in the background. The **Check Link** and **Safe QR Scanner** controls open the app so you can review the result yourself.
 
 ---
 
@@ -461,6 +465,20 @@ This feature was labeled "Experimental" in earlier releases. It has since been s
 
 ## Link Safety & Safe QR Codes
 
+### How do I check a link without opening it?
+
+On iPhone or iPad, go to **Overview** → **Check Link**. Copy a web address, a message with links, or an image of a QR code and tap **Paste & Check**. Review the address before deciding whether to open it.
+
+Link cleaning and phishing checks run on your device. On iPhone and iPad, **Check Link** reads the clipboard only when you choose to paste.
+
+### How do I keep a parameter for just one link?
+
+On iPhone and iPad, compare the original link with the cleaned one. Expand **Link Details** to see what was removed and what stayed, like a video timestamp. Tap **Keep Once** next to a removed parameter to restore it for this link without changing your filters.
+
+### Can I clean several links without rewriting my message?
+
+Yes. Paste the whole message into **Check Link** on iPhone or iPad. Review each link separately, then tap **Copy Text**. The surrounding text and line breaks stay intact.
+
 ### How does the on-device link safety check work?
 
 Whenever you inspect a link in the Share Sheet, scan a QR code, or test a URL inside Trackless Links (on iPhone, iPad, or Mac), the app automatically analyzes the destination directly on your device for common phishing signals:
@@ -472,7 +490,7 @@ Whenever you inspect a link in the Share Sheet, scan a QR code, or test a URL in
 - **Suspicious top-level domains** frequently abused in phishing campaigns
 - **Unencrypted HTTP** connections
 
-If everything looks normal, Trackless Links stays out of your way. A **Suspicious Link Detected** warning only appears when one or more signals are triggered. Everything runs locally on your device - no link is sent to a server.
+The check runs on your device and warns you about signs of phishing. A link can still be unsafe even if you see no warning. For a single short link, **Resolve** contacts the shortener without cookies. Short links within a message are not looked up.
 
 ### How do I scan a QR code or screenshot safely?
 
@@ -580,9 +598,11 @@ Check the **Statistics** on the main dashboard. It shows:
 
 When you share a link to Trackless Links, the line above the buttons names the trackers it removes.
 
+In Safari on iPhone or iPad, open the Trackless Links menu to see how many parameters match your filters. Tap **Copy Clean Link** to copy the result when the link changes.
+
 ### Can I export my settings?
 
-Settings are stored in iCloud (if enabled) or locally on your device. All data remains under your control and is never sent to third-party servers.
+Settings stay on your device unless you enable sync through your personal iCloud account.
 
 ### Does Trackless Links slow down browsing?
 

@@ -398,14 +398,18 @@ Trackless Links incluye cinco acciones listas para usar en Atajos:
 | **Limpiar URL** | Elimina los parámetros de seguimiento de una URL |
 | **Verificar credibilidad** | Consulta un dominio en el conjunto de datos CRED-1 |
 | **Limpiar y verificar** | Limpia la URL y comprueba su credibilidad en un solo paso |
-| **Limpiar varias URL** | Limpia múltiples URL a la vez |
+| **Limpiar todos los enlaces** | Limpia múltiples URL a la vez |
 | **Abrir en archivo** | Busca la página actual en un servicio de archivo web |
 
-Todas las acciones funcionan con comandos de voz de Siri, la app Atajos y la hoja para compartir.
+Para automatizar la limpieza de mensajes en Atajos, usa **Limpiar todos los enlaces en texto**. La acción devuelve el texto con los enlaces limpios.
+
+### ¿Cómo accedo más rápido a la verificación de enlaces o al escáner QR?
+
+En dispositivos compatibles con iOS o iPadOS 18 o posterior, añade **Verificar enlace** o **Escáner QR seguro** al centro de control o a la pantalla de bloqueo, o asigna uno de estos controles al botón de acción.
 
 ### ¿Cómo configuro el botón de acción?
 
-En iPhone 15 Pro o posterior:
+Para ejecutar un atajo en un iPhone con botón de acción:
 
 1. Abre **Ajustes → Botón de acción**
 2. Desplázate hasta **Atajo**
@@ -418,7 +422,7 @@ Sí. Las cinco acciones están disponibles en la app Atajos de Apple. Puedes com
 
 ### ¿Funcionan los atajos sin abrir la app?
 
-Sí. Una vez configurados, los atajos se ejecutan en segundo plano. Puedes activarlos desde la pantalla de bloqueo, mediante Siri, desde el botón de acción o con activadores de automatización, sin abrir Trackless Links en ningún momento.
+Un atajo puede limpiar una URL en segundo plano. Los controles **Verificar enlace** y **Escáner QR seguro** abren la app para que puedas revisar el resultado.
 
 ---
 
@@ -461,6 +465,20 @@ Esta función estaba etiquetada como “Experimental” en versiones anteriores.
 
 ## Seguridad de enlaces y códigos QR seguros
 
+### ¿Cómo compruebo un enlace sin abrirlo?
+
+En el iPhone o iPad, ve a **Resumen** → **Verificar enlace**. Copia una dirección web, un mensaje con enlaces o una imagen con un código QR y toca **Pegar y verificar**. Revisa la dirección antes de decidir si quieres abrirla.
+
+La limpieza de enlaces y la detección de indicios de phishing se realizan en tu dispositivo. En el iPhone y el iPad, **Verificar enlace** solo lee el portapapeles cuando decides pegar algo.
+
+### ¿Cómo conservo un parámetro para un solo enlace?
+
+En el iPhone o iPad, compara el enlace original con el limpio. Abre **Detalles del enlace** para ver qué se ha eliminado y qué se ha conservado, como el punto de inicio de un vídeo. Toca **Conservar esta vez** junto a un parámetro eliminado para recuperarlo solo en ese enlace sin modificar los filtros.
+
+### ¿Puedo limpiar varios enlaces sin tener que reescribir el mensaje?
+
+Sí. Pega el mensaje completo en **Verificar enlace** en el iPhone o iPad. Revisa cada enlace por separado y toca **Copiar texto**. El resto del texto y los saltos de línea se conservan.
+
 ### ¿Cómo funciona la comprobación de seguridad de enlaces en el dispositivo?
 
 Cada vez que inspeccionas un enlace en la hoja para compartir, escaneas un código QR o pruebas una URL dentro de Trackless Links (en iPhone, iPad o Mac), la app analiza automáticamente el destino directamente en tu dispositivo en busca de señales habituales de phishing:
@@ -472,7 +490,7 @@ Cada vez que inspeccionas un enlace en la hoja para compartir, escaneas un códi
 - **Dominios de nivel superior sospechosos** usados con frecuencia en campañas de phishing
 - **Conexiones HTTP sin cifrar**
 
-Si todo parece normal, Trackless Links no interrumpe tu navegación. El aviso **Enlace sospechoso detectado** solo aparece cuando se activa una o más señales. Todo se ejecuta localmente en tu dispositivo - ningún enlace se envía a un servidor.
+Una advertencia señala posibles indicios de phishing. Que no aparezca ninguna no garantiza que el enlace sea seguro. La comprobación es local. Para un enlace corto individual, **Resolver** consulta al acortador sin cookies. No se consultan los enlaces cortos incluidos en un mensaje.
 
 ### ¿Cómo escaneo un código QR o una captura de pantalla de forma segura?
 
@@ -580,9 +598,11 @@ Consulta las **Estadísticas** del panel principal. Allí verás:
 
 Al compartir un enlace con Trackless Links, la línea encima de los botones indica los rastreadores que se eliminarán.
 
+En Safari en el iPhone o iPad, abre el menú de Trackless Links para ver cuántos parámetros coinciden con tus filtros. Si cambia el enlace, toca **Copiar enlace limpio** para copiar el resultado.
+
 ### ¿Puedo exportar mis ajustes?
 
-Los ajustes se guardan en iCloud (si está activado) o localmente en tu dispositivo. Todos los datos están bajo tu control y nunca se envían a servidores de terceros.
+Los ajustes permanecen en tu dispositivo a menos que actives la sincronización con tu cuenta personal de iCloud.
 
 ### ¿Trackless Links ralentiza la navegación?
 

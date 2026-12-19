@@ -6,7 +6,7 @@
 
 すでにTrackless Linksをお持ちですか？[アップグレードバンドル](https://apps.apple.com/app-bundle/id1850924833)なら差額のみで、全額を再度支払う必要はありません。
 [![Swift](https://img.shields.io/badge/Swift-6.0-orange?logo=swift&logoColor=white)](https://swift.org)
-[![Platform](https://img.shields.io/badge/Platform-iOS_17+_|_macOS_14+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
+[![Platform](https://img.shields.io/badge/Platform-iOS_15.7+_%7C_macOS_14.6+-lightgrey?logo=apple)](https://developer.apple.com/safari/extensions/)
 [![Powered by CRED-1](https://img.shields.io/badge/Powered%20by-CRED--1-green?style=flat)](https://github.com/aloth/cred-1)
 [![CRED-1 Paper](https://img.shields.io/badge/Paper-doi%3A10.2139%2Fssrn.6448466-b31b1b?style=flat)](https://doi.org/10.2139/ssrn.6448466)
 [![GitHub stars](https://img.shields.io/github/stars/aloth/trackless-links?style=social)](https://github.com/aloth/trackless-links/stargazers)
@@ -24,14 +24,14 @@
 
 隠れた追跡タグだらけの長いリンクを共有したり、テキスト選択の禁止や動画の自動再生に煩わされていませんか？Trackless Linksがすべて静かに自動処理します - リンクはデバイス上で直接クリーンアップされ、データ収集は一切ありません。
 
-クリーンでモダンなデザインで、iPhone、iPad、Macで軽快かつパワフルに動作します。
+iPhoneやiPadの「**リンクを確認**」で、リンク、メッセージ全体、QRコードの画像をページを開く前に確認できます。リンクをきれいにしたメッセージを、文章や改行を変えずにコピーできます。
 
 ---
 
 ## 🚀 今すぐダウンロード
 
 ### Trackless Links Pro - Macユーザーに最適
-**1回の購入でiPhone + iPad + Mac。** すべてのAppleデバイスでシームレスなiCloud同期とフル機能を提供。
+**1回の購入でiPhone + iPad + Mac。** iPhone / iPad: 4.9 · Mac: 4.8.2
 
 [![App Storeでダウンロード](https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg)](https://apps.apple.com/us/app/trackless-links-pro/id6754613166)
 
@@ -44,7 +44,9 @@ iOS向けの完全なプライバシー保護とブラウジングコントロ�
 
 ## ✨ Trackless Linksが選ばれる理由
 
-ほとんどの「プライバシー」拡張機能は広告をブロックするだけ。Trackless Linksはそれ以上のことができます – URLをクリーンにし、トラッキングの多いサイトから遠ざけ、壊れたウェブサイト機能を修復します。リンクのクリーニングはすべてデバイス上で行われ、アプリがインターネットに接続するのはあなたが求めたときだけです。
+リンクのクリーニングとフィッシングの兆候のチェックはデバイス上で行われます。iPhoneとiPadの「**リンクを確認**」がクリップボードを読み取るのは、ペーストを選んだときだけです。
+
+iPhoneとiPadでは、元のリンクとクリーニング後のリンクを比較できます。「**リンクの詳細**」を開くと、削除されたパラメータと、動画の開始位置など保持された項目がわかります。削除されたパラメータの横にある「**今回のみ保持**」をタップすると、フィルタを変更せずにそのリンクだけ元に戻せます。
 
 ### 🔒 デバイス上のリンク安全性＆フィッシングチェック
 
@@ -79,7 +81,7 @@ QRフィッシング（「クイッシング」）を防ぎ、トラッカーの
 - **ドメインごとの制御** - Instagram、X (Twitter)、YouTube、TikTok、Reddit、LinkedIn、Pinterest、Spotifyを個別に切り替え
 - **カスタムドメイン** - Safariで開きたいサイトを自由に追加
 - **初期状態はオフ** - 気になるアプリだけオンに
-- リンクを共有したりタップしたりするたびにアプリ間をジャンプさせられる烦わしさとさよなら
+- iPhoneとiPadでは、「**リンクをSafariで開く**」で標準の8つのドメインを一括で選択または選択解除できます。
 
 ### 📺 ワンタップ・ピクチャ・イン・ピクチャ
 
@@ -91,9 +93,9 @@ YouTubeやWeb上の動画を、Safariのままでワンタップでピクチャ�
 
 ### 🎙️ Siriショートカット & アクションボタン
 
-手ぶらでリンクをクリーンに - ロック画面、アクションボタン、またはSiriに話しかけるだけ。
+iOS 18以降またはiPadOS 18以降の対応デバイスでは、「**リンクを確認**」または「**セーフ QR スキャナー**」をコントロールセンターやロック画面に追加したり、アクションボタンに割り当てたりできます。
 
-- **5つのアクション** - URLクリーニング、信頼性チェック、両方、バッチ処理、アーカイブで開く
+- **5つのアクション** - URLをクリーン、信頼性を確認、クリーン＆確認、すべてのリンクをクリーン、アーカイブで開く
 - **アクションボタン対応** - iPhoneのアクションボタンに任意のアクションを割り当て
 - **ショートカット統合** - 他のアプリと組み合わせて自動化ワークフローを作成
 - **iPhone・iPad・Macの共有メニュー** - メール、メッセージ、メモなどのアプリから直接リンクをクリーンアップ、検査、展開
@@ -180,7 +182,7 @@ YouTubeやWeb上の動画を、Safariのままでワンタップでピクチャ�
 <td width="50%">
 
 ### 🏠 刷新された概要ダッシュボード
-iPhone、iPad、Macで、セーフ QR スキャナー、リンクのテスト、有効なフィルター、リダイレクト、調整、CRED-1の信頼性にすばやくアクセス。
+iPhoneとiPadの「**概要**」には、有効な保護機能とともに「**リンクを確認**」と「**セーフ QR スキャナー**」が表示されます。
 
 <img src="screenshots/trackless-links-ios-safari-extension-dashboard.png" alt="セーフ QR スキャナー、リンクのテスト、有効な保護機能を表示するTrackless Links 4.7の概要ダッシュボード" width="400"/>
 
@@ -313,7 +315,7 @@ URLトラッキングは初めて？プライバシー保護の仕組みを知�
 
 ## 🌍 対応言語
 
-Trackless Linksは9言語に完全対応しています：
+iPhoneとiPadでは、両エディションともオランダ語とポルトガル語（ブラジル）を含む11言語に対応しています。ガイドは次の9言語で読めます。
 
 - 🇺🇸 [English](README.md)
 - 🇩🇪 [Deutsch（ドイツ語）](README_de.md)
