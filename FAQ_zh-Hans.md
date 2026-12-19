@@ -76,32 +76,26 @@ Trackless Links 在 URL 加载之前拦截它们，并剥离追踪参数。清�
 
 **Trackless Links Pro** 可在 iPhone、iPad 和 Mac 上运行，一次购买覆盖全部三种设备。
 
-**Trackless Links** 仅支持 iOS，没有 Mac 版本。如果你使用 Mac，需要的是 Pro。
+**Trackless Links** 仅支持 iPhone 和 iPad。日常使用时，选择其中一款 App 即可。
 
-你永远不需要同时拥有两者。如果你已经购买了 Trackless Links 并想添加 Mac，App Store 的[升级捆绑包](https://apps.apple.com/app-bundle/id1850924833)只收取差价，而不是再次收取全价。它不是第三个独立产品。安装 Pro 后，你可以从 iPhone 和 iPad 上删除非 Pro 版本；设置和存档会自动迁移。
+如果你已购买 Trackless Links，想换用支持 Mac 的 Pro 版，请在 App Store 中打开[升级捆绑包](https://apps.apple.com/app-bundle/id1850924833)。Apple 会根据你以往符合条件的购买记录单独计算价格。请在确认购买前核对显示的金额。
+
+从 iPhone 或 iPad 上删除 Trackless Links 之前，请先在同一台设备上打开 Pro，检查各项设置，包括你选择的存档服务。
 
 如果两者都已安装，每个 App 的 Safari 扩展中的**打开应用**会打开它自己的 App。
 
 ### 如何启用 Safari 扩展？
 
-安装应用后：
+先打开一次已安装的 App。每款 App 都有自己的 Safari 浏览器扩展。如果两款都已安装，只需启用你要使用的那款 App 对应的扩展。
 
-1. 在你的设备上打开 **Safari**
-2. 点击地址栏中的 **AA** 图标（Mac 上是**扩展**按钮）
-3. 点击**管理扩展**
-4. 找到 **Trackless Links** 并将其**打开**
-5. 授予必要的权限
+- **iPhone 或 iPad：** 前往**设置 → App → Safari 浏览器 → 扩展**，根据你使用的 App 打开 **Trackless Links** 或 **Trackless Links Pro**。如果使用的是 iOS 17、iPadOS 17 或更早版本，请前往**设置 → Safari 浏览器 → 扩展**。
+- **Mac：** 在 Safari 浏览器中，选取**Safari 浏览器 → 设置 → 扩展**，然后勾选 **Trackless Links Pro**。
 
-扩展现在已激活，将自动开始清理 URL。
+在你希望自动清理链接的网站上，允许扩展访问网页内容。
 
 ### 为什么扩展不工作？
 
-确保你已经：
-- 在 Safari 设置中启用了扩展（见上文）
-- 在提示时授予了所需权限
-- 扩展需要访问网页内容的权限才能工作
-
-在 Mac 上，你可能还需要检查**系统设置 > 隐私与安全性 > 扩展**并启用 Trackless Links。
+请检查你使用的 App 所对应的扩展是否已启用，并确认它有权访问当前网站。如果刚刚更改了设置，请在 Safari 浏览器中重新载入页面。
 
 ### 开始使用需要配置什么吗？
 
@@ -362,8 +356,8 @@ Trackless Links 使用 **[CRED-1](https://github.com/aloth/cred-1)**，这是一
 ### 如何搜索存档？
 
 **从 Safari：**
-1. 点击 **AA** 图标或**扩展**按钮
-2. 选择 **Trackless Links**
+1. 在 Safari 浏览器的地址栏中打开页面菜单。在 Mac 上，请使用 Safari 浏览器的工具栏。
+2. 选择 **Trackless Links** 或 **Trackless Links Pro**。
 3. 点击你想要的存档服务（例如 Wayback Machine）
 4. 当前页面将在该存档中被搜索
 
@@ -632,7 +626,7 @@ Trackless Links Pro 是通用购买。购买一次即可在 iPhone、iPad 和 Ma
 确保：
 - 你已从 App Store 安装了应用
 - 你至少打开过一次应用
-- 系统设置中已启用 Safari 扩展
+- 你查找的扩展与已安装的 App 同名：**Trackless Links** 或 **Trackless Links Pro**
 
 ### 链接没有被清理
 
@@ -653,7 +647,7 @@ Trackless Links Pro 是通用购买。购买一次即可在 iPhone、iPad 和 Ma
 在该网站上暂停 Trackless Links：
 
 1. 在 Safari 中打开该网站
-2. 点击 **AA** 图标或**扩展**按钮，选择 **Trackless Links**
+2. 在 Safari 浏览器的地址栏中打开页面菜单。在 Mac 上，请使用 Safari 浏览器的工具栏。选择 **Trackless Links** 或 **Trackless Links Pro**。
 3. 轻点**在此网站上暂停**，页面会重新加载
 
 在已暂停的网站上，Trackless Links 不会清理链接、不会应用调整，也不会隐藏横幅。暂停同样适用于该网站的子域名。要撤销暂停，可在同一位置轻点**在此网站上恢复**，或在 App 中前往**设置** → **已暂停的网站**并轻点**恢复**。

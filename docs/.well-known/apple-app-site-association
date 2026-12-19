@@ -1,0 +1,26 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "8B84DW94DA.com.alexloth.Trackless"
+        ],
+        "components": [
+          {
+            "/": "/standard/events/privacy-checkup"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "8B84DW94DA.com.alexloth.Trackless-Links-Pro"
+        ],
+        "components": [
+          {
+            "/": "/pro/events/privacy-checkup"
+          }
+        ]
+      }
+    ]
+  }
+}

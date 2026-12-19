@@ -76,32 +76,26 @@ This happens automatically for every link in Safari, restoring URLs to what they
 
 **Trackless Links Pro** runs on iPhone, iPad and Mac. One purchase covers all three.
 
-**Trackless Links** is iOS only - there is no Mac version of it. If you use a Mac, Pro is the one you want.
+**Trackless Links** works on iPhone and iPad only. For everyday use, one app is enough.
 
-You never need both. If you already own Trackless Links and want to add your Mac, the App Store's [Upgrade Bundle](https://apps.apple.com/app-bundle/id1850924833) charges you only the price difference, not the full price again. It is not a separate third product. Once Pro is installed you can delete the non-Pro app from your iPhone and iPad; your settings and archive move over automatically.
+If you already own Trackless Links and want to switch to Pro for Mac support, open the [Upgrade Bundle](https://apps.apple.com/app-bundle/id1850924833) in the App Store. Apple calculates your price based on eligible past purchases. Check the amount shown before you confirm.
+
+Before deleting Trackless Links from your iPhone or iPad, open Pro on the same device and check your settings, including the archive services you use.
 
 If both are installed, **Open app** in each app's Safari extension opens that app.
 
 ### How do I enable the Safari extension?
 
-After installing the app:
+After installation, open the app once. Each app has its own Safari extension. If you have both apps, turn on only the extension for the one you want to use.
 
-1. Open **Safari** on your device
-2. Tap the **AA** icon (or **Extensions** button on Mac) in the address bar
-3. Tap **Manage Extensions**
-4. Find **Trackless Links** and toggle it **on**
-5. Grant the necessary permissions
+- **iPhone or iPad:** Go to **Settings → Apps → Safari → Extensions** and turn on **Trackless Links** or **Trackless Links Pro**, depending on which app you use. On iOS or iPadOS 17 or earlier, go to **Settings → Safari → Extensions** instead.
+- **Mac:** In Safari, choose **Safari → Settings → Extensions** and select the checkbox next to **Trackless Links Pro**.
 
-The extension is now active and will start cleaning URLs automatically.
+Allow the extension to access page content on the websites where you want it to clean links.
 
 ### Why isn't the extension working?
 
-Make sure you have:
-- Enabled the extension in Safari settings (see above)
-- Granted the required permissions when prompted
-- The extension needs permission to access web page content to function
-
-On Mac, you may also need to check **System Settings > Privacy & Security > Extensions** and enable Trackless Links.
+Check that the extension for the app you use is on and has permission to access this website. If you just changed either setting, reload the page in Safari.
 
 ### Do I need to configure anything to start using it?
 
@@ -362,8 +356,8 @@ Archive Search gives you instant access to these preserved versions:
 ### How do I search an archive?
 
 **From Safari:**
-1. Tap the **AA** icon or **Extensions** button
-2. Select **Trackless Links**
+1. Open the page menu in Safari’s address bar. On Mac, use the Safari toolbar.
+2. Select **Trackless Links** or **Trackless Links Pro**.
 3. Tap the archive service you want (e.g., Wayback Machine)
 4. The current page will be searched in that archive
 
@@ -632,7 +626,7 @@ Trackless Links Pro is a universal purchase. Buy once and use on iPhone, iPad, a
 Make sure:
 - You have installed the app from the App Store
 - You have opened the app at least once
-- Safari extensions are enabled in your system settings
+- You’re looking for the name of the app you installed: **Trackless Links** or **Trackless Links Pro**
 
 ### Links are not being cleaned
 
@@ -653,7 +647,7 @@ Check:
 Pause Trackless Links on that site:
 
 1. Open the site in Safari
-2. Tap the **AA** icon or **Extensions** button and select **Trackless Links**
+2. Open the page menu in Safari’s address bar. On Mac, use the Safari toolbar. Select **Trackless Links** or **Trackless Links Pro**.
 3. Tap **Pause on this site**. The page reloads
 
 On a paused site, Trackless Links does not clean links, apply tweaks, or hide banners. The pause also covers the site's subdomains. To undo it, tap **Resume on this site** in the same place, or in the app go to **Settings** → **Paused Sites** and tap **Resume**.

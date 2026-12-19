@@ -76,32 +76,26 @@ Das passiert automatisch für jeden Link in Safari und stellt URLs wieder so her
 
 **Trackless Links Pro** läuft auf iPhone, iPad und Mac. Ein Kauf deckt alle drei ab.
 
-**Trackless Links** gibt es nur für iOS - eine Mac-Version davon existiert nicht. Wer einen Mac nutzt, braucht Pro.
+**Trackless Links** läuft nur auf iPhone und iPad. Im Alltag reicht eine der beiden Apps.
 
-Beide zusammen braucht man nie. Wenn du Trackless Links bereits besitzt und deinen Mac ergänzen möchtest, berechnet dir das [Upgrade-Bundle](https://apps.apple.com/app-bundle/id1850924833) im App Store nur die Preisdifferenz, nicht noch einmal den vollen Preis. Es ist kein separates drittes Produkt. Sobald Pro installiert ist, kannst du die Nicht-Pro-App von iPhone und iPad löschen; Einstellungen und Archiv wandern automatisch mit.
+Wenn du Trackless Links schon gekauft hast und für deinen Mac zu Pro wechseln möchtest, öffne das [Upgrade-Bundle](https://apps.apple.com/app-bundle/id1850924833) im App Store. Apple berechnet deinen persönlichen Preis und berücksichtigt dabei frühere Käufe, die angerechnet werden können. Prüfe den angezeigten Betrag, bevor du den Kauf bestätigst.
+
+Bevor du Trackless Links von deinem iPhone oder iPad löschst, öffne Pro auf demselben Gerät und prüfe deine Einstellungen und die ausgewählten Archivdienste.
 
 Sind beide installiert, öffnet **App öffnen** in der Safari-Erweiterung jeder App die jeweils eigene App.
 
 ### Wie aktiviere ich die Safari-Erweiterung?
 
-Nach der Installation der App:
+Öffne die installierte App einmal. Jede App hat eine eigene Safari-Erweiterung. Hast du beide Apps installiert, aktiviere nur die Erweiterung der App, die du nutzen möchtest.
 
-1. Öffne **Safari** auf deinem Gerät
-2. Tippe auf das **AA**-Symbol (oder den **Erweiterungen**-Button auf dem Mac) in der Adressleiste
-3. Tippe auf **Erweiterungen verwalten**
-4. Finde **Trackless Links** und schalte es **ein**
-5. Erteile die erforderlichen Berechtigungen
+- **iPhone oder iPad:** Öffne **Einstellungen → Apps → Safari → Erweiterungen** und aktiviere je nach App **Trackless Links** oder **Trackless Links Pro**. Unter iOS oder iPadOS 17 und älter findest du die Erweiterung unter **Einstellungen → Safari → Erweiterungen**.
+- **Mac:** Wähle **Safari → Einstellungen → Erweiterungen** und setze das Häkchen bei **Trackless Links Pro**.
 
-Die Erweiterung ist jetzt aktiv und beginnt automatisch, URLs zu bereinigen.
+Erlaube den Zugriff auf Seiteninhalte für die Websites, auf denen die Erweiterung Links bereinigen soll.
 
 ### Warum funktioniert die Erweiterung nicht?
 
-Stelle sicher, dass du:
-- Die Erweiterung in den Safari-Einstellungen aktiviert hast (siehe oben)
-- Die erforderlichen Berechtigungen erteilt hast, als du dazu aufgefordert wurdest
-- Die Erweiterung benötigt die Berechtigung, auf Webseiteninhalte zuzugreifen
-
-Auf dem Mac musst du möglicherweise auch unter **Systemeinstellungen > Datenschutz & Sicherheit > Erweiterungen** Trackless Links aktivieren.
+Prüfe, ob die Erweiterung deiner App aktiviert ist und auf diese Website zugreifen darf. Wenn du eine der Einstellungen gerade geändert hast, lade die Seite in Safari neu.
 
 ### Muss ich etwas konfigurieren, um zu starten?
 
@@ -362,8 +356,8 @@ Die Archivsuche gibt dir sofortigen Zugang zu diesen gespeicherten Versionen:
 ### Wie durchsuche ich ein Archiv?
 
 **Von Safari aus:**
-1. Tippe auf das **AA**-Symbol oder den **Erweiterungen**-Button
-2. Wähle **Trackless Links**
+1. Öffne das Seitenmenü in der Adressleiste von Safari. Auf dem Mac verwendest du die Symbolleiste von Safari.
+2. Wähle **Trackless Links** oder **Trackless Links Pro**.
 3. Tippe auf den gewünschten Archivdienst (z.B. Wayback Machine)
 4. Die aktuelle Seite wird in diesem Archiv gesucht
 
@@ -632,7 +626,7 @@ Trackless Links Pro ist ein Universalkauf. Einmal kaufen und auf iPhone, iPad un
 Stelle sicher:
 - Du hast die App aus dem App Store installiert
 - Du hast die App mindestens einmal geöffnet
-- Safari-Erweiterungen sind in deinen Systemeinstellungen aktiviert
+- Du suchst nach dem Namen der installierten App: **Trackless Links** oder **Trackless Links Pro**
 
 ### Links werden nicht bereinigt
 
@@ -653,7 +647,7 @@ Stelle sicher:
 Pausiere Trackless Links auf dieser Website:
 
 1. Öffne die Website in Safari
-2. Tippe auf das **AA**-Symbol oder den **Erweiterungen**-Button und wähle **Trackless Links**
+2. Öffne das Seitenmenü in der Adressleiste von Safari. Auf dem Mac verwendest du die Symbolleiste von Safari. Wähle **Trackless Links** oder **Trackless Links Pro**.
 3. Tippe auf **Auf dieser Website pausieren**. Die Seite wird neu geladen
 
 Auf einer pausierten Website bereinigt Trackless Links keine Links, wendet keine Anpassungen an und blendet keine Banner aus. Die Pause gilt auch für die Subdomains der Website. Aufheben kannst du sie an derselben Stelle mit **Auf dieser Website fortsetzen** oder in der App unter **Einstellungen** → **Pausierte Websites** mit **Fortsetzen**.
